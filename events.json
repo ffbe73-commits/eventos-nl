@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-08T01:52:15.053Z",
+ "generatedAt": "2026-12-08T23:30:42.764Z",
  "timezone": "America/Monterrey",
- "total": 305,
+ "total": 302,
  "sources": [
   {
    "id": "cartelera_escenica",
@@ -10,9 +10,9 @@
    "ok": true,
    "count": 48,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:00.838Z",
-   "lastSuccess": "2026-12-08T01:49:00.838Z",
-   "ms": 1793
+   "checkedAt": "2026-12-08T23:27:36.044Z",
+   "lastSuccess": "2026-12-08T23:27:36.044Z",
+   "ms": 2000
   },
   {
    "id": "arema",
@@ -21,20 +21,20 @@
    "ok": true,
    "count": 106,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:02.632Z",
-   "lastSuccess": "2026-12-08T01:49:02.632Z",
-   "ms": 17674
+   "checkedAt": "2026-12-08T23:27:38.045Z",
+   "lastSuccess": "2026-12-08T23:27:38.045Z",
+   "ms": 14752
   },
   {
    "id": "superboletos",
    "name": "SuperBoletos",
    "home": "https://www.superboletos.com/",
    "ok": true,
-   "count": 65,
+   "count": 64,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:20.307Z",
-   "lastSuccess": "2026-12-08T01:49:20.307Z",
-   "ms": 783
+   "checkedAt": "2026-12-08T23:27:52.797Z",
+   "lastSuccess": "2026-12-08T23:27:52.797Z",
+   "ms": 1135
   },
   {
    "id": "ticketmaster",
@@ -43,9 +43,9 @@
    "ok": true,
    "count": 91,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:21.090Z",
-   "lastSuccess": "2026-12-08T01:49:21.090Z",
-   "ms": 2124
+   "checkedAt": "2026-12-08T23:27:53.932Z",
+   "lastSuccess": "2026-12-08T23:27:53.932Z",
+   "ms": 1938
   },
   {
    "id": "conciertos_mty",
@@ -54,20 +54,20 @@
    "ok": true,
    "count": 47,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:23.214Z",
-   "lastSuccess": "2026-12-08T01:49:23.214Z",
-   "ms": 3283
+   "checkedAt": "2026-12-08T23:27:55.870Z",
+   "lastSuccess": "2026-12-08T23:27:55.870Z",
+   "ms": 3991
   },
   {
    "id": "conarte_agenda",
    "name": "CONARTE (agenda)",
    "home": "https://conarte.org.mx/agenda/",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": null,
-   "checkedAt": "2026-12-08T01:49:26.497Z",
-   "lastSuccess": "2026-12-08T01:49:26.497Z",
-   "ms": 105691
+   "checkedAt": "2026-12-08T23:27:59.861Z",
+   "lastSuccess": "2026-12-08T23:27:59.861Z",
+   "ms": 105898
   },
   {
    "id": "cineteca",
@@ -76,9 +76,9 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:12.188Z",
-   "lastSuccess": "2026-12-08T01:51:12.188Z",
-   "ms": 13585
+   "checkedAt": "2026-12-08T23:29:45.759Z",
+   "lastSuccess": "2026-12-08T23:29:45.759Z",
+   "ms": 22306
   },
   {
    "id": "santa_lucia",
@@ -87,9 +87,9 @@
    "ok": true,
    "count": 13,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:25.773Z",
-   "lastSuccess": "2026-12-08T01:51:25.773Z",
-   "ms": 2
+   "checkedAt": "2026-12-08T23:30:08.065Z",
+   "lastSuccess": "2026-12-08T23:30:08.065Z",
+   "ms": 0
   },
   {
    "id": "nuevoleon_travel",
@@ -97,10 +97,10 @@
    "home": "https://www.nuevoleon.travel/eventos/",
    "ok": false,
    "count": 0,
-   "error": "fetch failed",
-   "checkedAt": "2026-12-08T01:51:25.775Z",
+   "error": "HTTP 404 en https://www.nuevoleon.travel/eventos/",
+   "checkedAt": "2026-12-08T23:30:08.065Z",
    "lastSuccess": "2026-12-03T15:00:37.539Z",
-   "ms": 23826
+   "ms": 3797
   },
   {
    "id": "allevents",
@@ -109,9 +109,9 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:49.601Z",
-   "lastSuccess": "2026-12-08T01:51:49.601Z",
-   "ms": 192
+   "checkedAt": "2026-12-08T23:30:11.862Z",
+   "lastSuccess": "2026-12-08T23:30:11.862Z",
+   "ms": 240
   },
   {
    "id": "ctxplorer",
@@ -120,9 +120,9 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2026-12-08T01:51:49.793Z",
+   "checkedAt": "2026-12-08T23:30:12.102Z",
    "lastSuccess": "2026-12-06T20:22:37.142Z",
-   "ms": 459
+   "ms": 1968
   },
   {
    "id": "marco",
@@ -131,9 +131,9 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:50.252Z",
-   "lastSuccess": "2026-12-08T01:51:50.252Z",
-   "ms": 2954
+   "checkedAt": "2026-12-08T23:30:14.070Z",
+   "lastSuccess": "2026-12-08T23:30:14.070Z",
+   "ms": 358
   },
   {
    "id": "tres_museos",
@@ -142,9 +142,9 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:53.206Z",
-   "lastSuccess": "2026-12-08T01:51:53.206Z",
-   "ms": 1176
+   "checkedAt": "2026-12-08T23:30:14.428Z",
+   "lastSuccess": "2026-12-08T23:30:14.428Z",
+   "ms": 1050
   },
   {
    "id": "cintermex",
@@ -153,9 +153,9 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:54.382Z",
-   "lastSuccess": "2026-12-08T01:51:54.382Z",
-   "ms": 883
+   "checkedAt": "2026-12-08T23:30:15.478Z",
+   "lastSuccess": "2026-12-08T23:30:15.478Z",
+   "ms": 747
   },
   {
    "id": "foro_corona",
@@ -164,9 +164,9 @@
    "ok": true,
    "count": 12,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:55.265Z",
-   "lastSuccess": "2026-12-08T01:51:55.265Z",
-   "ms": 83
+   "checkedAt": "2026-12-08T23:30:16.225Z",
+   "lastSuccess": "2026-12-08T23:30:16.225Z",
+   "ms": 126
   },
   {
    "id": "fever",
@@ -175,20 +175,20 @@
    "ok": true,
    "count": 55,
    "error": null,
-   "checkedAt": "2026-12-08T01:51:55.348Z",
-   "lastSuccess": "2026-12-08T01:51:55.348Z",
-   "ms": 6874
+   "checkedAt": "2026-12-08T23:30:16.352Z",
+   "lastSuccess": "2026-12-08T23:30:16.352Z",
+   "ms": 13312
   },
   {
    "id": "primetickets",
    "name": "Prime Tickets",
    "home": "https://cartelera.primetickets.mx/",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null,
-   "checkedAt": "2026-12-08T01:52:02.223Z",
-   "lastSuccess": "2026-12-08T01:52:02.223Z",
-   "ms": 156
+   "checkedAt": "2026-12-08T23:30:29.664Z",
+   "lastSuccess": "2026-12-08T23:30:29.664Z",
+   "ms": 319
   },
   {
    "id": "osuanl",
@@ -197,9 +197,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-08T01:52:02.379Z",
+   "checkedAt": "2026-12-08T23:30:29.983Z",
    "lastSuccess": "2026-12-03T15:00:50.652Z",
-   "ms": 995
+   "ms": 1409
   },
   {
    "id": "ballet_mty",
@@ -208,9 +208,9 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2026-12-08T01:52:03.374Z",
-   "lastSuccess": "2026-12-08T01:52:03.374Z",
-   "ms": 3882
+   "checkedAt": "2026-12-08T23:30:31.392Z",
+   "lastSuccess": "2026-12-08T23:30:31.392Z",
+   "ms": 3941
   },
   {
    "id": "sanpedro_vive",
@@ -219,9 +219,9 @@
    "ok": true,
    "count": 41,
    "error": null,
-   "checkedAt": "2026-12-08T01:52:07.256Z",
-   "lastSuccess": "2026-12-08T01:52:07.256Z",
-   "ms": 2299
+   "checkedAt": "2026-12-08T23:30:35.333Z",
+   "lastSuccess": "2026-12-08T23:30:35.333Z",
+   "ms": 2944
   },
   {
    "id": "sanpedro_parques",
@@ -230,10 +230,10 @@
    "ok": true,
    "count": 13,
    "error": null,
-   "checkedAt": "2026-12-08T01:52:09.555Z",
-   "lastSuccess": "2026-12-08T01:52:09.555Z",
+   "checkedAt": "2026-12-08T23:30:38.277Z",
+   "lastSuccess": "2026-12-08T23:30:38.277Z",
    "warning": "Ya publicaron el PDF de un mes nuevo: pídele a Claude que lo capture",
-   "ms": 5129
+   "ms": 4280
   },
   {
    "id": "chipinque",
@@ -242,9 +242,9 @@
    "ok": true,
    "count": 29,
    "error": null,
-   "checkedAt": "2026-12-08T01:52:14.684Z",
-   "lastSuccess": "2026-12-08T01:52:14.684Z",
-   "ms": 194
+   "checkedAt": "2026-12-08T23:30:42.557Z",
+   "lastSuccess": "2026-12-08T23:30:42.557Z",
+   "ms": 92
   }
  ],
  "notIncluded": [
@@ -735,129 +735,6 @@
    "firstSeen": "2026-11-06T19:18:21.683Z"
   },
   {
-   "id": "285c3d68ccdc",
-   "skey": "sonantes|foro 13",
-   "title": "Soñantes",
-   "start": "2026-12-07",
-   "end": null,
-   "venue": "FORO 13",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "image": "https://cartelera.primetickets.mx/storage/event_files/6/289/cartelera.webp",
-   "sources": [
-    {
-     "id": "primetickets",
-     "url": "https://cartelera.primetickets.mx/soñantes"
-    }
-   ],
-   "url": "https://cartelera.primetickets.mx/soñantes",
-   "firstSeen": "2026-11-25T21:37:37.383Z"
-  },
-  {
-   "id": "f55760b95f1c",
-   "skey": "proyeccion dialogo encuentro cheran defensa vida|casa cultura",
-   "title": "Proyección y diálogo I Encuentro: Cherán en defensa de la vida",
-   "start": "2026-12-07T19:00",
-   "end": null,
-   "venue": "Casa de la Cultura de Nuevo León I Sala Gabriel Figueroa",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/11/Slider_Cheran-700x360.jpg",
-   "description": "Coordina: Red Nodo Norte Participan: Susana Landín e Isabel Pedroza Proyección del cortometraje “Enraizados”, dirigido por Ivonne Serna y Sélim Benzaghia y conversatorio a partir de la investigación “Revaloración de la vida: la comunidad autonómica p´urhépecha de Cherán, Michoacán ante la violencia, 2008-2026, de la Dra. Carolina Irene Márquez",
-   "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/proyeccion-y-dialogo-i-encuentro-cheran-en-defensa-de-la-vida/"
-    }
-   ],
-   "url": "https://conarte.org.mx/agenda/proyeccion-y-dialogo-i-encuentro-cheran-en-defensa-de-la-vida/",
-   "firstSeen": "2026-12-05T20:21:59.755Z"
-  },
-  {
-   "title": "SOY LUNA EL ULTIMO TOUR",
-   "start": "2026-12-07T20:00",
-   "end": "2026-12-08T20:00",
-   "venue": "Arena Monterrey",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "tickets": "https://www.superboletos.com/landing-evento/jbhwHWXABxC2SH4NzqDYVw",
-   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT153349.webp?v=20261113130049",
-   "description": null,
-   "onsale": null,
-   "promo": null,
-   "sources": [
-    {
-     "id": "superboletos",
-     "url": "https://www.superboletos.com/landing-evento/jbhwHWXABxC2SH4NzqDYVw"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/soy-luna-tickets/100031083129046"
-    }
-   ],
-   "url": "https://www.superboletos.com/landing-evento/jbhwHWXABxC2SH4NzqDYVw",
-   "skey": "soy luna ultimo|arena",
-   "id": "4871edf80290",
-   "dates": [
-    {
-     "start": "2026-12-07T20:00",
-     "end": null,
-     "url": "https://www.superboletos.com/landing-evento/jbhwHWXABxC2SH4NzqDYVw"
-    },
-    {
-     "start": "2026-12-08T20:00",
-     "end": null,
-     "url": "https://www.superboletos.com/landing-evento/mhQeJfK3tU60w6Um-YhRdw"
-    }
-   ],
-   "firstSeen": "2026-11-05T19:54:14.868Z",
-   "moreDatesAt": "2026-11-19T20:29:59.668Z"
-  },
-  {
-   "id": "2e290ed2e1da",
-   "skey": "lunes comedia marco polo lunes diciembre 30pm|teatros versalles",
-   "title": "Lunes de Comedia con Marco Polo - Lunes 7 Diciembre 8:30pm",
-   "start": "2026-12-07T20:30",
-   "end": null,
-   "venue": "Teatros Versalles",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85Yjc5ZTcwMjFjMDkyM2U3OGQ5Yzc2YTkxOWU2ZDU0ZTQwNmI3ZDIyNzVkODdiMTNjYWViNTkzODUxMTY3YzI1LXJpbWctdzEyMDAtaDYwMC1kY2Y4YTgwOC1nbWlyP3Y9MTc5NjE0Mzc0Mw.avif",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/lunes-de-comedia-con-marco-polo-lunes-7-diciembre-8-30pm/200031185100703"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/lunes-de-comedia-con-marco-polo-lunes-7-diciembre-8-30pm/200031185100703",
-   "firstSeen": "2026-12-08T01:52:15.053Z"
-  },
-  {
-   "id": "c1c54ca38282",
-   "skey": "nuevo leon city hop on hop off hoho|banco mercantil",
-   "title": "Nuevo León City Tour Hop On/ Hop Off (HOHO)",
-   "venue": "Banco Mercantil",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87c34f14-7c69-11f1-8da7-96c04bb7bbb6.png",
-   "start": "2026-12-08T10:00",
-   "end": "2026-12-30T10:00",
-   "price": "Desde $300",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/685013"
-    }
-   ],
-   "url": "https://feverup.com/m/685013",
-   "firstSeen": "2026-12-03T15:01:03.962Z"
-  },
-  {
    "id": "729363c6f9dd",
    "skey": "papalote museo nino|papalote museo",
    "title": "Papalote Museo del Niño",
@@ -876,70 +753,6 @@
     }
    ],
    "url": "https://feverup.com/m/338223",
-   "firstSeen": "2026-11-11T19:33:09.595Z"
-  },
-  {
-   "id": "bb62024b92f4",
-   "skey": "secret picnic experiencia inmersiva gastronomica autoguiada parque rufino tamayo|parque rufino",
-   "title": "Secret Picnic: Experiencia inmersiva y gastronómica autoguiada - Parque Rufino Tamayo",
-   "venue": "Parque Rufino Tamayo",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9d46e3d6-8def-11f1-b5b7-d6889332287c.jpeg",
-   "start": "2026-12-08T11:00",
-   "end": "2026-12-24T17:00",
-   "price": "Desde $799",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/707636"
-    }
-   ],
-   "url": "https://feverup.com/m/707636",
-   "firstSeen": "2000-01-01T00:00:00Z",
-   "moreDatesAt": "2026-11-18T20:26:18.655Z"
-  },
-  {
-   "id": "a39ccbf1bcbb",
-   "skey": "virtuality world cumpleanos infantiles|galerias valle",
-   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
-   "venue": "Galerías Valle Oriente",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
-   "start": "2026-12-08T11:00",
-   "end": "2027-01-31T19:00",
-   "price": "Desde $635",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/612272"
-    }
-   ],
-   "url": "https://feverup.com/m/612272",
-   "firstSeen": "2000-01-01T00:00:00Z"
-  },
-  {
-   "id": "e1a880e44f62",
-   "skey": "super paquete museo documental imax laser|papalote museo",
-   "title": "Super Paquete: Museo + Documental IMAX Laser",
-   "venue": "Papalote Museo del Niño-Monterrey",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
-   "start": "2026-12-08T12:30",
-   "end": "2027-01-13T17:00",
-   "price": null,
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/341894"
-    }
-   ],
-   "url": "https://feverup.com/m/341894",
    "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
@@ -979,6 +792,27 @@
     }
    ],
    "firstSeen": "2026-12-05T20:21:59.755Z"
+  },
+  {
+   "id": "a39ccbf1bcbb",
+   "skey": "virtuality world cumpleanos infantiles|galerias valle",
+   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
+   "venue": "Galerías Valle Oriente",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
+   "start": "2026-12-08T19:00",
+   "end": "2027-01-31T19:00",
+   "price": "Desde $635",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/612272"
+    }
+   ],
+   "url": "https://feverup.com/m/612272",
+   "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "id": "bb6fcba14a0c",
@@ -1043,6 +877,32 @@
     }
    ],
    "firstSeen": "2026-11-07T17:45:12.347Z"
+  },
+  {
+   "id": "9d3af4cb7080",
+   "skey": "soy luna ultimo|arena",
+   "title": "SOY LUNA EL ULTIMO TOUR",
+   "start": "2026-12-08T20:00",
+   "end": null,
+   "venue": "Arena Monterrey",
+   "city": "Monterrey",
+   "category": "Música",
+   "price": null,
+   "tickets": "https://www.superboletos.com/landing-evento/mhQeJfK3tU60w6Um-YhRdw",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT152804.webp?v=20261103165450",
+   "sources": [
+    {
+     "id": "superboletos",
+     "url": "https://www.superboletos.com/landing-evento/mhQeJfK3tU60w6Um-YhRdw"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/soy-luna-tickets/100031083129046"
+    }
+   ],
+   "url": "https://www.superboletos.com/landing-evento/mhQeJfK3tU60w6Um-YhRdw",
+   "firstSeen": "2026-11-05T19:54:14.868Z",
+   "moreDatesAt": "2026-11-19T20:29:59.668Z"
   },
   {
    "title": "Tihany Spectacular Monterrey",
@@ -1137,6 +997,70 @@
    ],
    "url": "https://allevents.in/monterrey/zombies-cast-in-monterrey/3300030135186148",
    "firstSeen": "2026-11-20T20:01:55.636Z"
+  },
+  {
+   "id": "6264aa619eb8",
+   "skey": "nuevo leon city hop on hop off hoho|banco mercantil",
+   "title": "Nuevo León City Tour Hop On/ Hop Off (HOHO)",
+   "venue": "Banco Mercantil",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87c34f14-7c69-11f1-8da7-96c04bb7bbb6.png",
+   "start": "2026-12-09T10:00",
+   "end": "2026-12-30T10:00",
+   "price": "Desde $300",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/685013"
+    }
+   ],
+   "url": "https://feverup.com/m/685013",
+   "firstSeen": "2026-12-03T15:01:03.962Z"
+  },
+  {
+   "id": "5975dbf409f7",
+   "skey": "secret picnic experiencia inmersiva gastronomica autoguiada parque rufino tamayo|parque rufino",
+   "title": "Secret Picnic: Experiencia inmersiva y gastronómica autoguiada - Parque Rufino Tamayo",
+   "venue": "Parque Rufino Tamayo",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9d46e3d6-8def-11f1-b5b7-d6889332287c.jpeg",
+   "start": "2026-12-09T11:00",
+   "end": "2026-12-24T17:00",
+   "price": "Desde $799",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/707636"
+    }
+   ],
+   "url": "https://feverup.com/m/707636",
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-11-18T20:26:18.655Z"
+  },
+  {
+   "id": "a113f92d68fa",
+   "skey": "super paquete museo documental imax laser|papalote museo",
+   "title": "Super Paquete: Museo + Documental IMAX Laser",
+   "venue": "Papalote Museo del Niño-Monterrey",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
+   "start": "2026-12-09T12:30",
+   "end": "2027-01-13T17:00",
+   "price": null,
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/341894"
+    }
+   ],
+   "url": "https://feverup.com/m/341894",
+   "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
    "id": "7307ea4dd6b9",
@@ -1551,27 +1475,6 @@
    "firstSeen": "2026-12-02T10:44:22.695Z"
   },
   {
-   "id": "17885be53177",
-   "skey": "mision rescate juego callejero guiado app|macroplaza",
-   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
-   "venue": "Macroplaza",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
-   "start": "2026-12-10T10:00",
-   "end": "2027-01-03T17:00",
-   "price": "Desde $370",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/283501"
-    }
-   ],
-   "url": "https://feverup.com/m/283501",
-   "firstSeen": "2026-10-24T12:35:51.731Z"
-  },
-  {
    "id": "3eec58d1ff6b",
    "skey": "freestyle world cup fase grupos|domo care",
    "title": "FREESTYLE WORLD CUP - FASE DE GRUPOS MONTERREY 🏆🌎",
@@ -1924,6 +1827,27 @@
    "moreDatesAt": "2026-11-24T22:20:12.596Z"
   },
   {
+   "id": "cf11152c58e6",
+   "skey": "mision rescate juego callejero guiado app|macroplaza",
+   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
+   "venue": "Macroplaza",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
+   "start": "2026-12-11T10:00",
+   "end": "2027-01-03T17:00",
+   "price": "Desde $370",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/283501"
+    }
+   ],
+   "url": "https://feverup.com/m/283501",
+   "firstSeen": "2026-10-24T12:35:51.731Z"
+  },
+  {
    "id": "a0b484c3ba79",
    "skey": "mty2k 26|autodromo",
    "title": "MTY2k 26",
@@ -2257,7 +2181,6 @@
      "url": "https://allevents.in/monterrey/caifanes/210001418302163"
     }
    ],
-   "onsale": null,
    "url": "https://conciertosenmonterrey.com/cartelera/caifanes-auditorio-banamex-monterrey-2026",
    "skey": "caifanes|auditorio banamex",
    "id": "1ae34773cd39",
@@ -4113,28 +4036,30 @@
     {
      "start": "2026-12-18T18:30",
      "end": null,
-     "url": "https://feverup.com/m/649100"
+     "url": "https://feverup.com/m/649100",
+     "avail": "ultimos",
+     "left": 30
     },
     {
      "start": "2026-12-18T21:00",
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 8
+     "left": 6
     },
     {
      "start": "2026-12-19T18:00",
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 20
+     "left": 21
     },
     {
      "start": "2026-12-19T21:00",
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 30
+     "left": 28
     },
     {
      "start": "2027-01-22T18:00",
@@ -4761,7 +4686,6 @@
      "url": "https://allevents.in/monterrey/annie-el-musical-temporada-navideña/210002811202950"
     }
    ],
-   "onsale": null,
    "url": "https://carteleraescenica.com/eventos/annie-el-musical-temporada-navidena/2026-12-26/1/",
    "skey": "annie musical temporada navidena|escenario gnp",
    "id": "16ed695aaae6",
@@ -5553,9 +5477,12 @@
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/avatar-monterrey-23-01-2027/event/140064FEC37A66BD"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/avatar/200030568912957"
     }
    ],
-   "onsale": null,
    "url": "https://conciertosenmonterrey.com/cartelera/avatar-escenario-gnp-seguros-monterrey-2027",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
@@ -7986,10 +7913,10 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "2dc4b931eb63",
+   "id": "dff63d66e156",
    "skey": "abono ascendente dias sabado domingo tecate pal norte|parque fundidora",
    "title": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-   "start": "2027-03-28T14:00",
+   "start": "2027-03-27",
    "end": null,
    "venue": "Parque Fundidora",
    "city": "Monterrey",
@@ -8003,17 +7930,17 @@
    "sources": [
     {
      "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE"
+     "url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE"
     }
    ],
-   "url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
+   "url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
    "firstSeen": "2026-12-08T01:52:15.053Z"
   },
   {
-   "id": "12ec228db0b5",
+   "id": "9ccce6d8b8e2",
    "skey": "abono general dias sabado domingo tecate pal norte|parque fundidora",
    "title": "Abono General 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-   "start": "2027-03-28T14:00",
+   "start": "2027-03-27",
    "end": null,
    "venue": "Parque Fundidora",
    "city": "Monterrey",
@@ -8027,35 +7954,52 @@
    "sources": [
     {
      "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-28-03-2027/event/14006566CDB01FC4"
+     "url": "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-27-03-2027/event/14006566CDB01FC4"
     }
    ],
-   "url": "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-28-03-2027/event/14006566CDB01FC4",
+   "url": "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-27-03-2027/event/14006566CDB01FC4",
    "firstSeen": "2026-12-08T01:52:15.053Z"
   },
   {
-   "id": "2a6fde963ec1",
-   "skey": "abono general plus dias sabado domingo tecate pal norte|parque fundidora",
    "title": "Abono General Plus 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-   "start": "2027-03-28T14:00",
-   "end": null,
+   "start": "2027-03-27",
+   "end": "2027-03-28T14:00",
    "venue": "Parque Fundidora",
    "city": "Monterrey",
    "category": "Otros",
    "price": null,
-   "image": "https://s1.ticketm.net/dam/a/0b4/1908b553-ef1b-40ce-881a-eff84d9380b4_RETINA_LANDSCAPE_16_9.jpg",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy85ZjU0MzU1YjUxZWEyYWY0MDhjZDcxYjIwNThlYTI0MDdjMTI1YTZhMGY4ZWRiMWI2NGQwMGMwMTdiZGJkZTIyLXJpbWctdzEwMjQtaDU3Ni1kY2U4ZThlOC1nbWlyLmpwZz92PTE3OTY2ODA5MjM.avif",
+   "sources": [
+    {
+     "id": "ticketmaster",
+     "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/abono-general-plus-2-días-sábado-y-domingo-tecate-pal-norte-2027/210001140580597"
+    }
+   ],
+   "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F",
    "onsale": {
     "general": "2026-12-09T11:00",
     "presales": []
    },
-   "sources": [
+   "skey": "abono general plus dias sabado domingo tecate pal norte|parque fundidora",
+   "id": "6369a2242d0c",
+   "dates": [
     {
-     "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-28-03-2027/event/14006566D3D1360F"
+     "start": "2027-03-27",
+     "end": null,
+     "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F"
+    },
+    {
+     "start": "2027-03-28T14:00",
+     "end": null,
+     "url": "https://allevents.in/monterrey/abono-general-plus-2-días-sábado-y-domingo-tecate-pal-norte-2027/210001140580597"
     }
    ],
-   "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-28-03-2027/event/14006566D3D1360F",
-   "firstSeen": "2026-12-08T01:52:15.053Z"
+   "firstSeen": "2026-12-08T01:52:15.053Z",
+   "moreDatesAt": "2026-12-08T23:30:42.764Z"
   },
   {
    "id": "dbb61e9fd7f1",
