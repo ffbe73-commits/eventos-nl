@@ -1,84 +1,84 @@
 {
- "generatedAt": "2026-12-19T16:57:34.101Z",
+ "generatedAt": "2026-12-20T17:12:43.422Z",
  "timezone": "America/Monterrey",
- "total": 286,
+ "total": 260,
  "sources": [
   {
    "id": "cartelera_escenica",
    "name": "Cartelera Escénica",
    "home": "https://carteleraescenica.com/cartelera/",
    "ok": true,
-   "count": 70,
+   "count": 68,
    "error": null,
-   "checkedAt": "2026-12-19T16:54:40.113Z",
-   "lastSuccess": "2026-12-19T16:54:40.113Z",
-   "ms": 2871
+   "checkedAt": "2026-12-20T17:10:26.107Z",
+   "lastSuccess": "2026-12-20T17:10:26.107Z",
+   "ms": 2931
   },
   {
    "id": "arema",
    "name": "Arema",
    "home": "https://arema.mx/",
    "ok": true,
-   "count": 101,
+   "count": 99,
    "error": null,
-   "checkedAt": "2026-12-19T16:54:42.985Z",
-   "lastSuccess": "2026-12-19T16:54:42.985Z",
-   "ms": 18923
+   "checkedAt": "2026-12-20T17:10:29.039Z",
+   "lastSuccess": "2026-12-20T17:10:29.039Z",
+   "ms": 15474
   },
   {
    "id": "superboletos",
    "name": "SuperBoletos",
    "home": "https://www.superboletos.com/",
    "ok": true,
-   "count": 60,
+   "count": 58,
    "error": null,
-   "checkedAt": "2026-12-19T16:55:01.908Z",
-   "lastSuccess": "2026-12-19T16:55:01.908Z",
-   "ms": 956
+   "checkedAt": "2026-12-20T17:10:44.513Z",
+   "lastSuccess": "2026-12-20T17:10:44.513Z",
+   "ms": 661
   },
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
    "home": "https://www.ticketmaster.com.mx/discover/monterrey",
    "ok": true,
-   "count": 98,
+   "count": 95,
    "error": null,
-   "checkedAt": "2026-12-19T16:55:02.865Z",
-   "lastSuccess": "2026-12-19T16:55:02.865Z",
-   "ms": 2640
+   "checkedAt": "2026-12-20T17:10:45.174Z",
+   "lastSuccess": "2026-12-20T17:10:45.174Z",
+   "ms": 2684
   },
   {
    "id": "conciertos_mty",
    "name": "Conciertos en Monterrey",
    "home": "https://conciertosenmonterrey.com/cartelera",
    "ok": true,
-   "count": 33,
+   "count": 31,
    "error": null,
-   "checkedAt": "2026-12-19T16:55:05.505Z",
-   "lastSuccess": "2026-12-19T16:55:05.505Z",
-   "ms": 3396
+   "checkedAt": "2026-12-20T17:10:47.858Z",
+   "lastSuccess": "2026-12-20T17:10:47.858Z",
+   "ms": 3974
   },
   {
    "id": "conarte_agenda",
    "name": "CONARTE (agenda)",
    "home": "https://conarte.org.mx/agenda/",
-   "ok": true,
-   "count": 29,
-   "error": null,
-   "checkedAt": "2026-12-19T16:55:08.901Z",
+   "ok": false,
+   "count": 0,
+   "error": "No encontró eventos (¿cambió la página?)",
+   "checkedAt": "2026-12-20T17:10:51.832Z",
    "lastSuccess": "2026-12-19T16:55:08.901Z",
-   "ms": 95334
+   "ms": 22950
   },
   {
    "id": "cineteca",
    "name": "Cineteca Nuevo León",
    "home": "https://conarte.org.mx/cineteca/",
-   "ok": true,
-   "count": 39,
-   "error": null,
-   "checkedAt": "2026-12-19T16:56:44.235Z",
+   "ok": false,
+   "count": 0,
+   "error": "No encontró eventos (¿cambió la página?)",
+   "checkedAt": "2026-12-20T17:11:14.783Z",
    "lastSuccess": "2026-12-19T16:56:44.235Z",
-   "ms": 23225
+   "ms": 5053
   },
   {
    "id": "santa_lucia",
@@ -87,8 +87,8 @@
    "ok": true,
    "count": 13,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:07.460Z",
-   "lastSuccess": "2026-12-19T16:57:07.460Z",
+   "checkedAt": "2026-12-20T17:11:19.836Z",
+   "lastSuccess": "2026-12-20T17:11:19.836Z",
    "ms": 1
   },
   {
@@ -98,9 +98,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-19T16:57:07.461Z",
+   "checkedAt": "2026-12-20T17:11:19.837Z",
    "lastSuccess": "2026-12-03T15:00:37.539Z",
-   "ms": 1364
+   "ms": 1510
   },
   {
    "id": "allevents",
@@ -109,9 +109,9 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:08.825Z",
-   "lastSuccess": "2026-12-19T16:57:08.825Z",
-   "ms": 1070
+   "checkedAt": "2026-12-20T17:11:21.347Z",
+   "lastSuccess": "2026-12-20T17:11:21.347Z",
+   "ms": 947
   },
   {
    "id": "ctxplorer",
@@ -120,9 +120,9 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403 en https://ctxplorer.com/mx/monterrey",
-   "checkedAt": "2026-12-19T16:57:09.895Z",
+   "checkedAt": "2026-12-20T17:11:22.295Z",
    "lastSuccess": "2026-12-06T20:22:37.142Z",
-   "ms": 3115
+   "ms": 3158
   },
   {
    "id": "marco",
@@ -131,20 +131,20 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:13.010Z",
-   "lastSuccess": "2026-12-19T16:57:13.010Z",
-   "ms": 215
+   "checkedAt": "2026-12-20T17:11:25.453Z",
+   "lastSuccess": "2026-12-20T17:11:25.453Z",
+   "ms": 229
   },
   {
    "id": "tres_museos",
    "name": "3 Museos",
    "home": "https://www.3museos.com/eventos/",
-   "ok": true,
-   "count": 4,
-   "error": null,
-   "checkedAt": "2026-12-19T16:57:13.226Z",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403 en https://www.3museos.com/eventos/",
+   "checkedAt": "2026-12-20T17:11:25.682Z",
    "lastSuccess": "2026-12-19T16:57:13.226Z",
-   "ms": 1138
+   "ms": 3440
   },
   {
    "id": "cintermex",
@@ -153,31 +153,31 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:14.364Z",
-   "lastSuccess": "2026-12-19T16:57:14.364Z",
-   "ms": 1002
+   "checkedAt": "2026-12-20T17:11:29.123Z",
+   "lastSuccess": "2026-12-20T17:11:29.123Z",
+   "ms": 752
   },
   {
    "id": "foro_corona",
    "name": "Foro Corona",
    "home": "https://www.forocorona.com/cartelera",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:15.367Z",
-   "lastSuccess": "2026-12-19T16:57:15.367Z",
-   "ms": 130
+   "checkedAt": "2026-12-20T17:11:29.874Z",
+   "lastSuccess": "2026-12-20T17:11:29.874Z",
+   "ms": 197
   },
   {
    "id": "fever",
    "name": "Fever",
    "home": "https://feverup.com/es/monterrey",
    "ok": true,
-   "count": 52,
+   "count": 48,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:15.498Z",
-   "lastSuccess": "2026-12-19T16:57:15.498Z",
-   "ms": 7249
+   "checkedAt": "2026-12-20T17:11:30.071Z",
+   "lastSuccess": "2026-12-20T17:11:30.071Z",
+   "ms": 13470
   },
   {
    "id": "primetickets",
@@ -186,9 +186,9 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:22.747Z",
-   "lastSuccess": "2026-12-19T16:57:22.747Z",
-   "ms": 243
+   "checkedAt": "2026-12-20T17:11:43.542Z",
+   "lastSuccess": "2026-12-20T17:11:43.542Z",
+   "ms": 386
   },
   {
    "id": "osuanl",
@@ -197,9 +197,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-19T16:57:22.990Z",
+   "checkedAt": "2026-12-20T17:11:43.929Z",
    "lastSuccess": "2026-12-03T15:00:50.652Z",
-   "ms": 1469
+   "ms": 23985
   },
   {
    "id": "ballet_mty",
@@ -208,9 +208,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-19T16:57:24.459Z",
+   "checkedAt": "2026-12-20T17:12:07.914Z",
    "lastSuccess": "2026-12-14T03:43:45.191Z",
-   "ms": 3646
+   "ms": 10341
   },
   {
    "id": "sanpedro_vive",
@@ -219,32 +219,31 @@
    "ok": true,
    "count": 38,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:28.105Z",
-   "lastSuccess": "2026-12-19T16:57:28.105Z",
-   "ms": 1137
+   "checkedAt": "2026-12-20T17:12:18.255Z",
+   "lastSuccess": "2026-12-20T17:12:18.255Z",
+   "ms": 959
   },
   {
    "id": "sanpedro_parques",
    "name": "San Pedro + Parques",
    "home": "https://sanpedroparques.mx/calendario-eventos/",
-   "ok": true,
-   "count": 11,
-   "error": null,
-   "checkedAt": "2026-12-19T16:57:29.242Z",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed",
+   "checkedAt": "2026-12-20T17:12:19.215Z",
    "lastSuccess": "2026-12-19T16:57:29.242Z",
-   "warning": "Ya publicaron el PDF de un mes nuevo: pídele a Claude que lo capture",
-   "ms": 4381
+   "ms": 23968
   },
   {
    "id": "chipinque",
    "name": "Chipinque",
    "home": "https://www.chipinque.org.mx/inicio/eventos",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": null,
-   "checkedAt": "2026-12-19T16:57:33.623Z",
-   "lastSuccess": "2026-12-19T16:57:33.623Z",
-   "ms": 370
+   "checkedAt": "2026-12-20T17:12:43.184Z",
+   "lastSuccess": "2026-12-20T17:12:43.184Z",
+   "ms": 140
   }
  ],
  "notIncluded": [
@@ -529,26 +528,6 @@
    "firstSeen": "2026-10-14T12:42:57.871Z"
   },
   {
-   "id": "268b68df4f09",
-   "skey": "lo que quiero que no cambie|museos",
-   "title": "Lo que quiero que no cambie",
-   "start": "2026-10-20T18:00",
-   "end": "2027-01-23",
-   "venue": "3 Museos",
-   "city": "Monterrey",
-   "category": "Otros",
-   "price": null,
-   "image": "https://www.3museos.com/wp-content/uploads/2026/10/foto-no-cambie-720x540.jpg",
-   "sources": [
-    {
-     "id": "tres_museos",
-     "url": "https://www.3museos.com/?eventos=lo-que-quiero-que-no-cambie"
-    }
-   ],
-   "url": "https://www.3museos.com/?eventos=lo-que-quiero-que-no-cambie",
-   "firstSeen": "2026-12-19T16:57:34.101Z"
-  },
-  {
    "id": "c574beefc1d8",
    "skey": "espacio entre espacios chuma montemayor|conarte centro",
    "title": "El espacio entre los espacios. Chuma Montemayor",
@@ -698,1336 +677,6 @@
    ],
    "url": "http://www.fanparty.mx",
    "firstSeen": "2026-12-02T10:44:22.695Z"
-  },
-  {
-   "id": "805956d9bb9d",
-   "skey": "full body challenge|parque base",
-   "title": "FULL BODY CHALLENGE",
-   "start": "2026-12-19T06:30",
-   "end": null,
-   "venue": "Parque Base Huasteca",
-   "city": "Santa Catarina",
-   "category": "Deportes",
-   "price": null,
-   "tickets": "https://www.superboletos.com/landing-evento/BEZ7fpPD-1Bd34wHNhigfA",
-   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT154223.webp?v=20261203122358",
-   "description": null,
-   "onsale": null,
-   "promo": null,
-   "sources": [
-    {
-     "id": "superboletos",
-     "url": "https://www.superboletos.com/landing-evento/BEZ7fpPD-1Bd34wHNhigfA"
-    }
-   ],
-   "url": "https://www.superboletos.com/landing-evento/BEZ7fpPD-1Bd34wHNhigfA",
-   "firstSeen": "2026-12-05T20:21:59.755Z"
-  },
-  {
-   "id": "53dcf2a46dad",
-   "skey": "papalote museo nino|papalote museo",
-   "title": "Papalote Museo del Niño",
-   "venue": "Papalote Museo del Niño-Monterrey",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/792aa47c-f0b7-11f0-9df4-6a0a9b9dd72d.jpeg",
-   "start": "2026-12-19T10:00",
-   "end": "2027-02-10T10:00",
-   "price": "Desde $170",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/338223"
-    }
-   ],
-   "url": "https://feverup.com/m/338223",
-   "firstSeen": "2026-11-11T19:33:09.595Z"
-  },
-  {
-   "id": "ad01e434ec56",
-   "skey": "salvando navidad parque fundidora street escape|parque fundidora",
-   "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
-   "venue": "Parque Fundidora",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
-   "start": "2026-12-19T10:30",
-   "end": "2027-01-10T20:30",
-   "price": "Desde $600",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/850406"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
-    }
-   ],
-   "url": "https://feverup.com/m/850406",
-   "firstSeen": "2026-11-19T20:29:59.668Z",
-   "moreDatesAt": "2026-12-16T05:54:08.672Z"
-  },
-  {
-   "id": "1532a509f713",
-   "skey": "virtuality world cumpleanos infantiles|galerias valle",
-   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
-   "venue": "Galerías Valle Oriente",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
-   "start": "2026-12-19T11:00",
-   "end": "2027-01-31T19:00",
-   "price": "Desde $635",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/612272"
-    }
-   ],
-   "url": "https://feverup.com/m/612272",
-   "firstSeen": "2000-01-01T00:00:00Z"
-  },
-  {
-   "id": "e8d57b853180",
-   "skey": "super paquete museo documental imax laser|papalote museo",
-   "title": "Super Paquete: Museo + Documental IMAX Laser",
-   "venue": "Papalote Museo del Niño-Monterrey",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
-   "start": "2026-12-19T11:40",
-   "end": "2027-02-10T16:40",
-   "price": null,
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/341894"
-    }
-   ],
-   "url": "https://feverup.com/m/341894",
-   "firstSeen": "2026-11-11T19:33:09.595Z"
-  },
-  {
-   "title": "¡A Belén por Teleférico! Una Pastorela en las Grutas de García",
-   "venue": "Grutas de García",
-   "city": "García",
-   "category": "Experiencias",
-   "price": null,
-   "tickets": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia",
-   "image": null,
-   "description": "Fecha: Del 4 al 27 de diciembre de 2026, en las siguientes fechas: • Viernes 4, sábado 5 y domingo 6 de diciembre. • Viernes 11, sábado 12 y domingo 13 de diciembre. • Viernes 18, sábado 19 y domingo 20 de diciembre. • Sábado 26 y domingo 27 de diciembre. Hora: 12:00 y 15:00 horas Lugar: Grutas de García Dirección del evento: Camino a Grutas de García, 66020 García, N.L. Zonas y Precios: • Adolescentes y Adultos: $400 • Infantil: $250 (Precios más cargos por servicio) *Niños a partir de 2 años hasta 10 años, pagan boleto. A partir de 11 años se paga boleto de adolescente y adulto.",
-   "start": "2026-12-19T12:00",
-   "end": "2026-12-27T15:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    }
-   ],
-   "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia",
-   "skey": "belen teleferico una pastorela grutas garcia|grutas garcia",
-   "id": "bbcafc7a451b",
-   "dates": [
-    {
-     "start": "2026-12-19T12:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-19T15:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-20T12:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-20T15:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-26T12:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-26T15:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-27T12:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    },
-    {
-     "start": "2026-12-27T15:00",
-     "end": null,
-     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
-    }
-   ],
-   "firstSeen": "2026-11-19T20:29:59.668Z"
-  },
-  {
-   "title": "Candlelight: Clásicos de Navidad",
-   "venue": "Museo de Historia Mexicana",
-   "city": "Monterrey",
-   "category": "Música",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
-   "start": "2026-12-19T12:00",
-   "end": "2026-12-26T21:59",
-   "price": "$710 – $1,470",
-   "demand": "alta",
-   "demandWhy": "últimos boletos",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200030442788011"
-    },
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/121409"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200030442788011",
-   "skey": "candlelight clasicos navidad|museo historia",
-   "id": "111aa0487ae3",
-   "dates": [
-    {
-     "start": "2026-12-19T12:00",
-     "end": null,
-     "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200030442788011"
-    },
-    {
-     "start": "2026-12-19T19:00",
-     "end": null,
-     "url": "https://feverup.com/m/121409",
-     "avail": "ultimos",
-     "left": 1
-    },
-    {
-     "start": "2026-12-26T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/121409",
-     "price": "$670 – $1,470"
-    }
-   ],
-   "firstSeen": "2000-01-01T00:00:00Z",
-   "moreDatesAt": "2026-11-21T19:07:15.922Z"
-  },
-  {
-   "id": "dd2c850e488a",
-   "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
-   "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
-   "venue": "Parque Rufino Tamayo",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
-   "start": "2026-12-19T12:00",
-   "end": "2027-05-02T17:00",
-   "price": "Desde $370",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/287670"
-    }
-   ],
-   "url": "https://feverup.com/m/287670",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "9b716f10c417",
-   "skey": "fuga prisionero san pedro|parque capitan",
-   "title": "La Fuga del Prisionero - San Pedro",
-   "venue": "Parque El Capitán",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
-   "start": "2026-12-19T12:00",
-   "end": "2027-05-16T18:00",
-   "price": "Desde $530",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/629878"
-    }
-   ],
-   "url": "https://feverup.com/m/629878",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "title": "Taller I Una Navidad llena de color",
-   "start": "2026-12-19T12:00",
-   "end": "2026-12-30T17:00",
-   "venue": "Niños CONARTE",
-   "city": "Monterrey",
-   "category": "Talleres y charlas",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Slider_NaviTaller-700x360.jpg",
-   "description": "Un despacio para disfrutar en familia y fortalecer los lazos afectivos mediante experiencias de creación artística y lectura Del 19 al 30 de diciembre Sábados, domingos, martes y miércoles I 12:00 y 17:00 h Duración 1 hora Para toda la familia",
-   "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    }
-   ],
-   "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/",
-   "skey": "taller una navidad llena color|ninos conarte",
-   "id": "de3636c0587b",
-   "dates": [
-    {
-     "start": "2026-12-19T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-19T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-20T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-20T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-22T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-22T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-23T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-23T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-26T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-26T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-27T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-27T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-29T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-29T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-30T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    },
-    {
-     "start": "2026-12-30T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-una-navidad-llena-de-color/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "id": "cfc2d31b3bab",
-   "skey": "dune parte imax 43|papalote museo",
-   "title": "Dune Parte 3 - IMAX 1.43",
-   "venue": "Papalote Museo del Niño-Monterrey",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87007826-ac80-11f1-9361-8e3fc9312c1a.jpg",
-   "start": "2026-12-19T13:00",
-   "end": "2026-12-30T21:10",
-   "price": "Desde $175",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/752770"
-    }
-   ],
-   "url": "https://feverup.com/m/752770",
-   "firstSeen": "2026-11-25T21:37:37.383Z"
-  },
-  {
-   "id": "d0cf6e7b70ca",
-   "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
-   "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
-   "venue": "Museo del Acero horno 3",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
-   "start": "2026-12-19T13:00",
-   "end": "2027-06-06T19:00",
-   "price": "Desde $530",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/638206"
-    }
-   ],
-   "url": "https://feverup.com/m/638206",
-   "firstSeen": "2026-12-18T17:41:48.884Z"
-  },
-  {
-   "title": "Ray Gunn",
-   "start": "2026-12-19T13:30",
-   "end": "2026-12-27T20:15",
-   "times": [
-    "13:30"
-   ],
-   "venue": "Sala 1, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Ray-Gunn-Imagen-700x360.jpg",
-   "description": "Ray Gunn es una película animada de misterio, ciencia ficción y estilo noir dirigida por Brad Bird, donde Raymond Gunn, el último detective privado humano en una metrópolis retrofuturista, investiga un caso que mezcla asesinatos, conspiraciones alienígenas y a la estrella Venus Nova. Miércoles 16 de diciembre SUBTITULADA Jueves 17 de diciembre DOBLADA Viernes 18 de diciembre SUBTITULADA Sábado 19 de diciembre DOBLADA Domingo 20 de diciembre DOBLADA Domingo 20 de diciembre SUBTITULADA Miércoles 23 de diciembre SUBTITULADA Sábado 26 de diciembre DOBLADA Domingo 27 de diciembre SUBTITULADA…",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/ray-gunn/",
-   "skey": "ray gunn|sala cineteca",
-   "id": "1602ad9e12b3",
-   "dates": [
-    {
-     "start": "2026-12-19T13:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    },
-    {
-     "start": "2026-12-20T13:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    },
-    {
-     "start": "2026-12-23T18:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    },
-    {
-     "start": "2026-12-26T14:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    },
-    {
-     "start": "2026-12-27T20:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/ray-gunn/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "Fragmentos de olvido",
-   "start": "2026-12-19T14:15",
-   "end": "2026-12-27T14:15",
-   "times": [
-    "14:15"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Fragmentos-de-Olvido-Imagen-1.jpg",
-   "description": "David, un terapeuta experto en alterar la memoria, intentará salvar a su moribunda esposa, implantando sus memorias en el cuerpo de una paciente inocente. Pero nada resultará como esperaba, viéndose envuelto en una oscura y dolorosa espiral sin salida.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/",
-   "skey": "fragmentos olvido|sala cineteca",
-   "id": "167534ba06ff",
-   "dates": [
-    {
-     "start": "2026-12-19T14:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/"
-    },
-    {
-     "start": "2026-12-20T16:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/"
-    },
-    {
-     "start": "2026-12-26T16:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/"
-    },
-    {
-     "start": "2026-12-27T14:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/fragmentos-de-olvido/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "id": "999722372e93",
-   "skey": "cortos cineteca|sala cineteca",
-   "title": "Cortos en Cineteca",
-   "start": "2026-12-19T15:45",
-   "end": null,
-   "times": [
-    "15:45"
-   ],
-   "venue": "Sala 1, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Cortos-en-Cinteca-Imagen-1-700x360.png",
-   "description": "Presentación especial de dos cortometrajes originales en 16 mm transferidos al formato DCP. AMOR MODERNO Basado en un relato de D. H. Lawrence. Nabuco regresa después de muchos años a San Miguel, finalmente a confesarle su amor a Mariela. HOMBRE LLORÓN (LA ÚLTIMA DANZA) La luna como su testigo, Blanca quema sus cartas y baila con el hombre llorón.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/cortos-en-cineteca/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/cortos-en-cineteca/",
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "El Cascanueces — Ballet de Monterrey",
-   "start": "2026-12-19T16:00",
-   "end": "2026-12-20T19:00",
-   "venue": "Showcenter Complex",
-   "city": "San Pedro Garza García",
-   "category": "Teatro",
-   "price": "$400 – $850",
-   "tickets": "https://www.superboletos.com/landing-evento/OlLAqQOM6ldMsmIn5p_oBg",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/El-Cascanueces-—-Ballet-de-Monterrey.webp",
-   "description": "Calificación promedio Aún no hay calificación El Ballet de Monterrey presenta el clásico navideño con música de Piotr Ilich Tchaikovsky, coreografía de Luis Serrano basada en la original de Lev Ivanov y dirección artística de Yosvani Ramos. Clarita recibe un Cascanueces de su padrino Drosselmeyer y, dormida, vive una aventura mágica: la batalla contra el Rey Ratón, el viaje al Mundo de las Nieves y al País de las Golosinas con el Hada de Azúcar. Espectáculo para todo público, de unas dos horas; última temporada de la producción actual de la compañía.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-19/"
-    },
-    {
-     "id": "superboletos",
-     "url": "https://www.superboletos.com/landing-evento/OlLAqQOM6ldMsmIn5p_oBg"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-19/",
-   "skey": "cascanueces ballet|showcenter complex",
-   "id": "6c1db8aac342",
-   "dates": [
-    {
-     "start": "2026-12-19T16:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-19/"
-    },
-    {
-     "start": "2026-12-20T12:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/1/"
-    },
-    {
-     "start": "2026-12-20T17:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/2/"
-    }
-   ],
-   "firstSeen": "2026-10-14T12:42:57.871Z",
-   "moreDatesAt": "2026-12-15T10:00:45.793Z"
-  },
-  {
-   "title": "Tihany Spectacular Monterrey",
-   "venue": "Circo Tihany Monterrey",
-   "city": "Monterrey",
-   "category": "Familiar",
-   "price": null,
-   "tickets": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
-   "image": null,
-   "description": "Tihany ha creado un nuevo concepto estético dentro del circo con elevados niveles de elegancia, plasticidad y belleza, logrando modernizar esta arte. Reúne lo mejor del ilusionismo, la danza y los prodigios del circo, en uno de los espectáculos más exquisitos que a la fecha se hayan producido bajo una carpa en todo el mundo, incorporando elementos escénicos y tecnológicos acorde a los cánones contemporáneos. El espectáculo AbraKdabra fue creado para la conmemoración de los 50 años del circo Tihany mezclando clásicos y la modernidad, con artistas procedentes de 20 países.",
-   "start": "2026-12-19T16:00",
-   "end": "2026-12-27T21:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    }
-   ],
-   "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
-   "skey": "tihany spectacular|circo tihany",
-   "id": "ce20033bba04",
-   "dates": [
-    {
-     "start": "2026-12-19T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-19T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-20T12:30",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-20T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-20T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-22T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-22T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-23T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-23T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-25T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-25T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-26T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-26T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T12:30",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    }
-   ],
-   "firstSeen": "2026-12-04T20:42:14.992Z",
-   "moreDatesAt": "2026-12-16T21:00:35.227Z"
-  },
-  {
-   "title": "Diplo en el reino de los dibujos perdidos",
-   "start": "2026-12-19T16:15",
-   "end": "2026-12-23T16:15",
-   "times": [
-    "16:15"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Diplo-Poster-Imagen-1.jpg",
-   "description": "La historia sigue a Diplo, un pequeño dinosaurio curioso y valiente cuyo mundo empieza a borrarse misteriosamente tras la desaparición de sus padres. Para salvar su entorno y encontrarlos, emprende un viaje lleno de humor y fantasía más allá de los límites de su imaginación. Jueves 17 de diciembre SUBTITULADA Sábado 19 de diciembre DOBLADA Domingo 20 de diciembre DOBLADA Miércoles 23 de diciembre SUBTITULADA",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/dilplo-en-el-reino-de-los-dibujos-perdidos/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/dilplo-en-el-reino-de-los-dibujos-perdidos/",
-   "skey": "diplo reino dibujos perdidos|sala cineteca",
-   "id": "c778cd37a485",
-   "dates": [
-    {
-     "start": "2026-12-19T16:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/dilplo-en-el-reino-de-los-dibujos-perdidos/"
-    },
-    {
-     "start": "2026-12-20T14:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/dilplo-en-el-reino-de-los-dibujos-perdidos/"
-    },
-    {
-     "start": "2026-12-23T16:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/dilplo-en-el-reino-de-los-dibujos-perdidos/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "¿A donde vamos coyote?",
-   "start": "2026-12-19T17:00",
-   "end": "2026-12-20T19:30",
-   "times": [
-    "17:00"
-   ],
-   "venue": "Sala 3, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/A-donde-vamos-coyote-Imagen-1-700x360.jpg",
-   "description": "Documental acerca de Marisela y Ely, que dedican todos los fines de semana a explorar el desierto de Arizona en busca de los cuerpos de migrantes que intentaron llegar al país desde México a pie.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/a-donde-vamos-coyote/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/a-donde-vamos-coyote/",
-   "skey": "donde vamos coyote|sala cineteca",
-   "id": "b051f88a7a95",
-   "dates": [
-    {
-     "start": "2026-12-19T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/a-donde-vamos-coyote/"
-    },
-    {
-     "start": "2026-12-20T19:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/a-donde-vamos-coyote/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "id": "234600af9fe8",
-   "skey": "chipinque noche picnic bosque pastorela fechas disponibles|chipinque reserva",
-   "title": "Chipinque de Noche: Picnic en el bosque + Pastorela. ¡2 fechas disponibles!",
-   "end": null,
-   "venue": "Chipinque · Reserva Natural Chipinque",
-   "city": "San Pedro Garza García",
-   "category": "Experiencias",
-   "price": "$200",
-   "image": "https://chipinque-api-prod.onrender.com/media/products/1cc066ae-3556-4a62-92d2-878a3fa21e8c.webp",
-   "description": "Experiencias. Disfruta una noche especial en Chipinque de Noche, una experiencia para compartir en familia que combina la naturaleza, la gastronomía y el teatro. Trae tus propios alimentos para disfrutar de un picnic en el bosque o aprovecha la venta de comida y bebidas que tendremos durante el evento. La noche continúa con la Pastorela: “¿Cómo te quedó el ojo, Lucifer?” , una puesta en escena llena de personajes, humor y aventuras, donde las fuerzas del bien y del mal se enfrentan para evitar que los pastores lleguen a su destino. A través de situaciones inesperadas, descubriremos la importan",
-   "start": "2026-12-19T17:00",
-   "sources": [
-    {
-     "id": "chipinque",
-     "url": "https://www.chipinque.org.mx/inicio/eventos"
-    }
-   ],
-   "url": "https://www.chipinque.org.mx/inicio/eventos",
-   "firstSeen": "2026-11-18T20:26:18.655Z"
-  },
-  {
-   "title": "Santa y la carta de navidad",
-   "venue": "Dramatico.Mx",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad",
-   "image": null,
-   "description": "REGRESA A MONTERREY el cuento favorito en Navidad. Una mágica experiencia que no puedes perderte. Todos le escribimos una carta a Santa Claus, pero ¿Qué sucede cuando una carta no llega al Polo Norte?. Santa y sus duendes harán lo imposible para que todos los niños tengan un regalo para jugar, compartir y divertirse en familia. TRAE TU CARTA A SANTA Y TÓMATE LA FOTO !!!",
-   "start": "2026-12-19T17:00",
-   "end": "2026-12-20T17:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad"
-    }
-   ],
-   "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad",
-   "skey": "santa carta navidad|dramatico mx",
-   "id": "66735518bc6a",
-   "dates": [
-    {
-     "start": "2026-12-19T17:00",
-     "end": null,
-     "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad"
-    },
-    {
-     "start": "2026-12-20T17:00",
-     "end": null,
-     "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad"
-    }
-   ],
-   "firstSeen": "2026-11-10T19:40:15.043Z"
-  },
-  {
-   "title": "I Love Boosters: Amantes de lo Ajeno",
-   "start": "2026-12-19T17:45",
-   "end": "2026-12-27T16:15",
-   "times": [
-    "17:45"
-   ],
-   "venue": "Sala 1, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Amantes-de-lo-Ajeno-Imagen-scaled-e1797443916798-700x360.jpg",
-   "description": "Velvet Gang es un grupo juvenil que se dedica a robar en grandes almacenes y que tiene en el punto de mira a una reputada directora ejecutiva de una marca de diseño conocida por su carácter despiadado .",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/",
-   "skey": "love boosters amantes lo ajeno|sala cineteca",
-   "id": "5e03151c5b16",
-   "dates": [
-    {
-     "start": "2026-12-19T17:45",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    },
-    {
-     "start": "2026-12-20T20:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    },
-    {
-     "start": "2026-12-23T16:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    },
-    {
-     "start": "2026-12-26T18:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    },
-    {
-     "start": "2026-12-27T16:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/i-love-boosters-amantes-de-lo-ajeno/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "An Idiot’s Guide to Wine: Comedia entre copas",
-   "venue": "Saxy Jazz",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/aea349e2-794c-11f1-9162-f6ecba384b1c.jpg",
-   "start": "2026-12-19T18:00",
-   "end": "2027-02-13T22:10",
-   "price": "$570 – $950",
-   "demand": "alta",
-   "demandWhy": "funciones agotadas",
-   "soldOut": true,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/649100"
-    }
-   ],
-   "url": "https://feverup.com/m/649100",
-   "skey": "an idiot guide to wine comedia entre copas|saxy jazz",
-   "id": "c288bf528456",
-   "dates": [
-    {
-     "start": "2026-12-19T18:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100",
-     "avail": "agotado",
-     "left": 0
-    },
-    {
-     "start": "2026-12-19T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100",
-     "avail": "ultimos",
-     "left": 4
-    },
-    {
-     "start": "2027-01-22T18:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100"
-    },
-    {
-     "start": "2027-01-22T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100"
-    },
-    {
-     "start": "2027-01-30T18:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100",
-     "avail": "ultimos",
-     "left": 27
-    },
-    {
-     "start": "2027-01-30T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100"
-    },
-    {
-     "start": "2027-02-13T18:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100"
-    },
-    {
-     "start": "2027-02-13T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/649100"
-    }
-   ],
-   "firstSeen": "2000-01-01T00:00:00Z",
-   "moreDatesAt": "2026-11-19T20:29:59.668Z"
-  },
-  {
-   "title": "Hombres íntegros",
-   "start": "2026-12-19T18:15",
-   "end": "2026-12-27T16:00",
-   "times": [
-    "18:15"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Hombres-Integros-Imagen-1-e1796620576400-700x360.jpg",
-   "description": "Alf, de 17 años, vuelve a su colegio católico después de un año fuera. Ya no se relaciona con sus compañeros, que son populares y atléticos. Se siente atraído por Oliver, un alumno gay. En un intento por disipar los rumores sobre su predisposición, se relaciona con sus antiguos amigos y acaba cometiendo un crimen para demostrar que sigue perteneciendo al grupo.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/hombres-integros/",
-   "skey": "hombres integros|sala cineteca",
-   "id": "8a2da71d22ec",
-   "dates": [
-    {
-     "start": "2026-12-19T18:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    },
-    {
-     "start": "2026-12-20T18:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    },
-    {
-     "start": "2026-12-23T18:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    },
-    {
-     "start": "2026-12-26T14:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    },
-    {
-     "start": "2026-12-27T16:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/hombres-integros/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "Doce lunas",
-   "start": "2026-12-19T19:30",
-   "end": "2026-12-20T17:00",
-   "times": [
-    "19:30"
-   ],
-   "venue": "Sala 3, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/11/Doce-lunas-Imagen-scaled-e1794952279567-700x360.jpg",
-   "description": "Sofía, una arquitecta de 40 años en la Ciudad de México, enfrenta una pérdida personal, problemas de fertilidad y un conflicto con su identidad mientras su vida se desmorona, lo que la obliga a buscar fortaleza interior y el autodescubrimiento.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/doce-lunas/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/doce-lunas/",
-   "skey": "doce lunas|sala cineteca",
-   "id": "1a2ea01848ef",
-   "dates": [
-    {
-     "start": "2026-12-19T19:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/doce-lunas/"
-    },
-    {
-     "start": "2026-12-20T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/doce-lunas/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "title": "La Eterna Adolescente",
-   "start": "2026-12-19T20:00",
-   "end": "2026-12-27T18:15",
-   "times": [
-    "20:00"
-   ],
-   "venue": "Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/La-Eterna-Adolescente-Imagen-e1797443040965-700x360.jpg",
-   "description": "La alarmante melancolía de Gema reúne a sus tres hijos en vísperas de una Navidad inusualmente fría en Guadalajara. Tras años de tratarse como desconocidos, el empolvado archivo familiar los hará revivir el recuerdo más doloroso de la familia. Durante este espontáneo y catártico fin de semana se restaurarán los lazos que la familia creía haber perdido.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/",
-   "skey": "eterna adolescente|cineteca alejandra",
-   "id": "799cee86d6dd",
-   "dates": [
-    {
-     "start": "2026-12-19T20:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    },
-    {
-     "start": "2026-12-20T16:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    },
-    {
-     "start": "2026-12-23T20:45",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    },
-    {
-     "start": "2026-12-26T16:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    },
-    {
-     "start": "2026-12-27T18:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/la-eterna-adolescente/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
-   "id": "2ffb9d2aebeb",
-   "skey": "preventa especial krampuztanznacht collision winter edition|patio barrio",
-   "title": "PREVENTA ESPECIAL: Krampuztanznacht: Collision Winter Edition",
-   "start": "2026-12-19T20:00",
-   "end": null,
-   "venue": "Patio Barrio",
-   "city": "Monterrey",
-   "category": "Otros",
-   "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvY2MxMjUwN2RiZWExZTQzYWY1OTdkNDcxZjczODllMzJmMTdjMTlhNzRkYzAzZjNkZTA5Mjk2ZmRhZTRlNzAyYy1yaW1nLXcxMjAwLWg2MDAtZGMxODA4MDgtZ21pci5qcGc_dj0xNzk2ODkwNTY3.avif",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/preventa-especial-krampuztanznacht-collision-winter-edition/100002006351715992"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/preventa-especial-krampuztanznacht-collision-winter-edition/100002006351715992",
-   "firstSeen": "2026-12-12T05:47:10.789Z"
-  },
-  {
-   "title": "Lady Quesos en Monterrey",
-   "start": "2026-12-19T20:30",
-   "end": "2027-01-30T22:00",
-   "venue": "Teatro Nena Delgado",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$700",
-   "tickets": "https://arema.mx/e/18059-lady-quesos-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/10/LADY-QUESOS.jpg",
-   "description": "Calificación promedio Aún no hay calificación Lady Quesos en Monterrey Quesos Quetita es un negocio familiar que inició desde abajo, pero gracias a su dueña Cristina (Nena Delgado) se convirtió en una gran empresa, en la que “trabajan” sus inútiles hijos Neto (Renán Moreno) y Miguel (Pablo Morton), quienes sólo crean problemas. Pero la asistente Yolita (Yudith González) mantiene en orden la oficina. Llega Irasema (Irma González) representando a Cheese International y le ofrece a la dueña comprarle la empresa. Y esto desata situaciones de mucha comicidad.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-19/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-19/",
-   "skey": "lady quesos|teatro nena",
-   "id": "3069400ad6ee",
-   "dates": [
-    {
-     "start": "2026-12-19T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-19/"
-    },
-    {
-     "start": "2026-12-24T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-24/"
-    },
-    {
-     "start": "2026-12-26T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-26/"
-    },
-    {
-     "start": "2026-12-31T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-31/"
-    },
-    {
-     "start": "2027-01-02T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
-    },
-    {
-     "start": "2027-01-07T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-07/"
-    },
-    {
-     "start": "2027-01-09T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-09/"
-    },
-    {
-     "start": "2027-01-14T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-14/"
-    },
-    {
-     "start": "2027-01-16T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-16/"
-    },
-    {
-     "start": "2027-01-21T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-21/"
-    },
-    {
-     "start": "2027-01-23T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-23/"
-    },
-    {
-     "start": "2027-01-28T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-28/"
-    },
-    {
-     "start": "2027-01-30T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-30/"
-    }
-   ],
-   "firstSeen": "2026-10-30T12:54:13.354Z"
-  },
-  {
-   "title": "Candlelight: Las Cuatro Estaciones de Vivaldi",
-   "venue": "Museo de Historia Mexicana",
-   "city": "Monterrey",
-   "category": "Música",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7c807528-1ab3-11f0-9eff-324ba1e3eb01.jpg",
-   "start": "2026-12-19T21:00",
-   "end": "2027-01-29T22:00",
-   "price": "$710 – $1,470",
-   "demand": "alta",
-   "demandWhy": "últimos boletos",
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/114535"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/candlelight-las-cuatro-estaciones-de-vivaldi/2700025891383724"
-    }
-   ],
-   "url": "https://feverup.com/m/114535",
-   "skey": "candlelight cuatro estaciones vivaldi|museo historia",
-   "id": "e3504025f814",
-   "dates": [
-    {
-     "start": "2026-12-19T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/114535",
-     "avail": "ultimos",
-     "left": 26
-    },
-    {
-     "start": "2027-01-29T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/114535",
-     "price": "$590 – $1,400"
-    }
-   ],
-   "firstSeen": "2000-01-01T00:00:00Z",
-   "moreDatesAt": "2026-11-05T19:54:14.868Z"
-  },
-  {
-   "id": "cf1eb38f2c3f",
-   "skey": "cuca|cafe iguana",
-   "title": "Cuca en Monterrey",
-   "venue": "Café Iguana",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "tickets": "https://arema.mx/e/21542-cuca-en-monterrey",
-   "image": null,
-   "description": "Fecha: 19 de diciembre de 2026 Hora: 21:00 hrs Lugar: Café Iguana Dirección del evento: C. Diego de Montemayor 927-Sur, Barrio Antiguo, Centro, 64000 Monterrey, N.L. Zonas y Precios: • General: $1,000 (Precios más cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. - Jardin 85: Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
-   "start": "2026-12-19T21:00",
-   "end": "2026-12-19T21:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21542-cuca-en-monterrey"
-    }
-   ],
-   "url": "https://arema.mx/e/21542-cuca-en-monterrey",
-   "firstSeen": "2026-10-22T12:42:57.169Z"
-  },
-  {
-   "id": "ef43a30d85bc",
-   "skey": "firma|arena",
-   "title": "La Firma",
-   "start": "2026-12-19T21:00",
-   "end": "2026-12-20T00:00",
-   "venue": "Arena Monterrey",
-   "city": "Monterrey",
-   "price": null,
-   "image": "https://conciertosenmonterrey.com/media/2026/09/la-firma-arena-monterrey-2026.jpg",
-   "genre": null,
-   "description": "La Firma en Arena Monterrey, 19 de diciembre, 2026. Consulta toda la información y compra boletos.",
-   "category": "Música",
-   "sources": [
-    {
-     "id": "conciertos_mty",
-     "url": "https://conciertosenmonterrey.com/cartelera/la-firma-arena-monterrey-2026"
-    },
-    {
-     "id": "superboletos",
-     "url": "https://www.superboletos.com/landing-evento/UC7BBgICLn1Bj546rRhlAg"
-    }
-   ],
-   "tickets": "https://www.superboletos.com/landing-evento/UC7BBgICLn1Bj546rRhlAg",
-   "onsale": null,
-   "promo": null,
-   "url": "https://conciertosenmonterrey.com/cartelera/la-firma-arena-monterrey-2026",
-   "firstSeen": "2026-11-21T19:07:15.922Z"
-  },
-  {
-   "id": "5273eba445d6",
-   "skey": "palominos|escenario gnp",
-   "title": "Los Palominos",
-   "start": "2026-12-19T21:00",
-   "end": "2026-12-20T00:00",
-   "venue": "Escenario GNP Seguros",
-   "city": "Monterrey",
-   "price": null,
-   "image": "https://conciertosenmonterrey.com/media/2026/11/los-palominos-escenario-gnp-seguros-monterrey-2026.jpg",
-   "genre": null,
-   "description": "Los Palominos en Escenario GNP Seguros, 19 de diciembre, 2026. Consulta toda la información y compra boletos.",
-   "category": "Música",
-   "sources": [
-    {
-     "id": "conciertos_mty",
-     "url": "https://conciertosenmonterrey.com/cartelera/los-palominos-escenario-gnp-seguros-monterrey-2026"
-    },
-    {
-     "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/los-palominos-monterrey-19-12-2026/event/1400652AA80D7CE1"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/los-palominos/210001630977776"
-    }
-   ],
-   "url": "https://conciertosenmonterrey.com/cartelera/los-palominos-escenario-gnp-seguros-monterrey-2026",
-   "firstSeen": "2000-01-01T00:00:00Z"
-  },
-  {
-   "id": "23f5db290519",
-   "skey": "secreto bruja|foro corona",
-   "title": "Secreto de Bruja",
-   "start": "2026-12-19T21:00",
-   "end": null,
-   "venue": "Foro Corona Monterrey",
-   "city": "Col. Centro Monterrey",
-   "category": "Música",
-   "price": null,
-   "image": "https://s1.ticketm.net/dam/e/866/6e3bb025-1bac-469f-b459-7380b9f94866_RETINA_LANDSCAPE_16_9.jpg",
-   "sources": [
-    {
-     "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/mg-secreto-de-bruja-sin-acceso-col-centro-monterrey-19-12-2026/event/3D006523E73D6A46"
-    },
-    {
-     "id": "foro_corona",
-     "url": "https://www.forocorona.com/cartelera"
-    }
-   ],
-   "url": "https://www.ticketmaster.com.mx/mg-secreto-de-bruja-sin-acceso-col-centro-monterrey-19-12-2026/event/3D006523E73D6A46",
-   "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "title": "Mercado de La Fregonería",
@@ -2239,21 +888,15 @@
    "address": "7, Del Valle, San Pedro Garza García, Nuevo León, 66220, México",
    "city": "San Pedro Garza García",
    "category": "Familiar",
-   "price": "Entrada libre",
+   "price": null,
    "image": "https://minio-spgg-api.sanpedro.gob.mx/spgg-calendario/eventos/1f124788-e2ac-6880-8236-6c33773c8ec6.png",
    "description": "Un punto de encuentro dominical que promueve la movilidad activa, la vida saludable y la convivencia familiar. Cada domingo, la Calzada del Valle y Calzada Mauricio Fernández se transforman en un espacio peatonal donde las familias disfrutan de caminar, correr, andar en bici o simplemente relajarse al aire libre.",
    "sources": [
     {
      "id": "sanpedro_vive",
      "url": "https://vive.sanpedro.gob.mx/evento/1208"
-    },
-    {
-     "id": "sanpedro_parques",
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-4.l-L1"
     }
    ],
-   "free": true,
-   "freeVia": "San Pedro + Parques",
    "url": "https://vive.sanpedro.gob.mx/evento/1208",
    "firstSeen": "2026-10-11T12:26:52.848Z"
   },
@@ -2321,25 +964,25 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "0a04b5a55ee9",
-   "skey": "nuevo leon city hop on hop off hoho|banco mercantil",
-   "title": "Nuevo León City Tour Hop On/ Hop Off (HOHO)",
-   "venue": "Banco Mercantil",
+   "id": "d4a6c07a104d",
+   "skey": "papalote museo nino|papalote museo",
+   "title": "Papalote Museo del Niño",
+   "venue": "Papalote Museo del Niño-Monterrey",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87c34f14-7c69-11f1-8da7-96c04bb7bbb6.png",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/792aa47c-f0b7-11f0-9df4-6a0a9b9dd72d.jpeg",
    "start": "2026-12-20T10:00",
-   "end": "2026-12-30T10:00",
-   "price": "Desde $300",
+   "end": "2027-02-10T10:00",
+   "price": "Desde $170",
    "demand": null,
    "sources": [
     {
      "id": "fever",
-     "url": "https://feverup.com/m/685013"
+     "url": "https://feverup.com/m/338223"
     }
    ],
-   "url": "https://feverup.com/m/685013",
-   "firstSeen": "2026-12-03T15:01:03.962Z"
+   "url": "https://feverup.com/m/338223",
+   "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
    "title": "Ludoteca La Montaña",
@@ -2405,26 +1048,207 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "181ca7afd0c8",
-   "skey": "secret picnic experiencia inmersiva gastronomica autoguiada parque rufino tamayo|parque rufino",
-   "title": "Secret Picnic: Experiencia inmersiva y gastronómica autoguiada - Parque Rufino Tamayo",
-   "venue": "Parque Rufino Tamayo",
+   "id": "32b96ebd2035",
+   "skey": "salvando navidad parque fundidora street escape|parque fundidora",
+   "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
+   "venue": "Parque Fundidora",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9d46e3d6-8def-11f1-b5b7-d6889332287c.jpeg",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
    "start": "2026-12-20T11:00",
-   "end": "2027-03-25T11:00",
-   "price": "Desde $799",
+   "end": "2027-01-10T20:30",
+   "price": "Desde $600",
    "demand": null,
    "sources": [
     {
      "id": "fever",
-     "url": "https://feverup.com/m/707636"
+     "url": "https://feverup.com/m/850406"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
     }
    ],
-   "url": "https://feverup.com/m/707636",
-   "firstSeen": "2000-01-01T00:00:00Z",
-   "moreDatesAt": "2026-11-18T20:26:18.655Z"
+   "url": "https://feverup.com/m/850406",
+   "firstSeen": "2026-11-19T20:29:59.668Z",
+   "moreDatesAt": "2026-12-16T05:54:08.672Z"
+  },
+  {
+   "id": "003a9442ffdf",
+   "skey": "virtuality world cumpleanos infantiles|galerias valle",
+   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
+   "venue": "Galerías Valle Oriente",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
+   "start": "2026-12-20T11:00",
+   "end": "2027-01-31T19:00",
+   "price": "Desde $635",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/612272"
+    }
+   ],
+   "url": "https://feverup.com/m/612272",
+   "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
+   "id": "8d65ea0f4d2e",
+   "skey": "super paquete museo documental imax laser|papalote museo",
+   "title": "Super Paquete: Museo + Documental IMAX Laser",
+   "venue": "Papalote Museo del Niño-Monterrey",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
+   "start": "2026-12-20T11:40",
+   "end": "2027-02-10T16:40",
+   "price": null,
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/341894"
+    }
+   ],
+   "url": "https://feverup.com/m/341894",
+   "firstSeen": "2026-11-11T19:33:09.595Z"
+  },
+  {
+   "title": "¡A Belén por Teleférico! Una Pastorela en las Grutas de García",
+   "venue": "Grutas de García",
+   "city": "García",
+   "category": "Experiencias",
+   "price": null,
+   "tickets": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia",
+   "image": null,
+   "description": "Fecha: Del 4 al 27 de diciembre de 2026, en las siguientes fechas: • Viernes 4, sábado 5 y domingo 6 de diciembre. • Viernes 11, sábado 12 y domingo 13 de diciembre. • Viernes 18, sábado 19 y domingo 20 de diciembre. • Sábado 26 y domingo 27 de diciembre. Hora: 12:00 y 15:00 horas Lugar: Grutas de García Dirección del evento: Camino a Grutas de García, 66020 García, N.L. Zonas y Precios: • Adolescentes y Adultos: $400 • Infantil: $250 (Precios más cargos por servicio) *Niños a partir de 2 años hasta 10 años, pagan boleto. A partir de 11 años se paga boleto de adolescente y adulto.",
+   "start": "2026-12-20T12:00",
+   "end": "2026-12-27T15:30",
+   "sources": [
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    }
+   ],
+   "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia",
+   "skey": "belen teleferico una pastorela grutas garcia|grutas garcia",
+   "id": "bbcafc7a451b",
+   "dates": [
+    {
+     "start": "2026-12-20T12:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    },
+    {
+     "start": "2026-12-20T15:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    },
+    {
+     "start": "2026-12-26T12:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    },
+    {
+     "start": "2026-12-26T15:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    },
+    {
+     "start": "2026-12-27T12:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    },
+    {
+     "start": "2026-12-27T15:00",
+     "end": null,
+     "url": "https://arema.mx/e/21828-a-belen-por-teleferico!-una-pastorela-en-las-grutas-de-garcia"
+    }
+   ],
+   "firstSeen": "2026-11-19T20:29:59.668Z"
+  },
+  {
+   "id": "f1b50b47fbd6",
+   "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
+   "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
+   "venue": "Parque Rufino Tamayo",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
+   "start": "2026-12-20T12:00",
+   "end": "2027-05-02T17:00",
+   "price": "Desde $370",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/287670"
+    }
+   ],
+   "url": "https://feverup.com/m/287670",
+   "firstSeen": "2026-12-10T02:54:09.109Z"
+  },
+  {
+   "title": "El Cascanueces — Ballet de Monterrey",
+   "start": "2026-12-20T12:00",
+   "end": "2026-12-20T19:00",
+   "venue": "Showcenter Complex",
+   "city": "San Pedro Garza García",
+   "category": "Teatro",
+   "price": "$400 – $850",
+   "tickets": "https://www.superboletos.com/landing-evento/OlLAqQOM6ldMsmIn5p_oBg",
+   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/El-Cascanueces-—-Ballet-de-Monterrey.webp",
+   "description": "Calificación promedio Aún no hay calificación El Ballet de Monterrey presenta el clásico navideño con música de Piotr Ilich Tchaikovsky, coreografía de Luis Serrano basada en la original de Lev Ivanov y dirección artística de Yosvani Ramos. Clarita recibe un Cascanueces de su padrino Drosselmeyer y, dormida, vive una aventura mágica: la batalla contra el Rey Ratón, el viaje al Mundo de las Nieves y al País de las Golosinas con el Hada de Azúcar. Espectáculo para todo público, de unas dos horas; última temporada de la producción actual de la compañía.",
+   "sources": [
+    {
+     "id": "cartelera_escenica",
+     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/1/"
+    },
+    {
+     "id": "superboletos",
+     "url": "https://www.superboletos.com/landing-evento/OlLAqQOM6ldMsmIn5p_oBg"
+    }
+   ],
+   "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/1/",
+   "skey": "cascanueces ballet|showcenter complex",
+   "id": "6c1db8aac342",
+   "dates": [
+    {
+     "start": "2026-12-20T12:00",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/1/"
+    },
+    {
+     "start": "2026-12-20T17:00",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/el-cascanueces-ballet-de-monterrey/2026-12-20/2/"
+    }
+   ],
+   "firstSeen": "2026-10-14T12:42:57.871Z",
+   "moreDatesAt": "2026-12-15T10:00:45.793Z"
+  },
+  {
+   "id": "e33d243e8529",
+   "skey": "fuga prisionero san pedro|parque capitan",
+   "title": "La Fuga del Prisionero - San Pedro",
+   "venue": "Parque El Capitán",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
+   "start": "2026-12-20T12:00",
+   "end": "2027-05-16T18:00",
+   "price": "Desde $530",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/629878"
+    }
+   ],
+   "url": "https://feverup.com/m/629878",
+   "firstSeen": "2026-12-10T02:54:09.109Z"
   },
   {
    "title": "Recorridos Guiados",
@@ -2488,6 +1312,143 @@
     }
    ],
    "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
+   "title": "Tihany Spectacular Monterrey",
+   "venue": "Circo Tihany Monterrey",
+   "city": "Monterrey",
+   "category": "Familiar",
+   "price": null,
+   "tickets": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
+   "image": null,
+   "description": "Tihany ha creado un nuevo concepto estético dentro del circo con elevados niveles de elegancia, plasticidad y belleza, logrando modernizar esta arte. Reúne lo mejor del ilusionismo, la danza y los prodigios del circo, en uno de los espectáculos más exquisitos que a la fecha se hayan producido bajo una carpa en todo el mundo, incorporando elementos escénicos y tecnológicos acorde a los cánones contemporáneos. El espectáculo AbraKdabra fue creado para la conmemoración de los 50 años del circo Tihany mezclando clásicos y la modernidad, con artistas procedentes de 20 países.",
+   "start": "2026-12-20T12:30",
+   "end": "2026-12-27T21:30",
+   "sources": [
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    }
+   ],
+   "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
+   "skey": "tihany spectacular|circo tihany",
+   "id": "ce20033bba04",
+   "dates": [
+    {
+     "start": "2026-12-20T12:30",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-20T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-20T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-22T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-22T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-23T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-23T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-25T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-25T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-26T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-26T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T12:30",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    }
+   ],
+   "firstSeen": "2026-12-04T20:42:14.992Z",
+   "moreDatesAt": "2026-12-16T21:00:35.227Z"
+  },
+  {
+   "id": "c873d2841b5f",
+   "skey": "dune parte imax 43|papalote museo",
+   "title": "Dune Parte 3 - IMAX 1.43",
+   "venue": "Papalote Museo del Niño-Monterrey",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87007826-ac80-11f1-9361-8e3fc9312c1a.jpg",
+   "start": "2026-12-20T13:00",
+   "end": "2026-12-30T21:10",
+   "price": "Desde $175",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/752770"
+    }
+   ],
+   "url": "https://feverup.com/m/752770",
+   "firstSeen": "2026-11-25T21:37:37.383Z"
+  },
+  {
+   "id": "006b51fd0f44",
+   "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
+   "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
+   "venue": "Museo del Acero horno 3",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
+   "start": "2026-12-20T13:00",
+   "end": "2027-06-06T19:00",
+   "price": "Desde $530",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/638206"
+    }
+   ],
+   "url": "https://feverup.com/m/638206",
+   "firstSeen": "2026-12-18T17:41:48.884Z"
   },
   {
    "id": "28ed3f358121",
@@ -2556,24 +1517,60 @@
    "firstSeen": "2026-10-11T12:26:52.848Z"
   },
   {
-   "id": "50d7993f0caa",
-   "skey": "lenguaje secreto villancicos|museos",
-   "title": "El lenguaje secreto de los villancicos",
-   "start": "2026-12-20T18:00",
-   "end": null,
-   "venue": "3 Museos",
+   "id": "876a008fa807",
+   "skey": "santa carta navidad|dramatico mx",
+   "title": "Santa y la carta de navidad",
+   "venue": "Dramatico.Mx",
    "city": "Monterrey",
-   "category": "Música",
+   "category": "Teatro",
    "price": null,
-   "image": "https://www.3museos.com/wp-content/uploads/2026/11/conc_20dic-720x540.jpg",
+   "tickets": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad",
+   "image": null,
+   "description": "REGRESA A MONTERREY el cuento favorito en Navidad. Una mágica experiencia que no puedes perderte. Todos le escribimos una carta a Santa Claus, pero ¿Qué sucede cuando una carta no llega al Polo Norte?. Santa y sus duendes harán lo imposible para que todos los niños tengan un regalo para jugar, compartir y divertirse en familia. TRAE TU CARTA A SANTA Y TÓMATE LA FOTO !!!",
+   "start": "2026-12-20T17:00",
+   "end": "2026-12-20T17:30",
    "sources": [
     {
-     "id": "tres_museos",
-     "url": "https://www.3museos.com/?eventos=el-lenguaje-secreto-de-los-villancicos"
+     "id": "arema",
+     "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad"
     }
    ],
-   "url": "https://www.3museos.com/?eventos=el-lenguaje-secreto-de-los-villancicos",
-   "firstSeen": "2026-12-19T16:57:34.101Z"
+   "url": "https://arema.mx/e/21753-santa-y-la-carta-de-navidad",
+   "firstSeen": "2026-11-10T19:40:15.043Z"
+  },
+  {
+   "title": "RegaliFests en La Carpa Vip Apodaca",
+   "venue": "La Carpa Vip en Apodaca",
+   "city": "Ciudad Apodaca",
+   "category": "Familiar",
+   "price": null,
+   "tickets": "https://arema.mx/e/21987-regalifests-en-la-carpa-vip-apodaca",
+   "image": null,
+   "description": "Fecha: 19 y 20 de diciembre del 2026 Hora: 18:00 y 20:00 horas Lugar: La Carpa Vip Apodaca Dirección del evento: Av Rio Nilo, Pueblo Nuevo V, 66646 Cdad. Apodaca, N.L. Zonas y Precios: • Vip: $2,000 ($500 por persona) • Preferente: $350 • Luneta: $300 • General: $200 (Precios más cargos por servicio) Puntos de venta oficiales: * Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. * Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. * Jardin 85 Tostitos Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2026-12-20T18:00",
+   "end": "2026-12-21T20:30",
+   "sources": [
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/21987-regalifests-en-la-carpa-vip-apodaca"
+    }
+   ],
+   "url": "https://arema.mx/e/21987-regalifests-en-la-carpa-vip-apodaca",
+   "skey": "regalifests carpa vip apodaca|carpa vip",
+   "id": "723af5e389f5",
+   "dates": [
+    {
+     "start": "2026-12-20T18:00",
+     "end": null,
+     "url": "https://arema.mx/e/21987-regalifests-en-la-carpa-vip-apodaca"
+    },
+    {
+     "start": "2026-12-21T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/22016-regalifests-en-la-carpa-vip-apodaca"
+    }
+   ],
+   "firstSeen": "2026-12-20T17:12:43.422Z"
   },
   {
    "id": "6dc09b03158d",
@@ -2667,25 +1664,25 @@
    "firstSeen": "2026-12-11T05:47:58.428Z"
   },
   {
-   "id": "dd7e10079308",
-   "skey": "mision rescate juego callejero guiado app|macroplaza",
-   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
-   "venue": "Macroplaza",
+   "id": "9ed5f4e6df40",
+   "skey": "nuevo leon city hop on hop off hoho|banco mercantil",
+   "title": "Nuevo León City Tour Hop On/ Hop Off (HOHO)",
+   "venue": "Banco Mercantil",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
-   "start": "2026-12-21T12:00",
-   "end": "2027-01-03T17:00",
-   "price": "Desde $370",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87c34f14-7c69-11f1-8da7-96c04bb7bbb6.png",
+   "start": "2026-12-21T10:00",
+   "end": "2026-12-30T10:00",
+   "price": "Desde $300",
    "demand": null,
    "sources": [
     {
      "id": "fever",
-     "url": "https://feverup.com/m/283501"
+     "url": "https://feverup.com/m/685013"
     }
    ],
-   "url": "https://feverup.com/m/283501",
-   "firstSeen": "2026-10-24T12:35:51.731Z"
+   "url": "https://feverup.com/m/685013",
+   "firstSeen": "2026-12-03T15:01:03.962Z"
   },
   {
    "title": "Lunes de comedia – Lord Marco Polo",
@@ -2742,6 +1739,49 @@
    "firstSeen": "2026-11-16T21:58:21.135Z"
   },
   {
+   "id": "2f90a891e586",
+   "skey": "secret picnic experiencia inmersiva gastronomica autoguiada parque rufino tamayo|parque rufino",
+   "title": "Secret Picnic: Experiencia inmersiva y gastronómica autoguiada - Parque Rufino Tamayo",
+   "venue": "Parque Rufino Tamayo",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9d46e3d6-8def-11f1-b5b7-d6889332287c.jpeg",
+   "start": "2026-12-22T11:00",
+   "end": "2027-03-25T11:00",
+   "price": "Desde $799",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/707636"
+    }
+   ],
+   "url": "https://feverup.com/m/707636",
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-11-18T20:26:18.655Z"
+  },
+  {
+   "id": "db0492ea4c1d",
+   "skey": "mision rescate juego callejero guiado app|macroplaza",
+   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
+   "venue": "Macroplaza",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
+   "start": "2026-12-22T12:00",
+   "end": "2027-01-03T17:00",
+   "price": "Desde $370",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/283501"
+    }
+   ],
+   "url": "https://feverup.com/m/283501",
+   "firstSeen": "2026-10-24T12:35:51.731Z"
+  },
+  {
    "id": "86a971e2f195",
    "skey": "tempus christmas concert|showcenter complex",
    "title": "Tempus Christmas Concert",
@@ -2793,28 +1833,88 @@
    "firstSeen": "2026-12-19T16:57:34.101Z"
   },
   {
-   "id": "bd5b46e37f6b",
-   "skey": "dile que amo|sala cineteca",
-   "title": "Dile que la amo",
-   "start": "2026-12-23T20:00",
-   "end": null,
-   "times": [
-    "20:00"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
+   "title": "Lady Quesos en Monterrey",
+   "start": "2026-12-24T20:30",
+   "end": "2027-01-30T22:00",
+   "venue": "Teatro Nena Delgado",
    "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Dile-que-la-amo-Imagen-e1797446865365-700x311.jpg",
-   "description": "Una cineasta se enfrenta a la adaptación de un libro sobre las relaciones entre madre e hija, que le trae recuerdos de sus propios traumas infantiles y de la madre que la abandonó cuando era un bebé. PARTE DE LA SELECCIÓN DEL FESTIVAL “LE MOIS DU FILM DOCUMENTAIRE 2026” / EN COLABORACIÓN LA ALIANZA FRANCESA DE MONTERREY",
+   "category": "Teatro",
+   "price": "$700",
+   "tickets": "https://arema.mx/e/18059-lady-quesos-en-monterrey",
+   "image": "https://carteleraescenica.com/wp-content/uploads/2026/10/LADY-QUESOS.jpg",
+   "description": "Calificación promedio Aún no hay calificación Lady Quesos en Monterrey Quesos Quetita es un negocio familiar que inició desde abajo, pero gracias a su dueña Cristina (Nena Delgado) se convirtió en una gran empresa, en la que “trabajan” sus inútiles hijos Neto (Renán Moreno) y Miguel (Pablo Morton), quienes sólo crean problemas. Pero la asistente Yolita (Yudith González) mantiene en orden la oficina. Llega Irasema (Irma González) representando a Cheese International y le ofrece a la dueña comprarle la empresa. Y esto desata situaciones de mucha comicidad.",
    "sources": [
     {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/dile-que-la-amo/"
+     "id": "cartelera_escenica",
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-24/"
     }
    ],
-   "url": "https://conarte.org.mx/cineteca/dile-que-la-amo/",
-   "firstSeen": "2026-12-17T17:55:50.592Z"
+   "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-24/",
+   "skey": "lady quesos|teatro nena",
+   "id": "3069400ad6ee",
+   "dates": [
+    {
+     "start": "2026-12-24T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-24/"
+    },
+    {
+     "start": "2026-12-26T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-26/"
+    },
+    {
+     "start": "2026-12-31T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-31/"
+    },
+    {
+     "start": "2027-01-02T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
+    },
+    {
+     "start": "2027-01-07T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-07/"
+    },
+    {
+     "start": "2027-01-09T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-09/"
+    },
+    {
+     "start": "2027-01-14T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-14/"
+    },
+    {
+     "start": "2027-01-16T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-16/"
+    },
+    {
+     "start": "2027-01-21T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-21/"
+    },
+    {
+     "start": "2027-01-23T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-23/"
+    },
+    {
+     "start": "2027-01-28T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-28/"
+    },
+    {
+     "start": "2027-01-30T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-30/"
+    }
+   ],
+   "firstSeen": "2026-10-30T12:54:13.354Z"
   },
   {
    "id": "0e426330ad1a",
@@ -2967,43 +2067,6 @@
    "firstSeen": "2026-11-10T19:40:15.043Z"
   },
   {
-   "title": "El Maquinista de la General",
-   "start": "2026-12-26T18:30",
-   "end": "2026-12-27T20:30",
-   "times": [
-    "18:30"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2024/03/El-Maquinista-de-la-General-Imagen-e1709918356471-700x360.jpg",
-   "description": "Estados Unidos, 1861. Johnny Gray (Buster Keaton) es maquinista en un estado del Sur y tiene dos grandes amores: una chica (Anabelle Lee) y una locomotora (La General). Al estallar la Guerra de Secesión, Johnny intenta alistarse, pero el ejército considera que será más valioso trabajando como maquinista. Sin embargo, Anabelle cree que es un cobarde y lo rechaza. El maquinista sólo podrá demostrar su auténtico valor cuando un comando nordista infiltrado en las líneas confederadas le robe “La General” y rapte a Anabelle.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/el-maquinista-de-la-general/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/el-maquinista-de-la-general/",
-   "skey": "maquinista general|sala cineteca",
-   "id": "a9936afdd839",
-   "dates": [
-    {
-     "start": "2026-12-26T18:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/el-maquinista-de-la-general/"
-    },
-    {
-     "start": "2026-12-27T20:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/el-maquinista-de-la-general/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z",
-   "moreDatesAt": "2026-12-18T17:41:48.884Z"
-  },
-  {
    "id": "6022694547f7",
    "skey": "candlelight queen beatles|museo historia",
    "title": "Candlelight: Queen vs. The Beatles",
@@ -3013,7 +2076,7 @@
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/675fe2d2-1a9f-11f0-8be7-b25552496a35.jpg",
    "start": "2026-12-26T19:00",
    "end": "2026-12-26T19:59",
-   "price": "$540 – $1,470",
+   "price": "$560 – $1,470",
    "avail": null,
    "demand": null,
    "sources": [
@@ -3046,153 +2109,47 @@
    "firstSeen": "2026-12-12T05:47:10.789Z"
   },
   {
-   "title": "Calle Málaga",
-   "start": "2026-12-26T20:15",
-   "end": "2026-12-27T18:00",
-   "times": [
-    "20:15"
-   ],
-   "venue": "Sala 2, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
-   "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Calle-Malaga-Imagen-e1797444760654-700x360.jpg",
-   "description": "María Ángeles (Carmen Maura) es una española de 79 años que vive sola en Tánger, en el norte de Marruecos, donde disfruta de su ciudad y de su vida diaria. Su vida da un giro cuando su hija Clara (Marta Etura) llega desde Madrid para vender el apartamento en el que siempre ha vivido. Decidida a quedarse en la ciudad que la vio crecer, hará todo lo posible para mantener su hogar y recuperar los objetos de toda una vida. Por el camino, redescubre, contra todo pronóstico, el amor y el deseo.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/calle-malaga/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/calle-malaga/",
-   "skey": "calle malaga|sala cineteca",
-   "id": "76aad4b2f7fb",
-   "dates": [
-    {
-     "start": "2026-12-26T20:15",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/calle-malaga/"
-    },
-    {
-     "start": "2026-12-27T18:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/calle-malaga/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z",
-   "moreDatesAt": "2026-12-18T17:41:48.884Z"
-  },
-  {
-   "title": "One Piece: Doble Aventura",
+   "id": "f226f6012a8e",
+   "skey": "salem|patio barrio",
+   "title": "Salem X en Monterrey",
    "start": "2026-12-26T20:30",
-   "end": "2026-12-27T14:00",
-   "times": [
-    "20:30"
-   ],
-   "venue": "Sala 1, Cineteca \"Alejandra Rangel Hinojosa\" - Centro de las Artes | CONARTE",
+   "end": null,
+   "venue": "Patio Barrio",
    "city": "Monterrey",
-   "category": "Cine",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/One-Piece-Doble-Aventura-Imagen-e1797445043394-700x360.jpg",
-   "description": "“One Piece: Doble aventura” reúne en un solo estreno dos producciones del universo creado por Eiichiro Oda: “One Piece: Aventura en la Isla Espiral”, acompañada del cortometraje “Soñando con ser el Rey del Fútbol”, y “One Piece: El Reino de Chopper en la Isla de los Animales Raros”, que se presenta junto al cortometraje “¡Adelante! El Rey Pirata del Béisbol”.",
-   "sources": [
-    {
-     "id": "cineteca",
-     "url": "https://conarte.org.mx/cineteca/one-piece-doble-aventura/"
-    }
-   ],
-   "url": "https://conarte.org.mx/cineteca/one-piece-doble-aventura/",
-   "skey": "one piece doble aventura|sala cineteca",
-   "id": "fa8ed018cd78",
-   "dates": [
-    {
-     "start": "2026-12-26T20:30",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/one-piece-doble-aventura/"
-    },
-    {
-     "start": "2026-12-27T14:00",
-     "end": null,
-     "url": "https://conarte.org.mx/cineteca/one-piece-doble-aventura/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z",
-   "moreDatesAt": "2026-12-18T17:41:48.884Z"
-  },
-  {
-   "title": "San Pedro de Pinta",
-   "start": "2026-12-27T07:00",
-   "end": "2027-02-28T13:00",
-   "venue": "Rotonda Calzada del Valle",
-   "city": "San Pedro Garza García",
    "category": "Otros",
    "price": null,
-   "image": null,
-   "description": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YWQyNDk2N2U2MTEyNTFjNzY5ZmVmOTA1ZTQwYTExYzU2NDU4MGMxZTg3YzYxOTc4NzRkMjYwOTdmZDAxZTY3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTcyNjg4MDU.avif",
    "sources": [
     {
-     "id": "sanpedro_parques",
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-4.l-L1"
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/salem-x-en-monterrey/100002006656338125"
     }
    ],
-   "free": true,
-   "freeVia": "San Pedro + Parques",
-   "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-4.l-L1",
-   "skey": "san pedro pinta|rotonda calzada",
-   "id": "467c46adadae",
-   "dates": [
+   "url": "https://allevents.in/monterrey/salem-x-en-monterrey/100002006656338125",
+   "firstSeen": "2026-12-20T17:12:43.422Z"
+  },
+  {
+   "id": "eb14ca9203ad",
+   "skey": "candlelight clasicos navidad|museo historia",
+   "title": "Candlelight: Clásicos de Navidad",
+   "venue": "Museo de Historia Mexicana",
+   "city": "Monterrey",
+   "category": "Música",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
+   "start": "2026-12-26T21:00",
+   "end": "2026-12-26T21:59",
+   "price": "$670 – $1,470",
+   "avail": null,
+   "demand": "alta",
+   "sources": [
     {
-     "start": "2026-12-27T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-4.l-L1"
-    },
-    {
-     "start": "2027-01-03T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-9.l-L1"
-    },
-    {
-     "start": "2027-01-10T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-9.l-L1"
-    },
-    {
-     "start": "2027-01-17T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-9.l-L1"
-    },
-    {
-     "start": "2027-01-24T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-9.l-L1"
-    },
-    {
-     "start": "2027-01-31T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-9.l-L1"
-    },
-    {
-     "start": "2027-02-07T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-13.l-L1"
-    },
-    {
-     "start": "2027-02-14T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-13.l-L1"
-    },
-    {
-     "start": "2027-02-21T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-13.l-L1"
-    },
-    {
-     "start": "2027-02-28T07:00",
-     "end": null,
-     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-13.l-L1"
+     "id": "fever",
+     "url": "https://feverup.com/m/121409"
     }
    ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
+   "url": "https://feverup.com/m/121409",
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-11-21T19:07:15.922Z"
   },
   {
    "id": "cfa21410c053",
@@ -3252,7 +2209,7 @@
    "city": "Monterrey",
    "category": "Otros",
    "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iOTBkNTdlYzg4NjRkNjE2NWFiNTkwY2RjYTk0YzVhYjZjNzE0YjUzYmQ2NzRhNjFhNDUxZTc2NWUwYjExOWNjLXJpbWctdzcyMC1oNDYzLWRjMDgwODA4LWdtaXI_dj0xNzk0NDcwNzQ2.avif",
+   "image": null,
    "sources": [
     {
      "id": "allevents",
@@ -3294,7 +2251,7 @@
    "city": "Monterrey",
    "category": "Otros",
    "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9hNGFhNzM1NWU1NDA2ZTY4ODZlNWUwYTZiYmE1YjE4YzlmMGU4NDFhNGE0NTFmMmRiZGUwYzZjZmQxYjFlZDkwLXJpbWctdzEyMDAtaDY3NS1kYzI4MDgwOC1nbWlyLmpwZz92PTE3OTU3MjQ5NDY.avif",
+   "image": null,
    "sources": [
     {
      "id": "allevents",
@@ -3446,7 +2403,7 @@
    "price": null,
    "tickets": "https://arema.mx/e/20034-aldo-show-en-zagar-comedy-bar-san-nicolas",
    "image": null,
-   "description": "Fecha: 09 de octubre del 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar San Nicolás Dirección del evento: Av. Sendero Nte, Paseo Almenares #200, El Centenario, 66418 San Nicolás de los Garza, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $800 ($400 por persona) • Mesa 4 Px: $1,600 ($400 por persona) • Mesa 6 Px: $2,400 ($400 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicacion de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81…",
+   "description": "Fecha: 01 Enero 2027 Horario: 20:00 horas Lugar: Zagar Comedy Bar San Nicolás Dirección del evento: Av. Sendero Nte, Paseo Almenares #200, El Centenario, 66418 San Nicolás de los Garza, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $800 ($400 por persona) • Mesa 4 Px: $1,600 ($400 por persona) • Mesa 6 Px: $2,400 ($400 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicacion de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 1119 2612…",
    "start": "2027-01-01T20:00",
    "end": "2027-01-01T20:30",
    "sources": [
@@ -3603,59 +2560,6 @@
    "moreDatesAt": "2026-11-05T19:54:14.868Z"
   },
   {
-   "title": "Taller I Creación de acto de danza aérea en telas – Enero 2027",
-   "start": "2027-01-12T19:00",
-   "end": "2027-01-28T19:00",
-   "venue": "Escuela Adolfo Prieto",
-   "city": "Monterrey",
-   "category": "Talleres y charlas",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Slider_DanzaAerea-700x360.jpg",
-   "description": "A cargo de: Dinamo Circo Imparten: Patricio Botello y Alex Tierrablanca Desarrolla desde cero un acto de danza aérea en telas integrando técnica, expresión corporal, musicalidad y construcción de personaje para presentar un espectáculo final. Del 12 al 28 de enero I Martes y jueves I 19:00 a 20:30 h Costo: $600 Para mayores de 18 años Informes e inscripciones: dinamoritmomimo@gmail.com I T. 81 2199 0060 IMPULSARTE",
-   "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    }
-   ],
-   "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/",
-   "skey": "taller creacion acto danza aerea telas enero|escuela adolfo",
-   "id": "0b7fc8cb9b3b",
-   "dates": [
-    {
-     "start": "2027-01-12T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    },
-    {
-     "start": "2027-01-14T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    },
-    {
-     "start": "2027-01-19T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    },
-    {
-     "start": "2027-01-21T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    },
-    {
-     "start": "2027-01-26T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    },
-    {
-     "start": "2027-01-28T19:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/taller-i-creacion-de-acto-de-danza-aerea-en-telas-enero-2027/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
    "id": "8aca5ac87084",
    "skey": "apocalyptica|escenario gnp",
    "title": "Apocalyptica en Monterrey",
@@ -3795,39 +2699,6 @@
    "firstSeen": "2026-11-27T21:06:31.670Z"
   },
   {
-   "title": "Temporada de Música 2026 I Sosías",
-   "start": "2027-01-16T17:00",
-   "end": "2027-01-16T20:00",
-   "venue": "Teatro de la Ciudad I Gran Sala",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/26512-TDM-Sosias_PORTADA-WEB-700x360.jpg",
-   "description": "La simultaneidad como existencia [Una o dos ópera(s) o bien tres] y [una mitad] Ópera del compositor Eduardo Caballero. En dos tiempos -o más bien tres- y espacios distintos, los personajes Trinidad (interpretada por soprano con texto en español) y Uno (interpretado por barítono con texto en italiano) tienen un recorrido en oposición entre ellos que va de lo emocional a la claridad y de la claridad a lo emocional respectivamente; ambos tienen una pregunta que resolver ¿morir voluntariamente o esperar?, morir en vida, morir simbólicamente, morir para vivir, la soledad es morir, entre otras;…",
-   "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2027-i-sosias/"
-    }
-   ],
-   "url": "https://conarte.org.mx/agenda/temporada-de-musica-2027-i-sosias/",
-   "skey": "temporada musica sosias|teatro ciudad",
-   "id": "113fda307b6c",
-   "dates": [
-    {
-     "start": "2027-01-16T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2027-i-sosias/"
-    },
-    {
-     "start": "2027-01-16T20:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2027-i-sosias/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
    "id": "f86a690e5eb1",
    "skey": "candlelight tributo linkin park|museo historia",
    "title": "Candlelight: Tributo a Linkin Park",
@@ -3915,39 +2786,6 @@
    "firstSeen": "2026-12-05T20:21:59.755Z"
   },
   {
-   "title": "Temporada de Música 2026 I Encuentro y Diálogo",
-   "start": "2027-01-17T12:00",
-   "end": "2027-01-17T17:00",
-   "venue": "Teatro del Centro de las Artes",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/26518-PORTADA-TDM-Encuentro-y-Dialogo-700x360.jpg",
-   "description": "Cuartetos con piano de W.A. Mozart y R. Schumann Juanmanuel Flores (violín), Ana Karen Rodríguez (cello) y Noé Macías (piano), son el Trío Siqueiros y, con su invitado Eduardo Cabrera (viola) forman el cuarteto perfecto para este programa. El concierto busca resaltar la riqueza de esta interacción camerística desde una visión interpretativa propia: un sonido trabajado desde el equilibrio, la escucha mutua y la búsqueda constante de un discurso claro y expresivo.",
-   "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/"
-    }
-   ],
-   "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/",
-   "skey": "temporada musica encuentro dialogo|teatro centro",
-   "id": "2bc05b5975e5",
-   "dates": [
-    {
-     "start": "2027-01-17T12:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/"
-    },
-    {
-     "start": "2027-01-17T17:00",
-     "end": null,
-     "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/"
-    }
-   ],
-   "firstSeen": "2026-12-17T17:55:50.592Z"
-  },
-  {
    "id": "d6110d6b9698",
    "skey": "escuelita show vivo|teatros versalles",
    "title": "La Escuelita (el show en vivo)",
@@ -3968,26 +2806,6 @@
    ],
    "url": "https://carteleraescenica.com/eventos/la-escuelita-el-show-en-vivo/",
    "firstSeen": "2026-12-16T05:54:08.672Z"
-  },
-  {
-   "id": "cefb920beb8c",
-   "skey": "se hace historia andar caminos nuestros pueblos|museos",
-   "title": "Se hace historia al andar. Caminos de nuestros pueblos.",
-   "start": "2027-01-19T19:00",
-   "end": "2027-01-26",
-   "venue": "3 Museos",
-   "city": "Monterrey",
-   "category": "Talleres y charlas",
-   "price": null,
-   "image": "https://www.3museos.com/wp-content/uploads/2026/12/alandar_ene-720x540.jpg",
-   "sources": [
-    {
-     "id": "tres_museos",
-     "url": "https://www.3museos.com/?eventos=se-hace-historia-al-andar-caminos-de-nuestros-pueblos-6"
-    }
-   ],
-   "url": "https://www.3museos.com/?eventos=se-hace-historia-al-andar-caminos-de-nuestros-pueblos-6",
-   "firstSeen": "2026-12-19T16:57:34.101Z"
   },
   {
    "id": "c5ca9c67fb76",
@@ -4039,6 +2857,63 @@
    ],
    "url": "https://allevents.in/monterrey/fangoria-after-mty-•-dj-rafa-spunky/100002006892994972",
    "firstSeen": "2026-12-16T21:00:35.227Z"
+  },
+  {
+   "title": "An Idiot’s Guide to Wine: Comedia entre copas",
+   "venue": "Saxy Jazz",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/aea349e2-794c-11f1-9162-f6ecba384b1c.jpg",
+   "start": "2027-01-22T18:00",
+   "end": "2027-02-13T22:10",
+   "price": "$570 – $950",
+   "demand": "alta",
+   "demandWhy": "últimos boletos",
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/649100"
+    }
+   ],
+   "url": "https://feverup.com/m/649100",
+   "skey": "an idiot guide to wine comedia entre copas|saxy jazz",
+   "id": "c288bf528456",
+   "dates": [
+    {
+     "start": "2027-01-22T18:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100"
+    },
+    {
+     "start": "2027-01-22T21:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100"
+    },
+    {
+     "start": "2027-01-30T18:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100",
+     "avail": "ultimos",
+     "left": 23
+    },
+    {
+     "start": "2027-01-30T21:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100"
+    },
+    {
+     "start": "2027-02-13T18:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100"
+    },
+    {
+     "start": "2027-02-13T21:00",
+     "end": null,
+     "url": "https://feverup.com/m/649100"
+    }
+   ],
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-11-19T20:29:59.668Z"
   },
   {
    "id": "91d9057a7b1c",
@@ -4173,8 +3048,8 @@
      "start": "2027-01-23T18:30",
      "end": null,
      "url": "https://feverup.com/m/653913",
-     "avail": "ultimos",
-     "left": 2
+     "avail": "agotado",
+     "left": 0
     },
     {
      "start": "2027-01-23T21:30",
@@ -4292,7 +3167,7 @@
      "start": "2027-01-23T21:00",
      "end": null,
      "url": "https://feverup.com/m/647497",
-     "price": "$570 – $1,260"
+     "price": "$630 – $1,260"
     },
     {
      "start": "2027-02-13T21:00",
@@ -4310,7 +3185,7 @@
      "start": "2027-03-06T21:00",
      "end": null,
      "url": "https://feverup.com/m/647497",
-     "price": "$520 – $1,100"
+     "price": "$520 – $1,320"
     },
     {
      "start": "2027-03-19T19:00",
@@ -4394,26 +3269,6 @@
    "firstSeen": "2026-12-06T20:23:09.218Z"
   },
   {
-   "id": "022e1397d7fa",
-   "skey": "mujeres su evolucion transformacion traves historia ii|museos",
-   "title": "Las Mujeres. Su evolución, transformación a través de la historia II",
-   "start": "2027-01-27T11:00",
-   "end": null,
-   "venue": "3 Museos",
-   "city": "Monterrey",
-   "category": "Talleres y charlas",
-   "price": null,
-   "image": "https://www.3museos.com/wp-content/uploads/2026/12/curso_mujeres2-720x540.jpg",
-   "sources": [
-    {
-     "id": "tres_museos",
-     "url": "https://www.3museos.com/?eventos=las-mujeres-su-evolucion-transformacion-a-traves-de-la-historia-ii"
-    }
-   ],
-   "url": "https://www.3museos.com/?eventos=las-mujeres-su-evolucion-transformacion-a-traves-de-la-historia-ii",
-   "firstSeen": "2026-12-19T16:57:34.101Z"
-  },
-  {
    "id": "9fefa7db5f4c",
    "skey": "hellripper|cafe iguana",
    "title": "Hellripper",
@@ -4462,48 +3317,59 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "title": "Puestas en Escena 2026 I Shima y el agua",
-   "start": "2027-01-29T20:00",
-   "end": "2027-01-31T18:30",
-   "venue": "Teatro de la Ciudad I Sala Experimental",
+   "title": "Shima y el agua",
+   "venue": "Sala Exp. Teatro de la Ciudad",
    "city": "Monterrey",
    "category": "Teatro",
    "price": null,
-   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Slider_Shima-700x360.jpg",
-   "description": "Shima y el agua es una obra de teatro escrita por los dramaturgos argentinos Lucía Laragione y Juan Ruy Cosin. A través de una historia que combina fantasía, aventura y conciencia ambiental, la obra busca acercar al público infantil a una de las problemáticas más urgentes de nuestro tiempo: la crisis hídrica, una realidad que afecta a distintas regiones del mundo y que tiene una especial relevancia en nuestro país. De Lucía Laragione y Juan Ruy Cosin Dirección: Grisel Mojica Producción: Silvia de la Fuente De la Errancia",
+   "tickets": "https://arema.mx/e/21887-shima-y-el-agua",
+   "image": null,
+   "description": "Shima y el agua es una obra de teatro escrita por los dramaturgos argentinos Lucía Laragione y Juan Ruy Cosin. A través de una historia que combina fantasía, aventura y conciencia ambiental, la obra busca acercar al público infantil a una de las problemáticas más urgentes de nuestro tiempo: la crisis hídrica, una realidad que afecta a distintas regiones del mundo y que tiene una especial relevancia en nuestro país.",
+   "start": "2027-01-29T20:00",
+   "end": "2027-02-07T18:30",
    "sources": [
-    {
-     "id": "conarte_agenda",
-     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21887-shima-y-el-agua"
     }
    ],
-   "tickets": "https://arema.mx/e/21887-shima-y-el-agua",
-   "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/",
-   "skey": "puestas escena shima agua|teatro ciudad",
-   "id": "a8a34e5444d0",
+   "url": "https://arema.mx/e/21887-shima-y-el-agua",
+   "skey": "shima agua|sala exp",
+   "id": "1ba2408dbf94",
    "dates": [
     {
      "start": "2027-01-29T20:00",
      "end": null,
-     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
     },
     {
      "start": "2027-01-30T18:00",
      "end": null,
-     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
     },
     {
      "start": "2027-01-31T18:00",
      "end": null,
-     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
+    },
+    {
+     "start": "2027-02-05T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
+    },
+    {
+     "start": "2027-02-06T18:00",
+     "end": null,
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
+    },
+    {
+     "start": "2027-02-07T18:00",
+     "end": null,
+     "url": "https://arema.mx/e/21887-shima-y-el-agua"
     }
    ],
-   "firstSeen": "2026-12-17T17:55:50.592Z",
-   "moreDatesAt": "2026-12-18T17:41:48.884Z"
+   "firstSeen": "2026-12-01T01:50:03.551Z",
+   "moreDatesAt": "2026-12-20T17:12:43.422Z"
   },
   {
    "id": "a0a3b631b9e6",
@@ -4528,6 +3394,33 @@
    ],
    "url": "https://www.ticketmaster.com.mx/50-y-pico-el-nuevo-show-monterrey-29-01-2027/event/14006567E114E9EE",
    "firstSeen": "2026-11-11T19:33:09.595Z"
+  },
+  {
+   "id": "1a056a88aa05",
+   "skey": "candlelight cuatro estaciones vivaldi|museo historia",
+   "title": "Candlelight: Las Cuatro Estaciones de Vivaldi",
+   "venue": "Museo de Historia Mexicana",
+   "city": "Monterrey",
+   "category": "Música",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7c807528-1ab3-11f0-9eff-324ba1e3eb01.jpg",
+   "start": "2027-01-29T21:00",
+   "end": "2027-01-29T22:00",
+   "price": "$590 – $1,400",
+   "avail": null,
+   "demand": "alta",
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/114535"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/candlelight-las-cuatro-estaciones-de-vivaldi/2700025891383724"
+    }
+   ],
+   "url": "https://feverup.com/m/114535",
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-11-05T19:54:14.868Z"
   },
   {
    "id": "4610abfc4a32",
@@ -4629,7 +3522,7 @@
     },
     {
      "id": "allevents",
-     "url": "https://allevents.in/monterrey/carlos-sadness/210003160379561"
+     "url": "https://allevents.in/monterrey/carlos-sadness/200031331761515"
     }
    ],
    "url": "https://conciertosenmonterrey.com/cartelera/carlos-sadness-escenario-gnp-seguros-monterrey-2027",
@@ -4808,45 +3701,6 @@
    ],
    "firstSeen": "2026-11-09T22:17:09.784Z",
    "moreDatesAt": "2026-12-13T04:19:38.579Z"
-  },
-  {
-   "title": "Shima y el agua",
-   "venue": "Sala Exp. Teatro de la Ciudad",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/21887-shima-y-el-agua",
-   "image": null,
-   "description": "Shima y el agua es una obra de teatro escrita por los dramaturgos argentinos Lucía Laragione y Juan Ruy Cosin. A través de una historia que combina fantasía, aventura y conciencia ambiental, la obra busca acercar al público infantil a una de las problemáticas más urgentes de nuestro tiempo: la crisis hídrica, una realidad que afecta a distintas regiones del mundo y que tiene una especial relevancia en nuestro país.",
-   "start": "2027-02-05T20:00",
-   "end": "2027-02-07T18:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21887-shima-y-el-agua"
-    }
-   ],
-   "url": "https://arema.mx/e/21887-shima-y-el-agua",
-   "skey": "shima agua|sala exp",
-   "id": "1ba2408dbf94",
-   "dates": [
-    {
-     "start": "2027-02-05T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21887-shima-y-el-agua"
-    },
-    {
-     "start": "2027-02-06T18:00",
-     "end": null,
-     "url": "https://arema.mx/e/21887-shima-y-el-agua"
-    },
-    {
-     "start": "2027-02-07T18:00",
-     "end": null,
-     "url": "https://arema.mx/e/21887-shima-y-el-agua"
-    }
-   ],
-   "firstSeen": "2026-12-01T01:50:03.551Z"
   },
   {
    "id": "f3a449dac56a",
@@ -5882,6 +4736,26 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
+   "id": "565a8e388dc1",
+   "skey": "expo manufactura|cintermex nuevo",
+   "title": "Expo Manufactura",
+   "start": "2027-02-22T18:30",
+   "end": null,
+   "venue": "Cintermex Monterrey Nuevo Leon",
+   "city": "Monterrey",
+   "category": "Ferias y expos",
+   "price": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xNzk4YmM5MC1mNjIzLTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13OTA4LWg5MDgtZGMzODI4NDgtZ21pci5qcGc_dj0xNzk3MDc2NjAw.avif",
+   "sources": [
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/expo-manufactura/3700030934621510"
+    }
+   ],
+   "url": "https://allevents.in/monterrey/expo-manufactura/3700030934621510",
+   "firstSeen": "2026-12-20T17:12:43.422Z"
+  },
+  {
    "title": "Mi adorable mentiroso en Allende",
    "venue": "Teatro Allende",
    "city": "Ciudad de Allende",
@@ -6229,9 +5103,12 @@
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/emmanuel-sinfonico-monterrey-27-02-2027/event/1400651107C5147F"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/emmanuel-sinfonico/210003295254968"
     }
    ],
-   "onsale": null,
    "url": "https://conciertosenmonterrey.com/cartelera/concierto-emmanuel-sinfonico-auditorio-banamex-2027",
    "firstSeen": "2026-11-21T19:07:15.922Z"
   },
@@ -6439,12 +5316,9 @@
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/madero-querido-jose-tour-monterrey-06-03-2027/event/3D0065531C64E8E4"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/josé-madero-querido-jose-tour-estadio-borregos-monterrey-nuevo-león/200031220143517"
     }
    ],
+   "onsale": null,
    "url": "https://carteleraescenica.com/eventos/madero-querido-jose-tour/",
    "firstSeen": "2026-12-11T05:47:58.428Z"
   },
@@ -6523,6 +5397,28 @@
    "firstSeen": "2026-11-09T22:17:09.784Z"
   },
   {
+   "id": "45cf590b9996",
+   "skey": "luna martinez|cafe iguana",
+   "title": "Luna Martínez en Monterrey",
+   "venue": "Café Iguana",
+   "city": "Monterrey",
+   "category": "Música",
+   "price": null,
+   "tickets": "https://arema.mx/e/22015-luna-martinez-en-monterrey",
+   "image": null,
+   "description": "🌙 ¡LUNA MARTÍNEZ LLEGA POR PRIMERA VEZ A MONTERREY! ✨ ¡Ven a conocer a Luna este domingo 7 de marzo en Café Iguana! Una oportunidad única para vivir de cerca su música y ser parte de esta primera presentación en Monterrey. 🖤 🎟️ BOLETO M&G + ACCESO VIP — $900 + cargos por servicios. Incluye: • Acceso al M&G con Luna. • Acceso a zona VIP. • La mejor ubicación para disfrutar el concierto. 🎟️ BOLETO VIP — $500 + cargos por servicio • Acceso a la mejor zona para disfrutar el concierto. • Participa en dinámicas para ganar un M&G antes de la apertura de puertas.",
+   "start": "2027-03-07T19:30",
+   "end": "2027-03-07T20:00",
+   "sources": [
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/22015-luna-martinez-en-monterrey"
+    }
+   ],
+   "url": "https://arema.mx/e/22015-luna-martinez-en-monterrey",
+   "firstSeen": "2026-12-20T17:12:43.422Z"
+  },
+  {
    "id": "1a9c50c13ed9",
    "skey": "interpol|arena",
    "title": "Interpol",
@@ -6543,11 +5439,13 @@
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/cDG9LtPQbM_DMEqdZgW2ow"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/interpol-monterrey-tickets/100031036173130"
     }
    ],
    "tickets": "https://www.superboletos.com/landing-evento/cDG9LtPQbM_DMEqdZgW2ow",
-   "onsale": null,
-   "promo": null,
    "url": "https://conciertosenmonterrey.com/cartelera/concierto-interpol-arena-monterrey-2027",
    "firstSeen": "2026-11-21T19:07:15.922Z"
   },
@@ -7583,9 +6481,12 @@
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/anuel-aa-monterrey-08-04-2027/event/3D0064778E0D356F"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/anuel-aa/210002424647272"
     }
    ],
-   "onsale": null,
    "url": "https://carteleraescenica.com/eventos/anuel-aa-en-monterrey/",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
