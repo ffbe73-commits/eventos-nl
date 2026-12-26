@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T18:41:36.440Z",
+ "generatedAt": "2026-12-26T17:39:43.564Z",
  "timezone": "America/Monterrey",
- "total": 271,
+ "total": 269,
  "sources": [
   {
    "id": "cartelera_escenica",
@@ -10,20 +10,20 @@
    "ok": true,
    "count": 62,
    "error": null,
-   "checkedAt": "2026-12-25T18:38:38.640Z",
-   "lastSuccess": "2026-12-25T18:38:38.640Z",
-   "ms": 2816
+   "checkedAt": "2026-12-26T17:36:41.601Z",
+   "lastSuccess": "2026-12-26T17:36:41.601Z",
+   "ms": 25468
   },
   {
    "id": "arema",
    "name": "Arema",
    "home": "https://arema.mx/",
    "ok": true,
-   "count": 96,
+   "count": 92,
    "error": null,
-   "checkedAt": "2026-12-25T18:38:41.457Z",
-   "lastSuccess": "2026-12-25T18:38:41.457Z",
-   "ms": 18249
+   "checkedAt": "2026-12-26T17:37:07.070Z",
+   "lastSuccess": "2026-12-26T17:37:07.070Z",
+   "ms": 14189
   },
   {
    "id": "superboletos",
@@ -32,9 +32,9 @@
    "ok": true,
    "count": 59,
    "error": null,
-   "checkedAt": "2026-12-25T18:38:59.706Z",
-   "lastSuccess": "2026-12-25T18:38:59.706Z",
-   "ms": 581
+   "checkedAt": "2026-12-26T17:37:21.259Z",
+   "lastSuccess": "2026-12-26T17:37:21.259Z",
+   "ms": 609
   },
   {
    "id": "ticketmaster",
@@ -43,9 +43,9 @@
    "ok": true,
    "count": 97,
    "error": null,
-   "checkedAt": "2026-12-25T18:39:00.287Z",
-   "lastSuccess": "2026-12-25T18:39:00.287Z",
-   "ms": 2595
+   "checkedAt": "2026-12-26T17:37:21.868Z",
+   "lastSuccess": "2026-12-26T17:37:21.868Z",
+   "ms": 2736
   },
   {
    "id": "conciertos_mty",
@@ -54,9 +54,9 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "checkedAt": "2026-12-25T18:39:02.882Z",
-   "lastSuccess": "2026-12-25T18:39:02.882Z",
-   "ms": 3215
+   "checkedAt": "2026-12-26T17:37:24.604Z",
+   "lastSuccess": "2026-12-26T17:37:24.604Z",
+   "ms": 3876
   },
   {
    "id": "conarte_agenda",
@@ -65,9 +65,9 @@
    "ok": true,
    "count": 24,
    "error": null,
-   "checkedAt": "2026-12-25T18:39:06.097Z",
-   "lastSuccess": "2026-12-25T18:39:06.097Z",
-   "ms": 97108
+   "checkedAt": "2026-12-26T17:37:28.480Z",
+   "lastSuccess": "2026-12-26T17:37:28.480Z",
+   "ms": 87379
   },
   {
    "id": "cineteca",
@@ -76,9 +76,9 @@
    "ok": true,
    "count": 32,
    "error": null,
-   "checkedAt": "2026-12-25T18:40:43.205Z",
-   "lastSuccess": "2026-12-25T18:40:43.205Z",
-   "ms": 14168
+   "checkedAt": "2026-12-26T17:38:55.859Z",
+   "lastSuccess": "2026-12-26T17:38:55.859Z",
+   "ms": 14957
   },
   {
    "id": "santa_lucia",
@@ -87,9 +87,9 @@
    "ok": true,
    "count": 13,
    "error": null,
-   "checkedAt": "2026-12-25T18:40:57.373Z",
-   "lastSuccess": "2026-12-25T18:40:57.373Z",
-   "ms": 1
+   "checkedAt": "2026-12-26T17:39:10.816Z",
+   "lastSuccess": "2026-12-26T17:39:10.816Z",
+   "ms": 2
   },
   {
    "id": "nuevoleon_travel",
@@ -98,9 +98,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-25T18:40:57.374Z",
+   "checkedAt": "2026-12-26T17:39:10.818Z",
    "lastSuccess": "2026-12-03T15:00:37.539Z",
-   "ms": 1117
+   "ms": 1389
   },
   {
    "id": "allevents",
@@ -109,9 +109,9 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "checkedAt": "2026-12-25T18:40:58.491Z",
-   "lastSuccess": "2026-12-25T18:40:58.491Z",
-   "ms": 145
+   "checkedAt": "2026-12-26T17:39:12.207Z",
+   "lastSuccess": "2026-12-26T17:39:12.207Z",
+   "ms": 249
   },
   {
    "id": "ctxplorer",
@@ -120,9 +120,9 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403 en https://ctxplorer.com/mx/monterrey",
-   "checkedAt": "2026-12-25T18:40:58.636Z",
+   "checkedAt": "2026-12-26T17:39:12.456Z",
    "lastSuccess": "2026-12-06T20:22:37.142Z",
-   "ms": 3131
+   "ms": 3155
   },
   {
    "id": "marco",
@@ -131,9 +131,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-25T18:41:01.767Z",
+   "checkedAt": "2026-12-26T17:39:15.611Z",
    "lastSuccess": "2026-12-20T17:11:25.453Z",
-   "ms": 323
+   "ms": 245
   },
   {
    "id": "tres_museos",
@@ -142,9 +142,9 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:02.090Z",
-   "lastSuccess": "2026-12-25T18:41:02.090Z",
-   "ms": 1162
+   "checkedAt": "2026-12-26T17:39:15.856Z",
+   "lastSuccess": "2026-12-26T17:39:15.856Z",
+   "ms": 1134
   },
   {
    "id": "cintermex",
@@ -153,9 +153,9 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:03.252Z",
-   "lastSuccess": "2026-12-25T18:41:03.252Z",
-   "ms": 886
+   "checkedAt": "2026-12-26T17:39:16.990Z",
+   "lastSuccess": "2026-12-26T17:39:16.990Z",
+   "ms": 771
   },
   {
    "id": "foro_corona",
@@ -164,20 +164,20 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:04.138Z",
-   "lastSuccess": "2026-12-25T18:41:04.138Z",
-   "ms": 105
+   "checkedAt": "2026-12-26T17:39:17.761Z",
+   "lastSuccess": "2026-12-26T17:39:17.761Z",
+   "ms": 204
   },
   {
    "id": "fever",
    "name": "Fever",
    "home": "https://feverup.com/es/monterrey",
    "ok": true,
-   "count": 59,
+   "count": 60,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:04.243Z",
-   "lastSuccess": "2026-12-25T18:41:04.243Z",
-   "ms": 22093
+   "checkedAt": "2026-12-26T17:39:17.965Z",
+   "lastSuccess": "2026-12-26T17:39:17.965Z",
+   "ms": 10328
   },
   {
    "id": "primetickets",
@@ -186,9 +186,9 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:26.336Z",
-   "lastSuccess": "2026-12-25T18:41:26.336Z",
-   "ms": 132
+   "checkedAt": "2026-12-26T17:39:28.293Z",
+   "lastSuccess": "2026-12-26T17:39:28.293Z",
+   "ms": 391
   },
   {
    "id": "osuanl",
@@ -197,9 +197,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-25T18:41:26.468Z",
+   "checkedAt": "2026-12-26T17:39:28.684Z",
    "lastSuccess": "2026-12-03T15:00:50.652Z",
-   "ms": 1012
+   "ms": 1732
   },
   {
    "id": "ballet_mty",
@@ -208,9 +208,9 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2026-12-25T18:41:27.481Z",
+   "checkedAt": "2026-12-26T17:39:30.416Z",
    "lastSuccess": "2026-12-14T03:43:45.191Z",
-   "ms": 2056
+   "ms": 7282
   },
   {
    "id": "sanpedro_vive",
@@ -219,9 +219,9 @@
    "ok": true,
    "count": 35,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:29.538Z",
-   "lastSuccess": "2026-12-25T18:41:29.538Z",
-   "ms": 1184
+   "checkedAt": "2026-12-26T17:39:37.698Z",
+   "lastSuccess": "2026-12-26T17:39:37.698Z",
+   "ms": 1009
   },
   {
    "id": "sanpedro_parques",
@@ -230,10 +230,10 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:30.723Z",
-   "lastSuccess": "2026-12-25T18:41:30.723Z",
+   "checkedAt": "2026-12-26T17:39:38.707Z",
+   "lastSuccess": "2026-12-26T17:39:38.707Z",
    "warning": "Ya publicaron el PDF de un mes nuevo: pídele a Claude que lo capture",
-   "ms": 5431
+   "ms": 4582
   },
   {
    "id": "chipinque",
@@ -242,9 +242,9 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "checkedAt": "2026-12-25T18:41:36.154Z",
-   "lastSuccess": "2026-12-25T18:41:36.154Z",
-   "ms": 173
+   "checkedAt": "2026-12-26T17:39:43.289Z",
+   "lastSuccess": "2026-12-26T17:39:43.289Z",
+   "ms": 134
   }
  ],
  "notIncluded": [
@@ -635,14 +635,14 @@
    "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
-   "id": "198d59c6b4be",
+   "id": "87826e9bc73d",
    "skey": "salvando navidad parque fundidora street escape|parque fundidora",
    "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
    "venue": "Parque Fundidora",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
-   "start": "2026-12-25T11:30",
+   "start": "2026-12-26T09:00",
    "end": "2027-01-10T20:30",
    "price": "Desde $600",
    "demand": null,
@@ -661,98 +661,14 @@
    "moreDatesAt": "2026-12-24T18:40:26.630Z"
   },
   {
-   "id": "08d12b8b885e",
-   "skey": "dune parte imax 43|papalote museo",
-   "title": "Dune Parte 3 - IMAX 1.43",
-   "venue": "Papalote Museo del Niño-Monterrey",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87007826-ac80-11f1-9361-8e3fc9312c1a.jpg",
-   "start": "2026-12-25T12:00",
-   "end": "2026-12-30T21:10",
-   "price": "Desde $175",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/752770"
-    }
-   ],
-   "url": "https://feverup.com/m/752770",
-   "firstSeen": "2026-11-25T21:37:37.383Z"
-  },
-  {
-   "id": "c0b5fa17d885",
-   "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
-   "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
-   "venue": "Parque Rufino Tamayo",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
-   "start": "2026-12-25T13:00",
-   "end": "2027-05-02T17:00",
-   "price": "Desde $370",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/287670"
-    }
-   ],
-   "url": "https://feverup.com/m/287670",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "6998bceea773",
-   "skey": "fuga prisionero san pedro|parque capitan",
-   "title": "La Fuga del Prisionero - San Pedro",
-   "venue": "Parque El Capitán",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
-   "start": "2026-12-25T13:00",
-   "end": "2027-05-16T18:00",
-   "price": "Desde $530",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/629878"
-    }
-   ],
-   "url": "https://feverup.com/m/629878",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "64e88b4d552d",
-   "skey": "virtuality world cumpleanos infantiles|galerias valle",
-   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
-   "venue": "Galerías Valle Oriente",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
-   "start": "2026-12-25T13:00",
-   "end": "2027-01-31T19:00",
-   "price": "Desde $635",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/612272"
-    }
-   ],
-   "url": "https://feverup.com/m/612272",
-   "firstSeen": "2000-01-01T00:00:00Z"
-  },
-  {
-   "id": "c03bf9c9177b",
+   "id": "3294cabbc254",
    "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
    "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
    "venue": "Museo del Acero horno 3",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
-   "start": "2026-12-25T14:00",
+   "start": "2026-12-26T10:00",
    "end": "2027-06-06T19:00",
    "price": "Desde $530",
    "demand": null,
@@ -766,183 +682,25 @@
    "firstSeen": "2026-12-18T17:41:48.884Z"
   },
   {
-   "title": "Tihany Spectacular Monterrey",
-   "venue": "Circo Tihany Monterrey",
+   "id": "ed9458fd306a",
+   "skey": "fuga prisionero san pedro|parque capitan",
+   "title": "La Fuga del Prisionero - San Pedro",
+   "venue": "Parque El Capitán",
    "city": "Monterrey",
-   "category": "Familiar",
-   "price": null,
-   "tickets": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
-   "image": null,
-   "description": "Tihany ha creado un nuevo concepto estético dentro del circo con elevados niveles de elegancia, plasticidad y belleza, logrando modernizar esta arte. Reúne lo mejor del ilusionismo, la danza y los prodigios del circo, en uno de los espectáculos más exquisitos que a la fecha se hayan producido bajo una carpa en todo el mundo, incorporando elementos escénicos y tecnológicos acorde a los cánones contemporáneos. El espectáculo AbraKdabra fue creado para la conmemoración de los 50 años del circo Tihany mezclando clásicos y la modernidad, con artistas procedentes de 20 países.",
-   "start": "2026-12-25T16:00",
-   "end": "2027-01-03T21:30",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
+   "start": "2026-12-26T10:00",
+   "end": "2027-05-16T18:00",
+   "price": "Desde $530",
+   "demand": null,
    "sources": [
     {
-     "id": "arema",
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+     "id": "fever",
+     "url": "https://feverup.com/m/629878"
     }
    ],
-   "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
-   "skey": "tihany spectacular|circo tihany",
-   "id": "ce20033bba04",
-   "dates": [
-    {
-     "start": "2026-12-25T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-25T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-26T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-26T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T12:30",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-27T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-29T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-29T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-30T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2026-12-30T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-01T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-01T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-02T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-02T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-03T12:30",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-03T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-03T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    }
-   ],
-   "firstSeen": "2026-12-04T20:42:14.992Z",
-   "moreDatesAt": "2026-12-24T18:40:26.630Z"
-  },
-  {
-   "id": "0e426330ad1a",
-   "skey": "barrancas cobre tren chepe express|general pedro",
-   "title": "Tour Barrancas del Cobre en el Tren Chepe Express",
-   "start": "2026-12-25T17:00",
-   "end": null,
-   "venue": "General Pedro Maria Anaya 1221, Industrial, 64440 Monterrey, Mexico",
-   "city": "Monterrey",
-   "category": "Otros",
-   "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOGU2MjJjMDY4MjVkYTYxZDE2NmUwZDkxYzg4NjYxMWU3NDE3ZGEyOWJhOTNiY2YzM2ZjNTE4ZWJjNmJkZDA0Yy1yaW1nLXc5NjAtaDk2MC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjIyMjg3NQ.avif",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/tour-barrancas-del-cobre-en-el-tren-chepe-express/200031193054356"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/tour-barrancas-del-cobre-en-el-tren-chepe-express/200031193054356",
+   "url": "https://feverup.com/m/629878",
    "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "a881dd454030",
-   "skey": "aldo show zagar comedy bar cumbres|zagar comedy",
-   "title": "Aldo Show en Zagar Comedy Bar en Cumbres",
-   "venue": "Zagar Comedy Bar Cumbres",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/20304-aldo-show-en-zagar-comedy-bar-en-cumbres",
-   "image": null,
-   "description": "Fecha: 25 de diciembre del 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar Cumbres Dirección del evento: Av. Nacional de la Banca 99, Cumbres Elite, Sector Villas, 64346 Monterrey, N.L. Zonas y Precios: • Mesa 2px: $800 ($400 por Persona) • Mesa 4px: $1,600 ($400 por Persona) • Mesa 6px: $2,400 ($400 por Persona) Precios + Cargos por servicio IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicación de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 2883 3498…",
-   "start": "2026-12-25T20:00",
-   "end": "2026-12-25T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/20304-aldo-show-en-zagar-comedy-bar-en-cumbres"
-    }
-   ],
-   "url": "https://arema.mx/e/20304-aldo-show-en-zagar-comedy-bar-en-cumbres",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
-  },
-  {
-   "id": "df32791555bb",
-   "skey": "regalito campabrothers zagar comedy bar san nico|zagar comedy",
-   "title": "Regalito & los Campabrothers en Zagar Comedy Bar San Nico",
-   "venue": "Zagar Comedy Bar San Nicolás",
-   "city": "San Nicolás de los Garza",
-   "category": "Familiar",
-   "price": null,
-   "tickets": "https://arema.mx/e/21981-regalito-los-campabrothers-en-zagar-comedy-bar-san-nico",
-   "image": null,
-   "description": "Fecha: 25 de diciembre 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar San Nicolás Dirección del evento: Av. Sendero Nte, Paseo Almenares #200, El Centenario, 66418 San Nicolás de los Garza, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $600 ($300 por persona) • Mesa 4 Px: $1,200 ($300 por persona) • Mesa 6 Px: $1,800 ($300 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicacion de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 1119…",
-   "start": "2026-12-25T20:00",
-   "end": "2026-12-25T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21981-regalito-los-campabrothers-en-zagar-comedy-bar-san-nico"
-    }
-   ],
-   "url": "https://arema.mx/e/21981-regalito-los-campabrothers-en-zagar-comedy-bar-san-nico",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
    "id": "f2a0fc496dce",
@@ -985,6 +743,48 @@
    ],
    "url": "https://feverup.com/m/338223",
    "firstSeen": "2026-11-11T19:33:09.595Z"
+  },
+  {
+   "id": "0003aae748eb",
+   "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
+   "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
+   "venue": "Parque Rufino Tamayo",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
+   "start": "2026-12-26T11:00",
+   "end": "2027-05-02T17:00",
+   "price": "Desde $370",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/287670"
+    }
+   ],
+   "url": "https://feverup.com/m/287670",
+   "firstSeen": "2026-12-10T02:54:09.109Z"
+  },
+  {
+   "id": "fc1192c3d329",
+   "skey": "virtuality world cumpleanos infantiles|galerias valle",
+   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
+   "venue": "Galerías Valle Oriente",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
+   "start": "2026-12-26T11:00",
+   "end": "2027-01-31T19:00",
+   "price": "Desde $635",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/612272"
+    }
+   ],
+   "url": "https://feverup.com/m/612272",
+   "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "id": "9b6549c350fe",
@@ -1136,43 +936,23 @@
    "firstSeen": "2026-12-24T18:40:26.630Z"
   },
   {
-   "title": "Candlelight: Clásicos de Navidad",
-   "venue": "Museo de Historia Mexicana",
+   "id": "eb14ca9203ad",
+   "skey": "candlelight clasicos navidad|museo historia",
+   "title": "Candlelight: Clásicos de Navidad | Monterrey",
+   "start": "2026-12-26T14:00",
+   "end": null,
+   "venue": "Museo de Historia Mexicana, Dr. José Ma. Coss 445, Centro, Monterrey, N.L.// 64000",
    "city": "Monterrey",
    "category": "Música",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
-   "start": "2026-12-26T14:00",
-   "end": "2026-12-26T21:59",
-   "price": "$710 – $1,470",
-   "demand": "alta",
-   "demandWhy": "últimos boletos",
+   "price": null,
+   "image": null,
    "sources": [
     {
      "id": "allevents",
      "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200031354224243"
-    },
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/121409"
     }
    ],
    "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200031354224243",
-   "skey": "candlelight clasicos navidad|museo historia",
-   "id": "111aa0487ae3",
-   "dates": [
-    {
-     "start": "2026-12-26T14:00",
-     "end": null,
-     "url": "https://allevents.in/monterrey/candlelight-clásicos-de-navidad-monterrey/200031354224243"
-    },
-    {
-     "start": "2026-12-26T21:00",
-     "end": null,
-     "url": "https://feverup.com/m/121409",
-     "avail": "ultimos",
-     "left": 4
-    }
-   ],
    "firstSeen": "2000-01-01T00:00:00Z",
    "moreDatesAt": "2026-12-22T19:11:12.111Z"
   },
@@ -1347,6 +1127,111 @@
    "firstSeen": "2026-12-24T18:40:26.630Z"
   },
   {
+   "title": "Tihany Spectacular Monterrey",
+   "venue": "Circo Tihany Monterrey",
+   "city": "Monterrey",
+   "category": "Familiar",
+   "price": null,
+   "tickets": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
+   "image": null,
+   "description": "Tihany ha creado un nuevo concepto estético dentro del circo con elevados niveles de elegancia, plasticidad y belleza, logrando modernizar esta arte. Reúne lo mejor del ilusionismo, la danza y los prodigios del circo, en uno de los espectáculos más exquisitos que a la fecha se hayan producido bajo una carpa en todo el mundo, incorporando elementos escénicos y tecnológicos acorde a los cánones contemporáneos. El espectáculo AbraKdabra fue creado para la conmemoración de los 50 años del circo Tihany mezclando clásicos y la modernidad, con artistas procedentes de 20 países.",
+   "start": "2026-12-26T16:00",
+   "end": "2027-01-03T21:30",
+   "sources": [
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    }
+   ],
+   "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
+   "skey": "tihany spectacular|circo tihany",
+   "id": "ce20033bba04",
+   "dates": [
+    {
+     "start": "2026-12-26T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-26T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T12:30",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-27T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-29T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-29T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-30T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2026-12-30T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-01T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-01T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-02T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-02T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-03T12:30",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-03T16:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    },
+    {
+     "start": "2027-01-03T20:00",
+     "end": null,
+     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
+    }
+   ],
+   "firstSeen": "2026-12-04T20:42:14.992Z",
+   "moreDatesAt": "2026-12-24T18:40:26.630Z"
+  },
+  {
    "title": "La Eterna Adolescente",
    "start": "2026-12-26T16:15",
    "end": "2027-01-03T18:00",
@@ -1478,6 +1363,27 @@
    ],
    "firstSeen": "2026-12-24T18:40:26.630Z",
    "moreDatesAt": "2026-12-25T18:41:36.440Z"
+  },
+  {
+   "id": "2359502c3b25",
+   "skey": "dune parte imax 43|papalote museo",
+   "title": "Dune Parte 3 - IMAX 1.43",
+   "venue": "Papalote Museo del Niño-Monterrey",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87007826-ac80-11f1-9361-8e3fc9312c1a.jpg",
+   "start": "2026-12-26T18:20",
+   "end": "2026-12-30T21:10",
+   "price": "Desde $175",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/752770"
+    }
+   ],
+   "url": "https://feverup.com/m/752770",
+   "firstSeen": "2026-11-25T21:37:37.383Z"
   },
   {
    "title": "El Maquinista de la General",
@@ -2203,14 +2109,14 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "8aa4edf3955c",
+   "id": "f4cc300ac184",
    "skey": "mision rescate juego callejero guiado app|macroplaza",
    "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
    "venue": "Macroplaza",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
-   "start": "2026-12-27T13:00",
+   "start": "2026-12-28T10:00",
    "end": "2027-01-03T17:00",
    "price": "Desde $370",
    "demand": null,
@@ -3272,7 +3178,7 @@
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 14
+     "left": 17
     },
     {
      "start": "2027-01-30T21:00",
@@ -3292,6 +3198,26 @@
    ],
    "firstSeen": "2000-01-01T00:00:00Z",
    "moreDatesAt": "2026-11-19T20:29:59.668Z"
+  },
+  {
+   "id": "72ffea81c419",
+   "skey": "j2 sultanes femenil oaxaca|walmart park",
+   "title": "J2 | Sultanes Femenil vs Oaxaca",
+   "start": "2027-01-22T20:00",
+   "end": null,
+   "venue": "Walmart Park",
+   "city": "Monterrey",
+   "category": "Otros",
+   "price": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lNzRmOWRjM2NkZjRiZGEwNWE1ZWQyZjliMmI3MDgzMDdkYjg2NmQ4NjE1NjA1ODcyMmIwZDg1Y2VlMjA0YzRmLXJpbWctdzk2MC1oNTAyLWRjMDgzODY4LWdtaXI_dj0xNzk4MjU5MzEy.avif",
+   "sources": [
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/j2-sultanes-femenil-vs-oaxaca/200031377542332"
+    }
+   ],
+   "url": "https://allevents.in/monterrey/j2-sultanes-femenil-vs-oaxaca/200031377542332",
+   "firstSeen": "2026-12-26T17:39:43.564Z"
   },
   {
    "id": "91d9057a7b1c",
@@ -3458,7 +3384,7 @@
      "end": null,
      "url": "https://feverup.com/m/653913",
      "avail": "ultimos",
-     "left": 9
+     "left": 1
     },
     {
      "start": "2027-01-23T18:30",
@@ -3479,15 +3405,15 @@
      "end": null,
      "url": "https://feverup.com/m/653913",
      "avail": "ultimos",
-     "left": 27,
+     "left": 23,
      "price": "$405 – $660"
     },
     {
      "start": "2027-02-20T21:00",
      "end": null,
      "url": "https://feverup.com/m/653913",
-     "avail": "ultimos",
-     "left": 17,
+     "avail": "agotado",
+     "left": 0,
      "price": "$405 – $660"
     }
    ],
@@ -3866,7 +3792,7 @@
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7c807528-1ab3-11f0-9eff-324ba1e3eb01.jpg",
    "start": "2027-01-29T21:00",
    "end": "2027-07-17T22:00",
-   "price": "$590 – $1,400",
+   "price": "$640 – $1,400",
    "demand": "alta",
    "sources": [
     {
@@ -4263,16 +4189,14 @@
    "firstSeen": "2026-11-21T19:07:15.922Z"
   },
   {
-   "id": "39d95db3d1de",
-   "skey": "jazz room un viaje corazon nueva orleans|saxy jazz",
    "title": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans",
    "venue": "Saxy Jazz",
    "city": "Monterrey",
    "category": "Música",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/64cfd08e-0bd7-11f1-9841-da7f95f077f7.jpg",
    "start": "2027-02-06T16:00",
-   "end": "2027-02-06T21:30",
-   "price": "Desde $400",
+   "end": "2027-02-06T22:30",
+   "price": "$400 – $650",
    "demand": "alta",
    "sources": [
     {
@@ -4281,7 +4205,27 @@
     }
    ],
    "url": "https://feverup.com/m/577933",
-   "firstSeen": "2000-01-01T00:00:00Z"
+   "skey": "jazz room un viaje corazon nueva orleans|saxy jazz",
+   "id": "9560030d4308",
+   "dates": [
+    {
+     "start": "2027-02-06T16:00",
+     "end": null,
+     "url": "https://feverup.com/m/577933"
+    },
+    {
+     "start": "2027-02-06T18:30",
+     "end": null,
+     "url": "https://feverup.com/m/577933"
+    },
+    {
+     "start": "2027-02-06T21:30",
+     "end": null,
+     "url": "https://feverup.com/m/577933"
+    }
+   ],
+   "firstSeen": "2000-01-01T00:00:00Z",
+   "moreDatesAt": "2026-12-26T17:39:43.564Z"
   },
   {
    "title": "Candlelight: El Señor de los Anillos",
@@ -4863,26 +4807,6 @@
    ],
    "url": "https://arema.mx/e/21861-nicho-hinojosa-alla-nos-vemos!-gira-2027-en-san-nicolas",
    "firstSeen": "2026-11-25T21:37:37.383Z"
-  },
-  {
-   "id": "be5d00b91744",
-   "skey": "candlelight especial san valentin|museo historia",
-   "title": "Candlelight: Especial de San Valentín",
-   "start": "2027-02-13T21:00",
-   "end": null,
-   "venue": "Museo de Historia Mexicana",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ODBhMmZhMC1mODMxLTExZjEtYTU1MC1hNTExMmQyZGUwYjQtcmltZy13NTUwLWg1NTAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzAyNzk5.avif",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/candlelight-especial-de-san-valentín/2700030513346236"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/candlelight-especial-de-san-valentín/2700030513346236",
-   "firstSeen": "2026-12-19T16:57:34.101Z"
   },
   {
    "id": "c47a861f00f5",
@@ -5960,6 +5884,26 @@
    ],
    "url": "https://www.ticketmaster.com.mx/yuri-lucero-monterrey-06-03-2027/event/14006581E5B127A4",
    "firstSeen": "2026-12-16T05:54:08.672Z"
+  },
+  {
+   "id": "e666ba8f3857",
+   "skey": "infected mushroom|terraza sultan",
+   "title": "infected Mushroom",
+   "start": "2027-03-06T23:00",
+   "end": null,
+   "venue": "Terraza Sultán",
+   "city": "Monterrey",
+   "category": "Otros",
+   "price": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lNjhlZWNiZWZmNzVjODRmZGUxYTg0MWE0ODA0ODRlYmI0YTQ1ZjAxNzY4NDE5YWI0N2ViZmM3MTQ0MTBlNmFlLXJpbWctdzEwMDAtaDUwMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODI1OTMyNQ.avif",
+   "sources": [
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/infected-mushroom/200031377546846"
+    }
+   ],
+   "url": "https://allevents.in/monterrey/infected-mushroom/200031377546846",
+   "firstSeen": "2026-12-26T17:39:43.564Z"
   },
   {
    "id": "d6c2ffa9063e",
