@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-31T19:47:01.964Z",
+ "generatedAt": "2027-01-01T19:46:21.785Z",
  "timezone": "America/Monterrey",
- "total": 259,
+ "total": 255,
  "sources": [
   {
    "id": "cartelera_escenica",
    "name": "Cartelera Escénica",
    "home": "https://carteleraescenica.com/cartelera/",
    "ok": true,
-   "count": 80,
+   "count": 76,
    "error": null,
-   "checkedAt": "2026-12-31T19:44:53.387Z",
-   "lastSuccess": "2026-12-31T19:44:53.387Z",
-   "ms": 2675
+   "checkedAt": "2027-01-01T19:43:54.128Z",
+   "lastSuccess": "2027-01-01T19:43:54.128Z",
+   "ms": 2969
   },
   {
    "id": "arema",
    "name": "Arema",
    "home": "https://arema.mx/",
    "ok": true,
-   "count": 90,
+   "count": 86,
    "error": null,
-   "checkedAt": "2026-12-31T19:44:56.062Z",
-   "lastSuccess": "2026-12-31T19:44:56.062Z",
-   "ms": 17477
+   "checkedAt": "2027-01-01T19:43:57.098Z",
+   "lastSuccess": "2027-01-01T19:43:57.098Z",
+   "ms": 15368
   },
   {
    "id": "superboletos",
@@ -32,9 +32,9 @@
    "ok": true,
    "count": 59,
    "error": null,
-   "checkedAt": "2026-12-31T19:45:13.539Z",
-   "lastSuccess": "2026-12-31T19:45:13.539Z",
-   "ms": 649
+   "checkedAt": "2027-01-01T19:44:12.466Z",
+   "lastSuccess": "2027-01-01T19:44:12.466Z",
+   "ms": 745
   },
   {
    "id": "ticketmaster",
@@ -43,9 +43,9 @@
    "ok": true,
    "count": 93,
    "error": null,
-   "checkedAt": "2026-12-31T19:45:14.188Z",
-   "lastSuccess": "2026-12-31T19:45:14.188Z",
-   "ms": 2506
+   "checkedAt": "2027-01-01T19:44:13.211Z",
+   "lastSuccess": "2027-01-01T19:44:13.211Z",
+   "ms": 2639
   },
   {
    "id": "conciertos_mty",
@@ -54,9 +54,9 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "checkedAt": "2026-12-31T19:45:16.694Z",
-   "lastSuccess": "2026-12-31T19:45:16.694Z",
-   "ms": 3333
+   "checkedAt": "2027-01-01T19:44:15.850Z",
+   "lastSuccess": "2027-01-01T19:44:15.850Z",
+   "ms": 3374
   },
   {
    "id": "conarte_agenda",
@@ -65,9 +65,9 @@
    "ok": true,
    "count": 16,
    "error": null,
-   "checkedAt": "2026-12-31T19:45:20.027Z",
-   "lastSuccess": "2026-12-31T19:45:20.027Z",
-   "ms": 69953
+   "checkedAt": "2027-01-01T19:44:19.225Z",
+   "lastSuccess": "2027-01-01T19:44:19.225Z",
+   "ms": 86234
   },
   {
    "id": "cineteca",
@@ -76,20 +76,20 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2026-12-31T19:46:29.980Z",
+   "checkedAt": "2027-01-01T19:45:45.459Z",
    "lastSuccess": "2026-12-30T23:41:40.260Z",
-   "ms": 7014
+   "ms": 8659
   },
   {
    "id": "santa_lucia",
    "name": "Festival Santa Lucía (agenda PDF)",
    "home": "https://festivalsantalucia.gob.mx/",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:36.995Z",
-   "lastSuccess": "2026-12-31T19:46:36.995Z",
-   "ms": 1
+   "checkedAt": "2027-01-01T19:45:54.118Z",
+   "lastSuccess": "2027-01-01T19:45:54.118Z",
+   "ms": 2
   },
   {
    "id": "nuevoleon_travel",
@@ -98,9 +98,9 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2026-12-31T19:46:36.996Z",
+   "checkedAt": "2027-01-01T19:45:54.120Z",
    "lastSuccess": "2026-12-03T15:00:37.539Z",
-   "ms": 1082
+   "ms": 1125
   },
   {
    "id": "allevents",
@@ -109,9 +109,9 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:38.078Z",
-   "lastSuccess": "2026-12-31T19:46:38.078Z",
-   "ms": 162
+   "checkedAt": "2027-01-01T19:45:55.245Z",
+   "lastSuccess": "2027-01-01T19:45:55.245Z",
+   "ms": 185
   },
   {
    "id": "ctxplorer",
@@ -120,9 +120,9 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403 en https://ctxplorer.com/mx/monterrey",
-   "checkedAt": "2026-12-31T19:46:38.240Z",
+   "checkedAt": "2027-01-01T19:45:55.430Z",
    "lastSuccess": "2026-12-06T20:22:37.142Z",
-   "ms": 3133
+   "ms": 3091
   },
   {
    "id": "marco",
@@ -131,20 +131,20 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:41.373Z",
-   "lastSuccess": "2026-12-31T19:46:41.373Z",
-   "ms": 316
+   "checkedAt": "2027-01-01T19:45:58.521Z",
+   "lastSuccess": "2027-01-01T19:45:58.521Z",
+   "ms": 296
   },
   {
    "id": "tres_museos",
    "name": "3 Museos",
    "home": "https://www.3museos.com/eventos/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403 en https://www.3museos.com/eventos/",
-   "checkedAt": "2026-12-31T19:46:41.689Z",
-   "lastSuccess": "2026-12-30T23:41:56.792Z",
-   "ms": 3493
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "checkedAt": "2027-01-01T19:45:58.817Z",
+   "lastSuccess": "2027-01-01T19:45:58.817Z",
+   "ms": 974
   },
   {
    "id": "cintermex",
@@ -153,9 +153,9 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:45.182Z",
-   "lastSuccess": "2026-12-31T19:46:45.182Z",
-   "ms": 877
+   "checkedAt": "2027-01-01T19:45:59.791Z",
+   "lastSuccess": "2027-01-01T19:45:59.791Z",
+   "ms": 635
   },
   {
    "id": "foro_corona",
@@ -164,20 +164,20 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:46.059Z",
-   "lastSuccess": "2026-12-31T19:46:46.059Z",
-   "ms": 108
+   "checkedAt": "2027-01-01T19:46:00.427Z",
+   "lastSuccess": "2027-01-01T19:46:00.427Z",
+   "ms": 119
   },
   {
    "id": "fever",
    "name": "Fever",
    "home": "https://feverup.com/es/monterrey",
    "ok": true,
-   "count": 53,
+   "count": 54,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:46.167Z",
-   "lastSuccess": "2026-12-31T19:46:46.167Z",
-   "ms": 4924
+   "checkedAt": "2027-01-01T19:46:00.546Z",
+   "lastSuccess": "2027-01-01T19:46:00.546Z",
+   "ms": 5121
   },
   {
    "id": "primetickets",
@@ -186,9 +186,9 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:51.091Z",
-   "lastSuccess": "2026-12-31T19:46:51.091Z",
-   "ms": 173
+   "checkedAt": "2027-01-01T19:46:05.668Z",
+   "lastSuccess": "2027-01-01T19:46:05.668Z",
+   "ms": 181
   },
   {
    "id": "osuanl",
@@ -197,9 +197,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2026-12-31T19:46:51.264Z",
+   "checkedAt": "2027-01-01T19:46:05.849Z",
    "lastSuccess": "2026-12-03T15:00:50.652Z",
-   "ms": 1143
+   "ms": 1541
   },
   {
    "id": "ballet_mty",
@@ -208,32 +208,32 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2026-12-31T19:46:52.407Z",
+   "checkedAt": "2027-01-01T19:46:07.390Z",
    "lastSuccess": "2026-12-14T03:43:45.191Z",
-   "ms": 3058
+   "ms": 7889
   },
   {
    "id": "sanpedro_vive",
    "name": "Vive San Pedro",
    "home": "https://vive.sanpedro.gob.mx/",
    "ok": true,
-   "count": 34,
+   "count": 35,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:55.465Z",
-   "lastSuccess": "2026-12-31T19:46:55.465Z",
-   "ms": 1182
+   "checkedAt": "2027-01-01T19:46:15.279Z",
+   "lastSuccess": "2027-01-01T19:46:15.279Z",
+   "ms": 968
   },
   {
    "id": "sanpedro_parques",
    "name": "San Pedro + Parques",
    "home": "https://sanpedroparques.mx/calendario-eventos/",
    "ok": true,
-   "count": 10,
+   "count": 14,
    "error": null,
-   "checkedAt": "2026-12-31T19:46:56.647Z",
-   "lastSuccess": "2026-12-31T19:46:56.647Z",
+   "checkedAt": "2027-01-01T19:46:16.248Z",
+   "lastSuccess": "2027-01-01T19:46:16.248Z",
    "warning": "Ya publicaron el PDF de un mes nuevo: pídele a Claude que lo capture",
-   "ms": 4757
+   "ms": 5214
   },
   {
    "id": "chipinque",
@@ -242,9 +242,9 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "checkedAt": "2026-12-31T19:47:01.404Z",
-   "lastSuccess": "2026-12-31T19:47:01.404Z",
-   "ms": 462
+   "checkedAt": "2027-01-01T19:46:21.462Z",
+   "lastSuccess": "2027-01-01T19:46:21.462Z",
+   "ms": 206
   }
  ],
  "notIncluded": [
@@ -445,28 +445,6 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "32ae3c06ec20",
-   "skey": "fe cancha iglesia deporte|museo arquidiocesano",
-   "title": "Fe en la cancha, la Iglesia y el deporte",
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "venue": "Museo Arquidiocesano de Arte Sacro",
-   "city": "Monterrey",
-   "category": "Exposiciones",
-   "price": "Entrada libre",
-   "description": null,
-   "sources": [
-    {
-     "id": "santa_lucia",
-     "url": "https://festivalsantalucia.gob.mx/"
-    }
-   ],
-   "free": true,
-   "freeVia": "Festival Santa Lucía",
-   "url": "https://festivalsantalucia.gob.mx/",
-   "firstSeen": "2000-01-01T00:00:00Z"
-  },
-  {
    "id": "e8e1b3f4e854",
    "skey": "paula cortazar jardin escultorico|marco",
    "title": "Paula Cortazar: Jardín escultórico",
@@ -527,6 +505,26 @@
    "freeVia": "Festival Santa Lucía",
    "url": "https://festivalsantalucia.gob.mx/",
    "firstSeen": "2026-10-14T12:42:57.871Z"
+  },
+  {
+   "id": "268b68df4f09",
+   "skey": "lo que quiero que no cambie|museos",
+   "title": "Lo que quiero que no cambie",
+   "start": "2026-10-20T18:00",
+   "end": "2027-01-23",
+   "venue": "3 Museos",
+   "city": "Monterrey",
+   "category": "Otros",
+   "price": null,
+   "image": "https://www.3museos.com/wp-content/uploads/2026/10/foto-no-cambie-720x540.jpg",
+   "sources": [
+    {
+     "id": "tres_museos",
+     "url": "https://www.3museos.com/?eventos=lo-que-quiero-que-no-cambie"
+    }
+   ],
+   "url": "https://www.3museos.com/?eventos=lo-que-quiero-que-no-cambie",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
   },
   {
    "id": "c574beefc1d8",
@@ -615,53 +613,12 @@
    "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
-   "id": "369b89e2d353",
-   "skey": "iglesia vida victoriosa una noche su presencia no te dejare hasta que no me bendigas|cintermex",
-   "title": "IGLESIA VIDA VICTORIOSA: UNA NOCHE EN SU PRESENCIA NO TE DEJARÉ HASTA QUE NO ME BENDIGAS",
-   "start": "2026-12-31",
-   "end": null,
-   "venue": "Cintermex",
-   "city": "Monterrey",
-   "category": "Ferias y expos",
-   "price": null,
-   "image": "https://www.cintermex.com/verimagen/69949",
-   "description": null,
-   "sources": [
-    {
-     "id": "cintermex",
-     "url": "https://www.grupobimbo.com/es/"
-    }
-   ],
-   "url": "https://www.grupobimbo.com/es/",
-   "firstSeen": "2026-12-22T19:11:12.111Z"
-  },
-  {
-   "id": "6af9a81bf989",
-   "skey": "reto final|parque fundidora",
-   "title": "Reto Final",
-   "start": "2026-12-31T07:30",
-   "end": null,
-   "venue": "Parque Fundidora",
-   "city": "Monterrey",
-   "category": "Otros",
-   "price": null,
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iOTBkNTdlYzg4NjRkNjE2NWFiNTkwY2RjYTk0YzVhYjZjNzE0YjUzYmQ2NzRhNjFhNDUxZTc2NWUwYjExOWNjLXJpbWctdzcyMC1oNDYzLWRjMDgwODA4LWdtaXI_dj0xNzk0NDcwNzQ2.avif",
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/reto-final/200031029776446"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/reto-final/200031029776446",
-   "firstSeen": "2026-11-28T19:57:15.012Z"
-  },
-  {
    "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
    "venue": "Parque Fundidora",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
-   "start": "2026-12-31T09:00",
+   "start": "2027-01-01T09:00",
    "end": "2027-01-10T20:30",
    "price": "Desde $600",
    "demand": null,
@@ -680,12 +637,12 @@
    "id": "c67a5419d5cd",
    "dates": [
     {
-     "start": "2026-12-31T09:00",
+     "start": "2027-01-01T09:00",
      "end": null,
      "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
     },
     {
-     "start": "2026-12-31T12:30",
+     "start": "2027-01-01T14:00",
      "end": "2027-01-10T20:30",
      "url": "https://feverup.com/m/850406"
     }
@@ -694,35 +651,56 @@
    "moreDatesAt": "2026-12-28T22:20:09.952Z"
   },
   {
-   "id": "4a7b635cd052",
-   "skey": "virtuality world cumpleanos infantiles|galerias valle",
-   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
-   "venue": "Galerías Valle Oriente",
+   "id": "a2cc8e982b51",
+   "skey": "papalote museo nino|papalote museo",
+   "title": "Papalote Museo del Niño",
+   "venue": "Papalote Museo del Niño-Monterrey",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
-   "start": "2026-12-31T13:00",
-   "end": "2027-01-31T19:00",
-   "price": "Desde $635",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/792aa47c-f0b7-11f0-9df4-6a0a9b9dd72d.jpeg",
+   "start": "2027-01-01T12:00",
+   "end": "2027-02-10T10:00",
+   "price": "Desde $170",
    "demand": null,
    "sources": [
     {
      "id": "fever",
-     "url": "https://feverup.com/m/612272"
+     "url": "https://feverup.com/m/338223"
     }
    ],
-   "url": "https://feverup.com/m/612272",
-   "firstSeen": "2000-01-01T00:00:00Z"
+   "url": "https://feverup.com/m/338223",
+   "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
-   "id": "b4a929d409ec",
+   "id": "8e58a5fe5198",
+   "skey": "super paquete museo documental imax laser|papalote museo",
+   "title": "Super Paquete: Museo + Documental IMAX Laser",
+   "venue": "Papalote Museo del Niño-Monterrey",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
+   "start": "2027-01-01T13:30",
+   "end": "2027-02-10T16:40",
+   "price": null,
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/341894"
+    }
+   ],
+   "url": "https://feverup.com/m/341894",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
+  },
+  {
+   "id": "2fc109e6f13c",
    "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
    "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
    "venue": "Parque Rufino Tamayo",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
-   "start": "2026-12-31T14:00",
+   "start": "2027-01-01T15:00",
    "end": "2027-05-02T17:00",
    "price": "Desde $370",
    "demand": null,
@@ -736,50 +714,8 @@
    "firstSeen": "2026-12-10T02:54:09.109Z"
   },
   {
-   "id": "455d7951b37b",
-   "skey": "fuga prisionero san pedro|parque capitan",
-   "title": "La Fuga del Prisionero - San Pedro",
-   "venue": "Parque El Capitán",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
-   "start": "2026-12-31T14:00",
-   "end": "2027-05-16T18:00",
-   "price": "Desde $530",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/629878"
-    }
-   ],
-   "url": "https://feverup.com/m/629878",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "3a0c4e2b1c92",
-   "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
-   "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
-   "venue": "Museo del Acero horno 3",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
-   "start": "2026-12-31T15:00",
-   "end": "2027-06-06T19:00",
-   "price": "Desde $530",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/638206"
-    }
-   ],
-   "url": "https://feverup.com/m/638206",
-   "firstSeen": "2026-12-18T17:41:48.884Z"
-  },
-  {
    "title": "Dr. Seuss’ How the Grinch Stole Christmas! The Musical",
-   "start": "2026-12-31T18:00",
+   "start": "2027-01-01T15:00",
    "end": "2027-01-03T20:00",
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
@@ -791,18 +727,13 @@
    "sources": [
     {
      "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2026-12-31/"
+     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/1/"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2026-12-31/",
+   "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/1/",
    "skey": "dr seuss how grinch stole christmas musical|showcenter complex",
    "id": "86e6d6921887",
    "dates": [
-    {
-     "start": "2026-12-31T18:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2026-12-31/"
-    },
     {
      "start": "2027-01-01T15:00",
      "end": null,
@@ -837,251 +768,67 @@
    "firstSeen": "2026-12-30T23:42:15.602Z"
   },
   {
-   "id": "c012ca85ead9",
-   "skey": "aldo show fin ano|zagar comedy",
-   "title": "Aldo Show (fin de año)",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T22:00",
-   "venue": "Zagar Comedy Bar Esfera",
-   "city": "Monterrey, N.L.",
-   "category": "Teatro",
-   "price": "$750",
-   "tickets": "https://arema.mx/e/20491",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/aldo-show.png",
-   "description": "Calificación promedio Aún no hay calificación Show de comedia de Aldo Show para despedir el año en Zagar Comedy Bar Esfera. Fecha: Jueves 31 de diciembre de 2026 Hora: 20:00 h. Según la ficha de AREMA, el boleto incluye cover, cena, brindis y uvas. Precio: $750 por persona más cargos por servicio. Boletos en AREMA.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/aldo-show-fin-de-ano/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/aldo-show-fin-de-ano/",
-   "firstSeen": "2026-12-30T23:42:15.602Z"
-  },
-  {
-   "id": "b2a1f10a2e91",
-   "skey": "aldo show zagar comedy bar esfera|zagar comedy",
-   "title": "Aldo Show en Zagar Comedy Bar Esfera",
-   "venue": "Zagar Comedy Bar Esfera",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/20491-aldo-show-en-zagar-comedy-bar-esfera",
-   "image": null,
-   "description": "Fecha: 31 de Diciembre 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar Esfera Dirección del evento: Av. la Rioja 245, Villas La Rioja, 64985 Monterrey, N.L. Zonas y Precios: Mesa 2 Px: $1,500 ($750 por Persona) Mesa 4 Px: $3,000 ($750 por Persona) Mesa 6 Px: $4,500 ($750 por persona) (Precios más cargos por servicio) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicación de su Mesa, Tomar en cuenta que este recinto cuenta con PLANTA BAJA y PLANTA ALTA Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L.",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/20491-aldo-show-en-zagar-comedy-bar-esfera"
-    }
-   ],
-   "url": "https://arema.mx/e/20491-aldo-show-en-zagar-comedy-bar-esfera",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
-  },
-  {
-   "id": "276b7224cd78",
-   "skey": "carmen lisa desde amsterdam|patio barrio",
-   "title": "CARMEN LISA desde Amsterdam",
-   "start": "2026-12-31T20:00",
-   "end": null,
-   "venue": "Patio Barrio",
-   "city": "Monterrey",
-   "category": "Otros",
-   "price": null,
-   "image": null,
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/carmen-lisa-desde-amsterdam/100002005481857221"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/carmen-lisa-desde-amsterdam/100002005481857221",
-   "firstSeen": "2026-11-26T21:26:24.933Z"
-  },
-  {
-   "id": "575aa2b598c4",
-   "skey": "chulo zagar comedy bar san nicolas|zagar comedy",
-   "title": "El Chulo en Zagar Comedy Bar San Nicolás",
-   "venue": "Zagar Comedy Bar San Nicolás",
-   "city": "San Nicolás de los Garza",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/21946-el-chulo-en-zagar-comedy-bar-san-nicolas",
-   "image": null,
-   "description": "Fecha: 31 de Diciembre 2026 Hora: 20:00 horas Lugar: Zagar Comedy Bar San Nicolás Dirección del evento: Av. Sendero Nte, Paseo Almenares #200, El Centenario, 66418 San Nicolás de los Garza, N.L. Zonas y precios: MESA 2px: $1,400 ($700 por Persona) MESA 4px: $2,800 ($700 por Persona) MESA 6px: $4,200 ($700 por Persona) (Precios más cargos por servicio) IMPORTANTE: Al escoger su lugar, tomar de referencia el mapa para la ubicacion de su mesa.",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21946-el-chulo-en-zagar-comedy-bar-san-nicolas"
-    }
-   ],
-   "url": "https://arema.mx/e/21946-el-chulo-en-zagar-comedy-bar-san-nicolas",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
-  },
-  {
-   "id": "74682f4ba85e",
-   "skey": "show regalito campa brothers zagar comedy bar cumbres|zagar comedy",
-   "title": "El Show de Regalito y Campa Brothers en Zagar Comedy Bar Cumbres",
-   "venue": "Zagar Comedy Bar Cumbres",
-   "city": "Monterrey",
-   "category": "Familiar",
-   "price": null,
-   "tickets": "https://arema.mx/e/20386-el-show-de-regalito-y-campa-brothers-en-zagar-comedy-bar-cumbres",
-   "image": null,
-   "description": "Fecha: 31 de Diciembre 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar Cumbres Dirección del evento: Av. Nacional de la Banca 99, Cumbres Elite, Sector Villas, 64346 Monterrey, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $1,400 ($700 por persona) • Mesa 4 Px: $2,800 ($700 por persona) • Mesa 6 Px: $4,200 ($700 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicación de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 2883 3498 Puntos…",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/20386-el-show-de-regalito-y-campa-brothers-en-zagar-comedy-bar-cumbres"
-    }
-   ],
-   "url": "https://arema.mx/e/20386-el-show-de-regalito-y-campa-brothers-en-zagar-comedy-bar-cumbres",
-   "firstSeen": "2026-12-10T02:54:09.109Z"
-  },
-  {
-   "id": "20178f00f9b1",
-   "skey": "tito ranchero zagar comedy bar guadalupe|zagar comedy",
-   "title": "Tito el Ranchero en Zagar Comedy Bar Guadalupe",
-   "venue": "Zagar Comedy Bar Guadalupe",
-   "city": "Guadalupe",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/21947-tito-el-ranchero-en-zagar-comedy-bar-guadalupe",
-   "image": null,
-   "description": "Fecha: 31 de Diciembre 2026 Horario: 20:00 horas Lugar: Zagar Comedy Bar Guadalupe Dirección del evento: Av Eloy Cavazos 3301, Camino Real, 67170 Guadalupe, N.L. Zonas y Precios: • Mesa 2 Px: $1,200 ($600 por persona) • Mesa 4 Px: $2,400 ($600 por persona) Precios + cargos por servicio IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicación de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 1687 5230 Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr.",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21947-tito-el-ranchero-en-zagar-comedy-bar-guadalupe"
-    }
-   ],
-   "url": "https://arema.mx/e/21947-tito-el-ranchero-en-zagar-comedy-bar-guadalupe",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
-  },
-  {
-   "title": "Lady Quesos en Monterrey",
-   "start": "2026-12-31T20:30",
-   "end": "2027-01-30T22:00",
-   "venue": "Teatro Nena Delgado",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$700",
-   "tickets": "https://arema.mx/e/18059-lady-quesos-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/10/LADY-QUESOS.jpg",
-   "description": "Calificación promedio Aún no hay calificación Lady Quesos en Monterrey Quesos Quetita es un negocio familiar que inició desde abajo, pero gracias a su dueña Cristina (Nena Delgado) se convirtió en una gran empresa, en la que “trabajan” sus inútiles hijos Neto (Renán Moreno) y Miguel (Pablo Morton), quienes sólo crean problemas. Pero la asistente Yolita (Yudith González) mantiene en orden la oficina. Llega Irasema (Irma González) representando a Cheese International y le ofrece a la dueña comprarle la empresa. Y esto desata situaciones de mucha comicidad.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-31/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-31/",
-   "skey": "lady quesos|teatro nena",
-   "id": "3069400ad6ee",
-   "dates": [
-    {
-     "start": "2026-12-31T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2026-12-31/"
-    },
-    {
-     "start": "2027-01-02T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
-    },
-    {
-     "start": "2027-01-07T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-07/"
-    },
-    {
-     "start": "2027-01-09T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-09/"
-    },
-    {
-     "start": "2027-01-14T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-14/"
-    },
-    {
-     "start": "2027-01-16T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-16/"
-    },
-    {
-     "start": "2027-01-21T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-21/"
-    },
-    {
-     "start": "2027-01-23T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-23/"
-    },
-    {
-     "start": "2027-01-28T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-28/"
-    },
-    {
-     "start": "2027-01-30T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-30/"
-    }
-   ],
-   "firstSeen": "2026-10-30T12:54:13.354Z"
-  },
-  {
-   "id": "deea0971b52a",
-   "skey": "hola topazdeluxe|topazdeluxe",
-   "title": "Hola 2027 – TOPAZdeluxe",
-   "start": "2026-12-31T23:00",
-   "end": "2027-01-01T01:00",
-   "venue": "TOPAZdeluxe",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": null,
-   "tickets": null,
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/topaz.png",
-   "description": "Calificación promedio Aún no hay calificación Fiesta de fin de año en TOPAZdeluxe, Monterrey, para recibir el 2027. Fecha: Jueves 31 de diciembre de 2026 Hora: 23:00 h. Lugar: TopazDeluxe",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/hola-2027-topazdeluxe/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/hola-2027-topazdeluxe/",
-   "firstSeen": "2026-12-30T23:42:15.602Z"
-  },
-  {
-   "id": "a2cc8e982b51",
-   "skey": "papalote museo nino|papalote museo",
-   "title": "Papalote Museo del Niño",
-   "venue": "Papalote Museo del Niño-Monterrey",
+   "id": "bb15a384a0f9",
+   "skey": "fuga prisionero san pedro|parque capitan",
+   "title": "La Fuga del Prisionero - San Pedro",
+   "venue": "Parque El Capitán",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/792aa47c-f0b7-11f0-9df4-6a0a9b9dd72d.jpeg",
-   "start": "2027-01-01T12:00",
-   "end": "2027-02-10T10:00",
-   "price": "Desde $170",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
+   "start": "2027-01-01T15:00",
+   "end": "2027-05-16T18:00",
+   "price": "Desde $530",
    "demand": null,
    "sources": [
     {
      "id": "fever",
-     "url": "https://feverup.com/m/338223"
+     "url": "https://feverup.com/m/629878"
     }
    ],
-   "url": "https://feverup.com/m/338223",
-   "firstSeen": "2026-11-11T19:33:09.595Z"
+   "url": "https://feverup.com/m/629878",
+   "firstSeen": "2026-12-10T02:54:09.109Z"
+  },
+  {
+   "id": "207748be5bdb",
+   "skey": "virtuality world cumpleanos infantiles|galerias valle",
+   "title": "Virtuality World Monterrey - Cumpleaños infantiles",
+   "venue": "Galerías Valle Oriente",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
+   "start": "2027-01-01T15:00",
+   "end": "2027-01-31T19:00",
+   "price": "Desde $635",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/612272"
+    }
+   ],
+   "url": "https://feverup.com/m/612272",
+   "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
+   "id": "0e222616d594",
+   "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
+   "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
+   "venue": "Museo del Acero horno 3",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
+   "start": "2027-01-01T16:00",
+   "end": "2027-06-06T19:00",
+   "price": "Desde $530",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/638206"
+    }
+   ],
+   "url": "https://feverup.com/m/638206",
+   "firstSeen": "2026-12-18T17:41:48.884Z"
   },
   {
    "title": "Tihany Spectacular Monterrey",
@@ -1259,27 +1006,6 @@
    "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
-   "id": "e8f009cd38b1",
-   "skey": "mision rescate juego callejero guiado app|macroplaza",
-   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
-   "venue": "Macroplaza",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
-   "start": "2027-01-02T14:00",
-   "end": "2027-01-03T17:00",
-   "price": "Desde $370",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/283501"
-    }
-   ],
-   "url": "https://feverup.com/m/283501",
-   "firstSeen": "2026-10-24T12:35:51.731Z"
-  },
-  {
    "id": "9b2cbc95134f",
    "skey": "topazdeluxe bassalto|topazdeluxe",
    "title": "TOPAZdeluxe x bassalto.",
@@ -1300,9 +1026,78 @@
    "firstSeen": "2026-12-30T23:42:15.602Z"
   },
   {
+   "title": "Lady Quesos en Monterrey",
+   "start": "2027-01-02T20:30",
+   "end": "2027-01-30T22:00",
+   "venue": "Teatro Nena Delgado",
+   "city": "Monterrey",
+   "category": "Teatro",
+   "price": "$700",
+   "tickets": "https://arema.mx/e/18059-lady-quesos-en-monterrey",
+   "image": "https://carteleraescenica.com/wp-content/uploads/2026/10/LADY-QUESOS.jpg",
+   "description": "Calificación promedio Aún no hay calificación Lady Quesos en Monterrey Quesos Quetita es un negocio familiar que inició desde abajo, pero gracias a su dueña Cristina (Nena Delgado) se convirtió en una gran empresa, en la que “trabajan” sus inútiles hijos Neto (Renán Moreno) y Miguel (Pablo Morton), quienes sólo crean problemas. Pero la asistente Yolita (Yudith González) mantiene en orden la oficina. Llega Irasema (Irma González) representando a Cheese International y le ofrece a la dueña comprarle la empresa. Y esto desata situaciones de mucha comicidad.",
+   "sources": [
+    {
+     "id": "cartelera_escenica",
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
+    }
+   ],
+   "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/",
+   "skey": "lady quesos|teatro nena",
+   "id": "3069400ad6ee",
+   "dates": [
+    {
+     "start": "2027-01-02T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
+    },
+    {
+     "start": "2027-01-07T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-07/"
+    },
+    {
+     "start": "2027-01-09T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-09/"
+    },
+    {
+     "start": "2027-01-14T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-14/"
+    },
+    {
+     "start": "2027-01-16T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-16/"
+    },
+    {
+     "start": "2027-01-21T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-21/"
+    },
+    {
+     "start": "2027-01-23T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-23/"
+    },
+    {
+     "start": "2027-01-28T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-28/"
+    },
+    {
+     "start": "2027-01-30T20:30",
+     "end": null,
+     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-30/"
+    }
+   ],
+   "firstSeen": "2026-10-30T12:54:13.354Z"
+  },
+  {
    "title": "San Pedro de Pinta",
    "start": "2027-01-03T07:00",
-   "end": "2027-02-28T13:00",
+   "end": "2027-03-28T13:00",
    "venue": "Rotonda Calzada del Valle",
    "city": "San Pedro Garza García",
    "category": "Otros",
@@ -1365,14 +1160,35 @@
      "start": "2027-02-28T07:00",
      "end": null,
      "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-13.l-L1"
+    },
+    {
+     "start": "2027-03-07T07:00",
+     "end": null,
+     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-17.l-L1"
+    },
+    {
+     "start": "2027-03-14T07:00",
+     "end": null,
+     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-17.l-L1"
+    },
+    {
+     "start": "2027-03-21T07:00",
+     "end": null,
+     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-17.l-L1"
+    },
+    {
+     "start": "2027-03-28T07:00",
+     "end": null,
+     "url": "https://sanpedroparques.mx/eventos/san-pedro-de-pinta-11/var/ri-17.l-L1"
     }
    ],
-   "firstSeen": "2026-12-24T18:40:26.630Z"
+   "firstSeen": "2026-12-24T18:40:26.630Z",
+   "moreDatesAt": "2027-01-01T19:46:21.785Z"
   },
   {
    "title": "Mercado de La Fregonería",
    "start": "2027-01-03T09:00",
-   "end": "2027-08-22T13:00",
+   "end": "2027-08-29T13:00",
    "venue": "Mercado de La Fegonería",
    "address": "Calzada San Pedro, Del Valle, San Pedro Garza García, Nuevo León, 66220, México",
    "city": "San Pedro Garza García",
@@ -1559,10 +1375,15 @@
      "start": "2027-08-22T09:00",
      "end": null,
      "url": "https://vive.sanpedro.gob.mx/evento/634"
+    },
+    {
+     "start": "2027-08-29T09:00",
+     "end": null,
+     "url": "https://vive.sanpedro.gob.mx/evento/635"
     }
    ],
    "firstSeen": "2026-10-11T12:26:52.848Z",
-   "moreDatesAt": "2026-12-25T18:41:36.440Z"
+   "moreDatesAt": "2027-01-01T19:46:21.785Z"
   },
   {
    "title": "Yoga en Chipinque",
@@ -1754,6 +1575,27 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
+   "id": "05084c1b385e",
+   "skey": "mision rescate juego callejero guiado app|macroplaza",
+   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
+   "venue": "Macroplaza",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
+   "start": "2027-01-03T15:00",
+   "end": "2027-01-03T17:00",
+   "price": "Desde $370",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/283501"
+    }
+   ],
+   "url": "https://feverup.com/m/283501",
+   "firstSeen": "2026-10-24T12:35:51.731Z"
+  },
+  {
    "id": "d452053e86d7",
    "skey": "dr seuss how grinch|showcenter complex",
    "title": "DR. SEUSS HOW THE GRINCH",
@@ -1877,7 +1719,7 @@
    "city": "Monterrey",
    "category": "Deportes",
    "price": null,
-   "image": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy82NWYxOWM5YTM1ODY1OTk2NjhiNWM3MDJmODJlODg1ZmUyMjM1YjY4M2JhM2MyNTA2MGRmMWJjNGE4YzM0ODJlLXJpbWctdzc1Ni1oOTYwLWRjZjhkODA4LWdtaXI_dj0xNzk4NDE5NzU2.avif",
    "sources": [
     {
      "id": "allevents",
@@ -2457,6 +2299,26 @@
    "firstSeen": "2026-12-29T19:53:58.751Z"
   },
   {
+   "id": "cefb920beb8c",
+   "skey": "se hace historia andar caminos nuestros pueblos|museos",
+   "title": "Se hace historia al andar. Caminos de nuestros pueblos.",
+   "start": "2027-01-19T19:00",
+   "end": "2027-01-26",
+   "venue": "3 Museos",
+   "city": "Monterrey",
+   "category": "Talleres y charlas",
+   "price": null,
+   "image": "https://www.3museos.com/wp-content/uploads/2026/12/alandar_ene-720x540.jpg",
+   "sources": [
+    {
+     "id": "tres_museos",
+     "url": "https://www.3museos.com/?eventos=se-hace-historia-al-andar-caminos-de-nuestros-pueblos-6"
+    }
+   ],
+   "url": "https://www.3museos.com/?eventos=se-hace-historia-al-andar-caminos-de-nuestros-pueblos-6",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
+  },
+  {
    "id": "e20cd8ef1c65",
    "skey": "miercoles aventura un museo papel|marco",
    "title": "Miércoles de Aventura: Un museo de papel",
@@ -2610,21 +2472,21 @@
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 22
+     "left": 18
     },
     {
      "start": "2027-01-30T18:00",
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 3
+     "left": 1
     },
     {
      "start": "2027-01-30T21:00",
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 23
+     "left": 21
     },
     {
      "start": "2027-02-13T18:00",
@@ -3026,6 +2888,26 @@
    "firstSeen": "2026-12-06T20:23:09.218Z"
   },
   {
+   "id": "022e1397d7fa",
+   "skey": "mujeres su evolucion transformacion traves historia ii|museos",
+   "title": "Las Mujeres. Su evolución, transformación a través de la historia II",
+   "start": "2027-01-27T11:00",
+   "end": null,
+   "venue": "3 Museos",
+   "city": "Monterrey",
+   "category": "Talleres y charlas",
+   "price": null,
+   "image": "https://www.3museos.com/wp-content/uploads/2026/12/curso_mujeres2-720x540.jpg",
+   "sources": [
+    {
+     "id": "tres_museos",
+     "url": "https://www.3museos.com/?eventos=las-mujeres-su-evolucion-transformacion-a-traves-de-la-historia-ii"
+    }
+   ],
+   "url": "https://www.3museos.com/?eventos=las-mujeres-su-evolucion-transformacion-a-traves-de-la-historia-ii",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
+  },
+  {
    "id": "9fefa7db5f4c",
    "skey": "hellripper|cafe iguana",
    "title": "Hellripper",
@@ -3400,6 +3282,27 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
+   "id": "654ffa0f348c",
+   "skey": "tcg trading show|cintermex",
+   "title": "TCG TRADING SHOW",
+   "start": "2027-01-31",
+   "end": null,
+   "venue": "Cintermex",
+   "city": "Monterrey",
+   "category": "Ferias y expos",
+   "price": null,
+   "image": "https://www.cintermex.com/verimagen/70021",
+   "description": "es una convención especializada en el mundo de los Trading Card Games (TCG) y Sport Cards. Si buscas cartas de Pokémon TCG, One Piece, Magic The Gathering, Topps, Riftbound o similares, este es el evento definitivo.",
+   "sources": [
+    {
+     "id": "cintermex",
+     "url": "http://batalladecartastcg.com"
+    }
+   ],
+   "url": "http://batalladecartastcg.com",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
+  },
+  {
    "id": "190bce6c37d9",
    "skey": "carrera pasos acero|parque fundidora",
    "title": "Carrera Pasos de Acero",
@@ -3692,6 +3595,7 @@
    "end": "2027-02-06T22:30",
    "price": "$400 – $650",
    "demand": "alta",
+   "demandWhy": "últimos boletos",
    "sources": [
     {
      "id": "fever",
@@ -3715,7 +3619,9 @@
     {
      "start": "2027-02-06T21:30",
      "end": null,
-     "url": "https://feverup.com/m/577933"
+     "url": "https://feverup.com/m/577933",
+     "avail": "ultimos",
+     "left": 20
     }
    ],
    "firstSeen": "2000-01-01T00:00:00Z",
@@ -4305,6 +4211,26 @@
    ],
    "url": "https://arema.mx/e/21861-nicho-hinojosa-alla-nos-vemos!-gira-2027-en-san-nicolas",
    "firstSeen": "2026-11-25T21:37:37.383Z"
+  },
+  {
+   "id": "be5d00b91744",
+   "skey": "candlelight especial san valentin|museo historia",
+   "title": "Candlelight: Especial de San Valentín",
+   "start": "2027-02-13T21:00",
+   "end": null,
+   "venue": "Museo de Historia Mexicana",
+   "city": "Monterrey",
+   "category": "Música",
+   "price": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ODBhMmZhMC1mODMxLTExZjEtYTU1MC1hNTExMmQyZGUwYjQtcmltZy13NTUwLWg1NTAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzAyNzk5.avif",
+   "sources": [
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/candlelight-especial-de-san-valentín/2700030513346236"
+    }
+   ],
+   "url": "https://allevents.in/monterrey/candlelight-especial-de-san-valentín/2700030513346236",
+   "firstSeen": "2027-01-01T19:46:21.785Z"
   },
   {
    "id": "c47a861f00f5",
@@ -5067,7 +4993,7 @@
    "venue": "Teatro Versalles",
    "city": "Monterrey",
    "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f40bd60d-7c66-47db-8835-a7d62de4078f.jpg",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7ea8369b-1af1-455c-8221-70c4cb49b369.jpg",
    "start": "2027-02-27T16:30",
    "end": "2027-02-27T23:30",
    "price": "$800 – $1,440",
@@ -6605,13 +6531,14 @@
    "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/wBQtvaw0vRL0L06JEV5cnw",
    "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT135463.webp?v=20261201165253",
-   "description": null,
-   "onsale": null,
-   "promo": null,
    "sources": [
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/wBQtvaw0vRL0L06JEV5cnw"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/deep-purple-monterrey-tickets/100029698670508"
     }
    ],
    "url": "https://www.superboletos.com/landing-evento/wBQtvaw0vRL0L06JEV5cnw",
