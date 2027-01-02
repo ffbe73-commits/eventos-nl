@@ -1,29 +1,29 @@
 {
- "generatedAt": "2027-01-01T19:46:21.785Z",
+ "generatedAt": "2027-01-02T18:14:14.126Z",
  "timezone": "America/Monterrey",
- "total": 255,
+ "total": 242,
  "sources": [
   {
    "id": "cartelera_escenica",
    "name": "Cartelera Escénica",
    "home": "https://carteleraescenica.com/cartelera/",
-   "ok": true,
-   "count": 76,
-   "error": null,
-   "checkedAt": "2027-01-01T19:43:54.128Z",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404 en https://carteleraescenica.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2027-01-02&end_date=2027-07-01",
+   "checkedAt": "2027-01-02T18:11:41.579Z",
    "lastSuccess": "2027-01-01T19:43:54.128Z",
-   "ms": 2969
+   "ms": 3352
   },
   {
    "id": "arema",
    "name": "Arema",
    "home": "https://arema.mx/",
    "ok": true,
-   "count": 86,
+   "count": 82,
    "error": null,
-   "checkedAt": "2027-01-01T19:43:57.098Z",
-   "lastSuccess": "2027-01-01T19:43:57.098Z",
-   "ms": 15368
+   "checkedAt": "2027-01-02T18:11:44.931Z",
+   "lastSuccess": "2027-01-02T18:11:44.931Z",
+   "ms": 15328
   },
   {
    "id": "superboletos",
@@ -32,9 +32,9 @@
    "ok": true,
    "count": 59,
    "error": null,
-   "checkedAt": "2027-01-01T19:44:12.466Z",
-   "lastSuccess": "2027-01-01T19:44:12.466Z",
-   "ms": 745
+   "checkedAt": "2027-01-02T18:12:00.259Z",
+   "lastSuccess": "2027-01-02T18:12:00.259Z",
+   "ms": 729
   },
   {
    "id": "ticketmaster",
@@ -43,9 +43,9 @@
    "ok": true,
    "count": 93,
    "error": null,
-   "checkedAt": "2027-01-01T19:44:13.211Z",
-   "lastSuccess": "2027-01-01T19:44:13.211Z",
-   "ms": 2639
+   "checkedAt": "2027-01-02T18:12:00.988Z",
+   "lastSuccess": "2027-01-02T18:12:00.988Z",
+   "ms": 2647
   },
   {
    "id": "conciertos_mty",
@@ -54,9 +54,9 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "checkedAt": "2027-01-01T19:44:15.850Z",
-   "lastSuccess": "2027-01-01T19:44:15.850Z",
-   "ms": 3374
+   "checkedAt": "2027-01-02T18:12:03.635Z",
+   "lastSuccess": "2027-01-02T18:12:03.635Z",
+   "ms": 3554
   },
   {
    "id": "conarte_agenda",
@@ -65,9 +65,9 @@
    "ok": true,
    "count": 16,
    "error": null,
-   "checkedAt": "2027-01-01T19:44:19.225Z",
-   "lastSuccess": "2027-01-01T19:44:19.225Z",
-   "ms": 86234
+   "checkedAt": "2027-01-02T18:12:07.190Z",
+   "lastSuccess": "2027-01-02T18:12:07.190Z",
+   "ms": 76007
   },
   {
    "id": "cineteca",
@@ -76,9 +76,9 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2027-01-01T19:45:45.459Z",
+   "checkedAt": "2027-01-02T18:13:23.197Z",
    "lastSuccess": "2026-12-30T23:41:40.260Z",
-   "ms": 8659
+   "ms": 7041
   },
   {
    "id": "santa_lucia",
@@ -87,9 +87,9 @@
    "ok": true,
    "count": 12,
    "error": null,
-   "checkedAt": "2027-01-01T19:45:54.118Z",
-   "lastSuccess": "2027-01-01T19:45:54.118Z",
-   "ms": 2
+   "checkedAt": "2027-01-02T18:13:30.238Z",
+   "lastSuccess": "2027-01-02T18:13:30.238Z",
+   "ms": 1
   },
   {
    "id": "nuevoleon_travel",
@@ -98,9 +98,9 @@
    "ok": false,
    "count": 0,
    "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2027-01-01T19:45:54.120Z",
+   "checkedAt": "2027-01-02T18:13:30.239Z",
    "lastSuccess": "2026-12-03T15:00:37.539Z",
-   "ms": 1125
+   "ms": 1121
   },
   {
    "id": "allevents",
@@ -109,9 +109,9 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "checkedAt": "2027-01-01T19:45:55.245Z",
-   "lastSuccess": "2027-01-01T19:45:55.245Z",
-   "ms": 185
+   "checkedAt": "2027-01-02T18:13:31.361Z",
+   "lastSuccess": "2027-01-02T18:13:31.361Z",
+   "ms": 513
   },
   {
    "id": "ctxplorer",
@@ -120,9 +120,9 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 403 en https://ctxplorer.com/mx/monterrey",
-   "checkedAt": "2027-01-01T19:45:55.430Z",
+   "checkedAt": "2027-01-02T18:13:31.874Z",
    "lastSuccess": "2026-12-06T20:22:37.142Z",
-   "ms": 3091
+   "ms": 3161
   },
   {
    "id": "marco",
@@ -131,9 +131,9 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "checkedAt": "2027-01-01T19:45:58.521Z",
-   "lastSuccess": "2027-01-01T19:45:58.521Z",
-   "ms": 296
+   "checkedAt": "2027-01-02T18:13:35.036Z",
+   "lastSuccess": "2027-01-02T18:13:35.036Z",
+   "ms": 278
   },
   {
    "id": "tres_museos",
@@ -142,9 +142,9 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2027-01-01T19:45:58.817Z",
-   "lastSuccess": "2027-01-01T19:45:58.817Z",
-   "ms": 974
+   "checkedAt": "2027-01-02T18:13:35.314Z",
+   "lastSuccess": "2027-01-02T18:13:35.314Z",
+   "ms": 1142
   },
   {
    "id": "cintermex",
@@ -153,9 +153,9 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "checkedAt": "2027-01-01T19:45:59.791Z",
-   "lastSuccess": "2027-01-01T19:45:59.791Z",
-   "ms": 635
+   "checkedAt": "2027-01-02T18:13:36.456Z",
+   "lastSuccess": "2027-01-02T18:13:36.456Z",
+   "ms": 748
   },
   {
    "id": "foro_corona",
@@ -164,20 +164,20 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:00.427Z",
-   "lastSuccess": "2027-01-01T19:46:00.427Z",
-   "ms": 119
+   "checkedAt": "2027-01-02T18:13:37.205Z",
+   "lastSuccess": "2027-01-02T18:13:37.205Z",
+   "ms": 298
   },
   {
    "id": "fever",
    "name": "Fever",
    "home": "https://feverup.com/es/monterrey",
    "ok": true,
-   "count": 54,
+   "count": 53,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:00.546Z",
-   "lastSuccess": "2027-01-01T19:46:00.546Z",
-   "ms": 5121
+   "checkedAt": "2027-01-02T18:13:37.503Z",
+   "lastSuccess": "2027-01-02T18:13:37.503Z",
+   "ms": 5035
   },
   {
    "id": "primetickets",
@@ -186,9 +186,9 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:05.668Z",
-   "lastSuccess": "2027-01-01T19:46:05.668Z",
-   "ms": 181
+   "checkedAt": "2027-01-02T18:13:42.538Z",
+   "lastSuccess": "2027-01-02T18:13:42.538Z",
+   "ms": 256
   },
   {
    "id": "osuanl",
@@ -197,9 +197,9 @@
    "ok": false,
    "count": 0,
    "error": "Sólo trajo eventos pasados",
-   "checkedAt": "2027-01-01T19:46:05.849Z",
+   "checkedAt": "2027-01-02T18:13:42.794Z",
    "lastSuccess": "2026-12-03T15:00:50.652Z",
-   "ms": 1541
+   "ms": 1698
   },
   {
    "id": "ballet_mty",
@@ -207,10 +207,10 @@
    "home": "https://balletdemonterrey.com/",
    "ok": false,
    "count": 0,
-   "error": "No encontró eventos (¿cambió la página?)",
-   "checkedAt": "2027-01-01T19:46:07.390Z",
+   "error": "fetch failed",
+   "checkedAt": "2027-01-02T18:13:44.492Z",
    "lastSuccess": "2026-12-14T03:43:45.191Z",
-   "ms": 7889
+   "ms": 23988
   },
   {
    "id": "sanpedro_vive",
@@ -219,9 +219,9 @@
    "ok": true,
    "count": 35,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:15.279Z",
-   "lastSuccess": "2027-01-01T19:46:15.279Z",
-   "ms": 968
+   "checkedAt": "2027-01-02T18:14:08.481Z",
+   "lastSuccess": "2027-01-02T18:14:08.481Z",
+   "ms": 752
   },
   {
    "id": "sanpedro_parques",
@@ -230,10 +230,10 @@
    "ok": true,
    "count": 14,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:16.248Z",
-   "lastSuccess": "2027-01-01T19:46:16.248Z",
+   "checkedAt": "2027-01-02T18:14:09.233Z",
+   "lastSuccess": "2027-01-02T18:14:09.233Z",
    "warning": "Ya publicaron el PDF de un mes nuevo: pídele a Claude que lo capture",
-   "ms": 5214
+   "ms": 4690
   },
   {
    "id": "chipinque",
@@ -242,9 +242,9 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "checkedAt": "2027-01-01T19:46:21.462Z",
-   "lastSuccess": "2027-01-01T19:46:21.462Z",
-   "ms": 206
+   "checkedAt": "2027-01-02T18:14:13.923Z",
+   "lastSuccess": "2027-01-02T18:14:13.923Z",
+   "ms": 144
   }
  ],
  "notIncluded": [
@@ -613,52 +613,14 @@
    "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
-   "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
-   "venue": "Parque Fundidora",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
-   "start": "2027-01-01T09:00",
-   "end": "2027-01-10T20:30",
-   "price": "Desde $600",
-   "demand": null,
-   "sources": [
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
-    },
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/850406"
-    }
-   ],
-   "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459",
-   "skey": "salvando navidad parque fundidora street escape|parque fundidora",
-   "id": "c67a5419d5cd",
-   "dates": [
-    {
-     "start": "2027-01-01T09:00",
-     "end": null,
-     "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
-    },
-    {
-     "start": "2027-01-01T14:00",
-     "end": "2027-01-10T20:30",
-     "url": "https://feverup.com/m/850406"
-    }
-   ],
-   "firstSeen": "2026-11-19T20:29:59.668Z",
-   "moreDatesAt": "2026-12-28T22:20:09.952Z"
-  },
-  {
-   "id": "a2cc8e982b51",
+   "id": "09a54e54558c",
    "skey": "papalote museo nino|papalote museo",
    "title": "Papalote Museo del Niño",
    "venue": "Papalote Museo del Niño-Monterrey",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/792aa47c-f0b7-11f0-9df4-6a0a9b9dd72d.jpeg",
-   "start": "2027-01-01T12:00",
+   "start": "2027-01-02T10:00",
    "end": "2027-02-10T10:00",
    "price": "Desde $170",
    "demand": null,
@@ -672,14 +634,40 @@
    "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
-   "id": "8e58a5fe5198",
+   "id": "6cf6b211e473",
+   "skey": "salvando navidad parque fundidora street escape|parque fundidora",
+   "title": "Salvando La Navidad - Parque Fundidora - Street Escape®",
+   "venue": "Parque Fundidora",
+   "city": "Monterrey",
+   "category": "Experiencias",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/f3004143-761d-4776-a2f8-ccdedd8c28d4.jpeg",
+   "start": "2027-01-02T11:30",
+   "end": "2027-01-10T20:30",
+   "price": "Desde $600",
+   "demand": null,
+   "sources": [
+    {
+     "id": "fever",
+     "url": "https://feverup.com/m/850406"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/salvando-la-navidad-parque-fundidora-street-escape/2700031101899459"
+    }
+   ],
+   "url": "https://feverup.com/m/850406",
+   "firstSeen": "2026-11-19T20:29:59.668Z",
+   "moreDatesAt": "2026-12-28T22:20:09.952Z"
+  },
+  {
+   "id": "c63a93c94639",
    "skey": "super paquete museo documental imax laser|papalote museo",
    "title": "Super Paquete: Museo + Documental IMAX Laser",
    "venue": "Papalote Museo del Niño-Monterrey",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/9aa3acd8-391a-11f1-a2e3-ea20273a7fc0.png",
-   "start": "2027-01-01T13:30",
+   "start": "2027-01-02T11:40",
    "end": "2027-02-10T16:40",
    "price": null,
    "demand": null,
@@ -693,14 +681,14 @@
    "firstSeen": "2027-01-01T19:46:21.785Z"
   },
   {
-   "id": "2fc109e6f13c",
+   "id": "415fe95dbec9",
    "skey": "detectives urbanos parque rufino tamayo juego callejero guiado app|parque rufino",
    "title": "Detectives Urbanos - Parque Rufino Tamayo - Juego Callejero Guiado por App",
    "venue": "Parque Rufino Tamayo",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/bf0c3b1e-cec5-11ef-8f09-0ed7807cba2d",
-   "start": "2027-01-01T15:00",
+   "start": "2027-01-02T13:00",
    "end": "2027-05-02T17:00",
    "price": "Desde $370",
    "demand": null,
@@ -714,68 +702,14 @@
    "firstSeen": "2026-12-10T02:54:09.109Z"
   },
   {
-   "title": "Dr. Seuss’ How the Grinch Stole Christmas! The Musical",
-   "start": "2027-01-01T15:00",
-   "end": "2027-01-03T20:00",
-   "venue": "Showcenter Complex",
-   "city": "San Pedro Garza García",
-   "category": "Música",
-   "price": "$550 – $2350",
-   "tickets": "https://www.superboletos.com/landing-evento/G4TVDQ_imznczPUotDo1Dg",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/grinch.png",
-   "description": "Calificación promedio Aún no hay calificación Musical navideño basado en el libro de Dr. Seuss, con canciones como «You’re A Mean One, Mr. Grinch» y «Welcome Christmas», Lugar: en el Showcenter Complex. Fechas: Jueves 31 de diciembre de 2026, 18:00 h; viernes 1 de enero de 2027, 15:00 y 19:30 h; sábado 2 de enero de 2027, 15:00 y 19:30 h; domingo 3 de enero de 2027, 13:00 y 18:00 h. Boletos en Superboletos desde $550 hasta $2350",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/1/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/1/",
-   "skey": "dr seuss how grinch stole christmas musical|showcenter complex",
-   "id": "86e6d6921887",
-   "dates": [
-    {
-     "start": "2027-01-01T15:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/1/"
-    },
-    {
-     "start": "2027-01-01T19:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-01/2/"
-    },
-    {
-     "start": "2027-01-02T15:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-02/1/"
-    },
-    {
-     "start": "2027-01-02T19:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-02/2/"
-    },
-    {
-     "start": "2027-01-03T13:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-03/1/"
-    },
-    {
-     "start": "2027-01-03T18:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/dr-seuss-how-the-grinch-stole-christmas-the-musical/2027-01-03/2/"
-    }
-   ],
-   "firstSeen": "2026-12-30T23:42:15.602Z"
-  },
-  {
-   "id": "bb15a384a0f9",
+   "id": "4c666b27bb9d",
    "skey": "fuga prisionero san pedro|parque capitan",
    "title": "La Fuga del Prisionero - San Pedro",
    "venue": "Parque El Capitán",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/e943bd44-3cdd-11f1-9ed4-4ed1c9adb717.jpeg",
-   "start": "2027-01-01T15:00",
+   "start": "2027-01-02T13:00",
    "end": "2027-05-16T18:00",
    "price": "Desde $530",
    "demand": null,
@@ -789,14 +723,14 @@
    "firstSeen": "2026-12-10T02:54:09.109Z"
   },
   {
-   "id": "207748be5bdb",
+   "id": "2d675d1a1559",
    "skey": "virtuality world cumpleanos infantiles|galerias valle",
    "title": "Virtuality World Monterrey - Cumpleaños infantiles",
    "venue": "Galerías Valle Oriente",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7213a01c-246a-11f1-be2a-86f3619af287.jpg",
-   "start": "2027-01-01T15:00",
+   "start": "2027-01-02T13:00",
    "end": "2027-01-31T19:00",
    "price": "Desde $635",
    "demand": null,
@@ -810,14 +744,14 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "0e222616d594",
+   "id": "908c0883e504",
    "skey": "trofeo desaparecido fundidora juego callejero|museo acero",
    "title": "El Trofeo Desaparecido - Fundidora - Juego Callejero",
    "venue": "Museo del Acero horno 3",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/23bf6d3e-44bc-11f1-b492-2a180c276c55.png",
-   "start": "2027-01-01T16:00",
+   "start": "2027-01-02T14:00",
    "end": "2027-06-06T19:00",
    "price": "Desde $530",
    "demand": null,
@@ -839,7 +773,7 @@
    "tickets": "https://arema.mx/e/21910-tihany-spectacular-monterrey",
    "image": null,
    "description": "Tihany ha creado un nuevo concepto estético dentro del circo con elevados niveles de elegancia, plasticidad y belleza, logrando modernizar esta arte. Reúne lo mejor del ilusionismo, la danza y los prodigios del circo, en uno de los espectáculos más exquisitos que a la fecha se hayan producido bajo una carpa en todo el mundo, incorporando elementos escénicos y tecnológicos acorde a los cánones contemporáneos. El espectáculo AbraKdabra fue creado para la conmemoración de los 50 años del circo Tihany mezclando clásicos y la modernidad, con artistas procedentes de 20 países.",
-   "start": "2027-01-01T16:00",
+   "start": "2027-01-02T16:00",
    "end": "2027-01-10T22:00",
    "sources": [
     {
@@ -851,16 +785,6 @@
    "skey": "tihany spectacular|circo tihany",
    "id": "ce20033bba04",
    "dates": [
-    {
-     "start": "2027-01-01T16:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
-    {
-     "start": "2027-01-01T20:00",
-     "end": null,
-     "url": "https://arema.mx/e/21910-tihany-spectacular-monterrey"
-    },
     {
      "start": "2027-01-02T16:00",
      "end": null,
@@ -941,14 +865,14 @@
    "moreDatesAt": "2026-12-30T23:42:15.602Z"
   },
   {
-   "id": "93ea902d481e",
+   "id": "17a768449d57",
    "skey": "dune parte imax 43|papalote museo",
    "title": "Dune Parte 3 - IMAX 1.43",
    "venue": "Papalote Museo del Niño-Monterrey",
    "city": "Monterrey",
    "category": "Experiencias",
    "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/87007826-ac80-11f1-9361-8e3fc9312c1a.jpg",
-   "start": "2027-01-01T16:30",
+   "start": "2027-01-02T18:20",
    "end": "2027-01-06T21:30",
    "price": "Desde $175",
    "demand": null,
@@ -960,50 +884,6 @@
    ],
    "url": "https://feverup.com/m/752770",
    "firstSeen": "2026-11-25T21:37:37.383Z"
-  },
-  {
-   "id": "2a0cca0ce80a",
-   "skey": "alan saldana zagar comedy bar cumbres|zagar comedy",
-   "title": "Alan Saldaña en Zagar Comedy Bar Cumbres",
-   "venue": "Zagar Comedy Bar Cumbres",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/20033-alan-saldana-en-zagar-comedy-bar-cumbres",
-   "image": null,
-   "description": "Fecha: 01 de enero 2027 Horario: 20:00 horas Lugar: Zagar Comedy Bar Cumbres Dirección del evento: Av. Nacional de la Banca 99, Cumbres Elite, Sector Villas, 64346 Monterrey, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $900 ($450 por persona) • Mesa 4 Px: $1,800 ($450 por persona) • Mesa 6 Px: $2,700 ($450 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicación de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 2883 3498 Puntos de…",
-   "start": "2027-01-01T20:00",
-   "end": "2027-01-01T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/20033-alan-saldana-en-zagar-comedy-bar-cumbres"
-    }
-   ],
-   "url": "https://arema.mx/e/20033-alan-saldana-en-zagar-comedy-bar-cumbres",
-   "firstSeen": "2026-12-13T04:19:38.579Z"
-  },
-  {
-   "id": "22a163b334df",
-   "skey": "aldo show zagar comedy bar san nicolas|zagar comedy",
-   "title": "Aldo Show en Zagar Comedy Bar San Nicolás",
-   "venue": "Zagar Comedy Bar San Nicolás",
-   "city": "San Nicolás de los Garza",
-   "category": "Teatro",
-   "price": null,
-   "tickets": "https://arema.mx/e/20034-aldo-show-en-zagar-comedy-bar-san-nicolas",
-   "image": null,
-   "description": "Fecha: 01 Enero 2027 Horario: 20:00 horas Lugar: Zagar Comedy Bar San Nicolás Dirección del evento: Av. Sendero Nte, Paseo Almenares #200, El Centenario, 66418 San Nicolás de los Garza, N.L. Precios: (Aplican cargos por servicio) • Mesa 2 Px: $800 ($400 por persona) • Mesa 4 Px: $1,600 ($400 por persona) • Mesa 6 Px: $2,400 ($400 por persona) IMPORTANTE: Al Escoger su lugar, tomar de referencia el Mapa para la ubicacion de su Mesa En caso de comprar una mesa por este medio y desea agregar una silla adicional, esto queda sujeto a disponibilidad, Favor de contactarnos al Whatsapp 81 1119 2612…",
-   "start": "2027-01-01T20:00",
-   "end": "2027-01-01T20:30",
-   "sources": [
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/20034-aldo-show-en-zagar-comedy-bar-san-nicolas"
-    }
-   ],
-   "url": "https://arema.mx/e/20034-aldo-show-en-zagar-comedy-bar-san-nicolas",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
    "id": "9b2cbc95134f",
@@ -1024,75 +904,6 @@
    ],
    "url": "https://allevents.in/monterrey/topazdeluxe-x-bassalto/100002008182248163",
    "firstSeen": "2026-12-30T23:42:15.602Z"
-  },
-  {
-   "title": "Lady Quesos en Monterrey",
-   "start": "2027-01-02T20:30",
-   "end": "2027-01-30T22:00",
-   "venue": "Teatro Nena Delgado",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$700",
-   "tickets": "https://arema.mx/e/18059-lady-quesos-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/10/LADY-QUESOS.jpg",
-   "description": "Calificación promedio Aún no hay calificación Lady Quesos en Monterrey Quesos Quetita es un negocio familiar que inició desde abajo, pero gracias a su dueña Cristina (Nena Delgado) se convirtió en una gran empresa, en la que “trabajan” sus inútiles hijos Neto (Renán Moreno) y Miguel (Pablo Morton), quienes sólo crean problemas. Pero la asistente Yolita (Yudith González) mantiene en orden la oficina. Llega Irasema (Irma González) representando a Cheese International y le ofrece a la dueña comprarle la empresa. Y esto desata situaciones de mucha comicidad.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/",
-   "skey": "lady quesos|teatro nena",
-   "id": "3069400ad6ee",
-   "dates": [
-    {
-     "start": "2027-01-02T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-02/"
-    },
-    {
-     "start": "2027-01-07T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-07/"
-    },
-    {
-     "start": "2027-01-09T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-09/"
-    },
-    {
-     "start": "2027-01-14T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-14/"
-    },
-    {
-     "start": "2027-01-16T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-16/"
-    },
-    {
-     "start": "2027-01-21T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-21/"
-    },
-    {
-     "start": "2027-01-23T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-23/"
-    },
-    {
-     "start": "2027-01-28T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-28/"
-    },
-    {
-     "start": "2027-01-30T20:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/lady-quesos-en-monterrey/2027-01-30/"
-    }
-   ],
-   "firstSeen": "2026-10-30T12:54:13.354Z"
   },
   {
    "title": "San Pedro de Pinta",
@@ -1575,27 +1386,6 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "05084c1b385e",
-   "skey": "mision rescate juego callejero guiado app|macroplaza",
-   "title": "Misión Rescate Monterrey - Juego Callejero Guiado por App",
-   "venue": "Macroplaza",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/dbcf21a8-c4d4-11ef-b4bd-7e3a2d7a3f58",
-   "start": "2027-01-03T15:00",
-   "end": "2027-01-03T17:00",
-   "price": "Desde $370",
-   "demand": null,
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/283501"
-    }
-   ],
-   "url": "https://feverup.com/m/283501",
-   "firstSeen": "2026-10-24T12:35:51.731Z"
-  },
-  {
    "id": "d452053e86d7",
    "skey": "dr seuss how grinch|showcenter complex",
    "title": "DR. SEUSS HOW THE GRINCH",
@@ -1606,7 +1396,7 @@
    "category": "Música",
    "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/G4TVDQ_imznczPUotDo1Dg",
-   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT141723.webp?v=20261230123416",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT141723.webp?v=20270101191234",
    "description": "Del Mie. 30 Dic. 2026 al Dom. 03 Ene. 2027",
    "onsale": null,
    "promo": null,
@@ -1667,26 +1457,22 @@
    "id": "832ce46b439e",
    "skey": "nicho hinojosa|auditorio rio",
    "title": "Nicho Hinojosa en Monterrey",
-   "start": "2027-01-08T21:00",
-   "end": "2027-01-08T23:00",
-   "venue": "Auditorio Río 70",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$450 – $750",
+   "price": null,
    "tickets": "https://arema.mx/e/21759-nicho-hinojosa-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/nicho-hinojosa-mty.jpg",
-   "description": "Calificación promedio Aún no hay calificación ¡MONTERREY, PREPÁRATE PARA UNA NOCHE INOLVIDABLE! ¡NICHO HINOJOSA llega en vivo para regalarte una velada llena de música, romanticismo y grandes canciones! Disfruta de su voz, sus interpretaciones y todas esas canciones que nos hacen recordar momentos especiales. Fecha: viernes 8 de enero de 2027 Hora: 21:00 hrs. Lugar: Auditorio Río 70. La boletera AREMA anuncia su presentación en vivo en este recinto regiomontano.",
+   "image": null,
+   "description": "Fecha: 08 de Enero 2027 Hora: 21:00 horas Lugar: Auditorio Rio 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas de precio: • Vip: $750 • Preferente: $600 • General: $450 (Precio más cargos por servicio) Puntos de venta oficiales: * Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. * Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. * Jardin 85 Tostitos Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-01-08T21:00",
+   "end": "2027-01-08T21:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/nicho-hinojosa-en-monterrey/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21759-nicho-hinojosa-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/nicho-hinojosa-en-monterrey/",
+   "url": "https://arema.mx/e/21759-nicho-hinojosa-en-monterrey",
    "firstSeen": "2026-11-11T19:33:09.595Z"
   },
   {
@@ -1879,6 +1665,36 @@
    "firstSeen": "2026-12-24T18:40:26.630Z"
   },
   {
+   "id": "8aca5ac87084",
+   "skey": "apocalyptica|escenario gnp",
+   "title": "Apocalyptica",
+   "start": "2027-01-14T21:00",
+   "end": "2027-01-15T00:00",
+   "venue": "Escenario GNP Seguros",
+   "city": "Monterrey",
+   "price": null,
+   "image": "https://conciertosenmonterrey.com/media/2026/11/apocalyptica-escenario-gnp-seguros-monterrey-2027.jpg",
+   "genre": null,
+   "description": "Apocalyptica en Escenario GNP Seguros, 14 de enero, 2027. Consulta toda la información y compra boletos.",
+   "category": "Música",
+   "sources": [
+    {
+     "id": "conciertos_mty",
+     "url": "https://conciertosenmonterrey.com/cartelera/apocalyptica-escenario-gnp-seguros-monterrey-2027"
+    },
+    {
+     "id": "ticketmaster",
+     "url": "https://www.ticketmaster.com.mx/apocalyptica-monterrey-14-01-2027/event/140064B08C9D56BC"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/apocalyptica/210002845202759"
+    }
+   ],
+   "url": "https://conciertosenmonterrey.com/cartelera/apocalyptica-escenario-gnp-seguros-monterrey-2027",
+   "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
    "id": "0c1a0019ae84",
    "skey": "apocalyptica|av constitucion",
    "title": "Apocalyptica",
@@ -1897,40 +1713,6 @@
    ],
    "url": "https://allevents.in/monterrey/apocalyptica/200031331761214",
    "firstSeen": "2026-12-28T22:20:09.952Z"
-  },
-  {
-   "id": "8aca5ac87084",
-   "skey": "apocalyptica|escenario gnp",
-   "title": "Apocalyptica en Monterrey",
-   "start": "2027-01-14T21:00",
-   "end": "2027-01-14T23:00",
-   "venue": "Escenario GNP Seguros",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": "$744 – $2628",
-   "tickets": "https://www.ticketmaster.com.mx/apocalyptica-monterrey-14-01-2027/event/140064B08C9D56BC",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/apocalypticaMty27.jpg",
-   "description": "Calificación promedio Aún no hay calificación Apocalyptica, los titanes del metal sinfónico y pioneros absolutos del violonchelo extremo. Nacida en Helsinki, Finlandia, la agrupación ha consolidado un talento sin precedentes al sustituir las tradicionales guitarras eléctricas por la majestuosidad y la crudeza de los chelos, creando un sonido oscuro, denso y visceral.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/apocalyptica-en-monterrey/"
-    },
-    {
-     "id": "conciertos_mty",
-     "url": "https://conciertosenmonterrey.com/cartelera/apocalyptica-escenario-gnp-seguros-monterrey-2027"
-    },
-    {
-     "id": "ticketmaster",
-     "url": "https://www.ticketmaster.com.mx/apocalyptica-monterrey-14-01-2027/event/140064B08C9D56BC"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/apocalyptica/210002845202759"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/apocalyptica-en-monterrey/",
-   "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "id": "fe3440d5f2e2",
@@ -2022,39 +1804,35 @@
    "firstSeen": "2026-11-21T19:07:15.922Z"
   },
   {
-   "title": "Sosías | La simultaneidad como existencia",
-   "start": "2027-01-16T17:00",
-   "end": "2027-01-16T21:30",
-   "venue": "Teatro de La Ciudad Monterrey",
+   "title": "Sosías, La simultaneidad como existencia",
+   "venue": "Teatro de la Ciudad de Monterrey",
    "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$100 – $150",
-   "tickets": "https://arema.mx/e/21882/sosias-la-simultaneidad-como-existencia",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/opera-sosias.png",
-   "description": "Calificación promedio Aún no hay calificación Ópera contemporánea del compositor Eduardo Caballero, con dirección de escena de Luis Escalante. Son dos óperas de monólogos simultáneas —Trinidad, soprano con texto en español, y Uno, barítono con texto en italiano— que al presentarse juntas forman una tercera ópera, con proyecciones en video de fragmentos de Los Derrepentes, también de Caballero. Interpretan Nancy Henderson (soprano), Alexander Leal (barítono), Juanmanuel Flores (violín) y Ana Karen Rodríguez (violonchelo); Caballero es compositor y director musical. Para todo público.",
+   "category": "Música",
+   "price": null,
+   "tickets": "https://arema.mx/e/21882-sosias-la-simultaneidad-como-existencia",
+   "image": null,
+   "description": "Ópera del compositor Eduardo Caballero. En dos tiempos -o más bien tres- y espacios distintos, los personajes Trinidad (interpretada por soprano con texto en español) y Uno (interpretado por barítono con texto en italiano) tienen un recorrido en oposición entre ellos que va de lo emocional a la claridad y de la claridad a lo emocional respectivamente; ambos tienen una pregunta que resolver ¿morir voluntariamente o esperar?, morir en vida, morir simbólicamente, morir para vivir, la soledad es morir, entre otras; muchas son las respuestas y reflexiones de Trini y de Uno.",
+   "start": "2027-01-16T17:00",
+   "end": "2027-01-16T20:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/sosias-la-simultaneidad-como-existencia/2027-01-16/1/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21882-sosias-la-simultaneidad-como-existencia"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/sosias-la-simultaneidad-como-existencia/2027-01-16/1/",
+   "url": "https://arema.mx/e/21882-sosias-la-simultaneidad-como-existencia",
    "skey": "sosias simultaneidad como existencia|teatro ciudad",
    "id": "b872cecce079",
    "dates": [
     {
      "start": "2027-01-16T17:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/sosias-la-simultaneidad-como-existencia/2027-01-16/1/"
+     "url": "https://arema.mx/e/21882-sosias-la-simultaneidad-como-existencia"
     },
     {
      "start": "2027-01-16T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/sosias-la-simultaneidad-como-existencia/2027-01-16/2/"
+     "url": "https://arema.mx/e/21882-sosias-la-simultaneidad-como-existencia"
     }
    ],
    "firstSeen": "2026-11-27T21:06:31.670Z"
@@ -2149,7 +1927,7 @@
      "start": "2027-05-15T21:00",
      "end": null,
      "url": "https://feverup.com/m/392211",
-     "price": "$500 – $1,200"
+     "price": "$520 – $1,200"
     },
     {
      "start": "2027-07-17T19:00",
@@ -2162,47 +1940,9 @@
    "moreDatesAt": "2026-12-21T21:02:34.341Z"
   },
   {
-   "title": "Encuentro y Diálogo. Recital de música de cámara",
-   "start": "2027-01-17T12:00",
-   "end": "2027-01-17T18:30",
-   "venue": "Teatro del Centro de las Artes",
-   "city": "Monterrey Nuevo León",
-   "category": "Música",
-   "price": "$100 – $150",
-   "tickets": "https://arema.mx/e/21883/encuentro-y-dialogo",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/ENCUENTRO-musica-conarte.jpg",
-   "description": "Calificación promedio Aún no hay calificación Recital de música de cámara del Trío Siqueiros —Juanmanuel Flores (violín), Ana Karen Rodríguez (violonchelo) y Noé Macías (piano)— con el violista invitado Eduardo Cabrera, formando cuarteto. El programa recorre los cuartetos con piano de Mozart y Schumann: la claridad, elegancia y equilibrio de Mozart frente a la imaginación poética y la profundidad expresiva de Schumann.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/encuentro-y-dialogo-recital-de-musica-de-camara/2027-01-17/1/"
-    },
-    {
-     "id": "arema",
-     "url": "https://arema.mx/e/21883-encuentro-y-dialogo"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/encuentro-y-dialogo-recital-de-musica-de-camara/2027-01-17/1/",
-   "skey": "encuentro dialogo recital musica camara|teatro centro",
-   "id": "8058fcbd167c",
-   "dates": [
-    {
-     "start": "2027-01-17T12:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/encuentro-y-dialogo-recital-de-musica-de-camara/2027-01-17/1/"
-    },
-    {
-     "start": "2027-01-17T17:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/encuentro-y-dialogo-recital-de-musica-de-camara/2027-01-17/2/"
-    }
-   ],
-   "firstSeen": "2026-12-05T20:21:59.755Z"
-  },
-  {
    "title": "Temporada de Música 2026 I Encuentro y Diálogo",
    "start": "2027-01-17T12:00",
-   "end": "2027-01-17T17:00",
+   "end": "2027-01-17T17:30",
    "venue": "Teatro del Centro de las Artes",
    "city": "Monterrey",
    "category": "Música",
@@ -2213,8 +1953,13 @@
     {
      "id": "conarte_agenda",
      "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/"
+    },
+    {
+     "id": "arema",
+     "url": "https://arema.mx/e/21883-encuentro-y-dialogo"
     }
    ],
+   "tickets": "https://arema.mx/e/21883-encuentro-y-dialogo",
    "url": "https://conarte.org.mx/agenda/temporada-de-musica-2026-i-encuentro-y-dialogo/",
    "skey": "temporada musica encuentro dialogo|teatro centro",
    "id": "2bc05b5975e5",
@@ -2231,28 +1976,6 @@
     }
    ],
    "firstSeen": "2026-12-24T18:40:26.630Z"
-  },
-  {
-   "id": "d6110d6b9698",
-   "skey": "escuelita show vivo|teatros versalles",
-   "title": "La Escuelita (el show en vivo)",
-   "start": "2027-01-17T13:00",
-   "end": "2027-01-17T15:00",
-   "venue": "Teatros Versalles",
-   "city": "MONTERREY",
-   "category": "Teatro",
-   "price": "$350 – $400",
-   "tickets": "https://arema.mx/e/18063-la-escuelita-el-show-en-vivo-en-teatros-versalles",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/la-escuelita-versalles.jpg",
-   "description": "Calificación promedio Aún no hay calificación La Escuelita que escuchas en la radio ahora llega al escenario con los Tripayasos, el Profesor, Brayan y Joseo, en un espectáculo lleno de comedia, ocurrencias, música y mucha diversión. Ven a conocer en persona a los niños más traviesos de La Escuelita y disfruta de sus disparatadas aventuras, donde cada clase se convierte en un verdadero espectáculo de risas. Un show para chicos y grandes, en el que tú también podrás ser parte de esta divertida clase. ¡Prepara tu mochila, invita a toda la familia y ven a disfrutar de la Triple Diversión!",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/la-escuelita-el-show-en-vivo/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/la-escuelita-el-show-en-vivo/",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
    "id": "d16e2cb48226",
@@ -2472,7 +2195,7 @@
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 18
+     "left": 6
     },
     {
      "start": "2027-01-30T18:00",
@@ -2486,7 +2209,7 @@
      "end": null,
      "url": "https://feverup.com/m/649100",
      "avail": "ultimos",
-     "left": 21
+     "left": 14
     },
     {
      "start": "2027-02-13T18:00",
@@ -2525,47 +2248,39 @@
   {
    "id": "91d9057a7b1c",
    "skey": "pura nostalgia|auditorio rio",
-   "title": "Pura nostalgia",
-   "start": "2027-01-22T20:00",
-   "end": "2027-01-22T22:00",
-   "venue": "Auditorio Río 70",
+   "title": "Pura nostalgia en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$600 – $1000",
-   "tickets": "https://checkout.arema.mx/82315",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/pura-nostalgia.jpg",
-   "description": "Calificación promedio Aún no hay calificación Cientos de risas y recuerdos bonitos es lo que viviremos con el nuevo show para todos que Chaironman nos presenta. Con su estilo único te llevará a revivir momentos especiales que para muchos se han ido desvaneciendo con la adultez y sus complicaciones, este show activa la memoria colectiva y reiremos con las vivencias y situaciones familiares más típicas se nuestra infancia, aventuras escolares y con amigos, momentos que todos conservamos guardados y algo empolvados en alguna parte del corazón.",
+   "price": null,
+   "tickets": "https://arema.mx/e/21201-pura-nostalgia-en-monterrey",
+   "image": null,
+   "description": "Cientos de risas y recuerdos bonitos es lo que viviremos con el nuevo show para todos que Chaironman nos presenta. Con su estilo único te llevará a revivir momentos especiales que para muchos se han ido desvaneciendo con la adultez y sus complicaciones, este show activa la memoria colectiva y reiremos con las vivencias y situaciones familiares más típicas se nuestra infancia, aventuras escolares y con amigos, momentos que todos conservamos guardados y algo empolvados en alguna parte del corazón.",
+   "start": "2027-01-22T20:00",
+   "end": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/pura-nostalgia/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21201-pura-nostalgia-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/pura-nostalgia/",
+   "url": "https://arema.mx/e/21201-pura-nostalgia-en-monterrey",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "id": "8bcada624458",
    "skey": "fangoria|escenario gnp",
-   "title": "Fangoria en Monterrey",
+   "title": "Fangoria",
    "start": "2027-01-22T21:00",
-   "end": "2027-01-22T23:00",
+   "end": "2027-01-23T00:00",
    "venue": "Escenario GNP Seguros",
    "city": "Monterrey",
+   "price": null,
+   "image": "https://conciertosenmonterrey.com/media/2026/11/fangoria-escenario-gnp-seguros-monterrey-2027.jpg",
+   "genre": null,
+   "description": "Fangoria en Escenario GNP Seguros, 22 de enero, 2027. Consulta toda la información y compra boletos.",
    "category": "Música",
-   "price": "$682 – $2728",
-   "tickets": "https://www.ticketmaster.com.mx/fangoria-monterrey-22-01-2027/event/140064F0D4F2DC05",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/fangoriaMty27.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Fangoria, los reyes del electropop en español y máximos exponentes del glam vanguardista, regresan a Monterrey. El legendario dúo madrileño, Alaska y Nacho, con décadas de complicidad artística, ha perfeccionado un talento único para crear himnos que combinan la contundencia de la música electrónica con letras cargadas de ironía, drama y filosofía popular.",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/fangoria-en-monterrey/"
-    },
     {
      "id": "conciertos_mty",
      "url": "https://conciertosenmonterrey.com/cartelera/fangoria-escenario-gnp-seguros-monterrey-2027"
@@ -2579,7 +2294,7 @@
      "url": "https://allevents.in/monterrey/fangoria/210001932264696"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/fangoria-en-monterrey/",
+   "url": "https://conciertosenmonterrey.com/cartelera/fangoria-escenario-gnp-seguros-monterrey-2027",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
@@ -2620,20 +2335,16 @@
   },
   {
    "title": "Edgar Allan Poe Speakeasy Monterrey",
-   "start": "2027-01-23T16:00",
-   "end": "2027-01-23T23:30",
-   "venue": "Teatros Versalles",
-   "city": "MONTERREY",
+   "venue": "Teatro Versalles",
+   "city": "Monterrey",
    "category": "Experiencias",
-   "price": "$800 – $1450",
-   "tickets": "https://feverup.com/m/739221",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/poe-versalles-27-1.png",
-   "description": "Calificación promedio Aún no hay calificación Edgar Allan Poe Speakeasy Monterrey: experiencia teatral inmersiva para adultos en Teatro Versalles. Los Historiadores de Poe declaman cuatro relatos —El corazón delator, El gato negro, El cuervo y La máscara de la muerte roja—, cada uno maridado con un cóctel temático (The Pale Blue Eye, The Cat’s Meow, Nevermore y The Cocktail of the Red Death). Fecha: sábado 23 de enero de 2027 Funciones: 16:00, 19:30 y 22:00. Duración: 90 minutos por función. Mayores de 18 años con identificación válida; asientos no numerados, por orden de llegada.",
+   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7ea8369b-1af1-455c-8221-70c4cb49b369.jpg",
+   "start": "2027-01-23T16:00",
+   "end": "2027-02-27T23:30",
+   "price": "$640 – $1,152",
+   "demand": "alta",
+   "demandWhy": "últimos boletos",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/edgar-allan-poe-speakeasy-monterrey/2027-01-23/1/"
-    },
     {
      "id": "fever",
      "url": "https://feverup.com/m/739221"
@@ -2643,28 +2354,49 @@
      "url": "https://allevents.in/monterrey/edgar-allan-poe-speakeasy-monterrey/2700030624004349"
     }
    ],
-   "demand": "alta",
-   "url": "https://carteleraescenica.com/eventos/edgar-allan-poe-speakeasy-monterrey/2027-01-23/1/",
-   "skey": "edgar allan poe speakeasy|teatros versalles",
-   "id": "427275b5db5b",
+   "url": "https://feverup.com/m/739221",
+   "skey": "edgar allan poe speakeasy|teatro versalles",
+   "id": "7cdb9270ac30",
    "dates": [
     {
      "start": "2027-01-23T16:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/edgar-allan-poe-speakeasy-monterrey/2027-01-23/1/"
+     "url": "https://feverup.com/m/739221"
     },
     {
      "start": "2027-01-23T19:30",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/edgar-allan-poe-speakeasy-monterrey/2027-01-23/2/"
+     "url": "https://feverup.com/m/739221",
+     "avail": "ultimos",
+     "left": 23,
+     "price": "$800 – $1,440"
     },
     {
      "start": "2027-01-23T22:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/edgar-allan-poe-speakeasy-monterrey/2027-01-23/3/"
+     "url": "https://feverup.com/m/739221"
+    },
+    {
+     "start": "2027-02-27T16:30",
+     "end": null,
+     "url": "https://feverup.com/m/739221",
+     "price": "$800 – $1,440"
+    },
+    {
+     "start": "2027-02-27T19:30",
+     "end": null,
+     "url": "https://feverup.com/m/739221",
+     "price": "$800 – $1,440"
+    },
+    {
+     "start": "2027-02-27T22:00",
+     "end": null,
+     "url": "https://feverup.com/m/739221",
+     "price": "$800 – $1,440"
     }
    ],
-   "firstSeen": "2026-12-11T05:47:58.428Z"
+   "firstSeen": "2026-12-23T18:57:44.905Z",
+   "moreDatesAt": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "6033a3bc25d1",
@@ -2692,63 +2424,55 @@
   {
    "id": "57439e14fada",
    "skey": "hollow symphony silksong|auditorio rio",
-   "title": "Hollow Symphony + Silksong",
-   "start": "2027-01-23T17:00",
-   "end": "2027-01-23T19:00",
-   "venue": "Auditorio Río 70",
+   "title": "Hollow Symphony + Silksong en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$550 – $850",
-   "tickets": "https://checkout.arema.mx/81810",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/Hollow-Symphony-Silksong-en-Monterrey.png",
-   "description": "Calificación promedio Aún no hay calificación Hollow Symphony + Silksong, concierto sinfónico tributo a los videojuegos Hollow Knight y Silksong, con la música de ambos juegos interpretada en vivo. Fecha: Sábado 23 de enero de 2027 Hora: 17:00 hrs. Lugar: Auditorio Río 70, Monterrey. Precios: VIP $850, Preferente $700 y Platea $550, más cargos por servicio. Boletos en AREMA.",
+   "price": null,
+   "tickets": "https://arema.mx/e/20938-hollow-symphony-silksong-en-monterrey",
+   "image": null,
+   "description": "Fecha: 23 de enero 2027 Hora: 17:00 hrs Lugar: Auditorio Río 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas y Precios: • Vip: $850 • Preferente: $700 • Platea: $550 (Precios más cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. - Jardin 85: Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-01-23T17:00",
+   "end": "2027-01-23T17:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/hollow-symphony-silksong/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/20938-hollow-symphony-silksong-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/hollow-symphony-silksong/",
+   "url": "https://arema.mx/e/20938-hollow-symphony-silksong-en-monterrey",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "title": "La Dama de Negro en Monterrey",
-   "start": "2027-01-23T18:00",
-   "end": "2027-01-23T22:00",
-   "venue": "Teatro de La Ciudad Monterrey",
+   "venue": "Teatro de la Ciudad de Monterrey",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$499 – $899",
+   "price": null,
    "tickets": "https://arema.mx/e/13406-la-dama-de-negro-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/la-dama-de-negro-mty.jpg",
-   "description": "Calificación promedio Aún no hay calificación ¡ATENCIÓN, MONTERREY! ¡Por éxito rotundo! La Dama de Negro vuelve para que vivas el terror como nunca antes. Fecha: sábado 23 de enero de 2027 Dos funciones: a las 18:00 hrs. y a las 20:30 hrs. Lugar: Teatro de la Ciudad de Monterrey,",
+   "image": null,
+   "description": "Fecha: 23 de Enero 2027 Hora: 18:00 y 20:30 horas Lugar: Teatro de la Ciudad de Monterrey Dirección del evento: Dr. José Ma. Coss 732, Centro, 64000 Monterrey, N.L. Zonas y Precios: PREVENTA ESPECIAL: • Vip: $748 • Oro: $578 • Plata: $498 • Bronce: $375 PRECIO REGULAR: (a partir del 01 de Diciembre) • Vip: $899 • Oro: $699 • Plata: $599 • Bronce: $499 Precios + cargos por servicio Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L.",
+   "start": "2027-01-23T18:00",
+   "end": "2027-01-23T21:00",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/la-dama-de-negro-en-monterrey-2/2027-01-23/1/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/13406-la-dama-de-negro-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/la-dama-de-negro-en-monterrey-2/2027-01-23/1/",
+   "url": "https://arema.mx/e/13406-la-dama-de-negro-en-monterrey",
    "skey": "dama negro|teatro ciudad",
    "id": "40452f6df678",
    "dates": [
     {
      "start": "2027-01-23T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/la-dama-de-negro-en-monterrey-2/2027-01-23/1/"
+     "url": "https://arema.mx/e/13406-la-dama-de-negro-en-monterrey"
     },
     {
      "start": "2027-01-23T20:30",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/la-dama-de-negro-en-monterrey-2/2027-01-23/2/"
+     "url": "https://arema.mx/e/13406-la-dama-de-negro-en-monterrey"
     }
    ],
    "firstSeen": "2026-11-26T21:26:24.933Z"
@@ -2814,27 +2538,23 @@
   {
    "id": "b31a525ce253",
    "skey": "sinfonia dioses|auditorio rio",
-   "title": "Sinfonía de los Dioses.",
-   "start": "2027-01-23T19:00",
-   "end": "2027-01-23T21:00",
-   "venue": "Auditorio Río 70",
+   "title": "Sinfonia de los Dioses en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$550 – $850",
+   "price": null,
    "tickets": "https://arema.mx/e/20939-sinfonia-de-los-dioses-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/sinfonia-1.jpg",
-   "description": "Calificación promedio Aún no hay calificación Tributo sinfónico que celebra el 40 aniversario de The Legend of Zelda, con música en vivo de la saga de videojuegos. Fecha: Sábado 23 de enero de 2027 Hora: 19:00 hrs., Lugar: Auditorio Río 70, Monterrey.",
+   "image": null,
+   "description": "Fecha: 23 de Enero 2027 Hora: 19:00 hrs Lugar: Auditorio Río 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas y Precios: • Vip: $850 • Preferente: $700 • Platea: $550 (Precios más cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. - Jardin 85: Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-01-23T19:00",
+   "end": "2027-01-23T19:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/sinfonia-de-los-dioses/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/20939-sinfonia-de-los-dioses-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/sinfonia-de-los-dioses/",
+   "url": "https://arema.mx/e/20939-sinfonia-de-los-dioses-en-monterrey",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
@@ -2910,27 +2630,23 @@
   {
    "id": "9fefa7db5f4c",
    "skey": "hellripper|cafe iguana",
-   "title": "Hellripper",
-   "start": "2027-01-28T21:00",
-   "end": "2027-01-28T23:30",
+   "title": "Hellripper en Monterrey",
    "venue": "Café Iguana",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$750 – $1000",
-   "tickets": "https://arema.mx/e/20250",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/07/95810101_1456538601193523_4190893344995409920_n-1.jpg",
-   "description": "Calificación promedio Aún no hay calificación Hellripper, el proyecto liderado por el músico escocés James McBain, llega a Monterrey con un concierto que reúne la intensidad del black metal, speed metal y thrash metal en una propuesta de gran energía. Reconocido por su sonido agresivo y su virtuosismo instrumental, Hellripper se ha consolidado como una de las agrupaciones más destacadas de la nueva escena del metal extremo, ofreciendo presentaciones cargadas de velocidad, potencia y una fuerte presencia escénica.",
+   "price": null,
+   "tickets": "https://arema.mx/e/20250-hellripper-en-monterrey",
+   "image": null,
+   "description": "Fecha: 28 de Enero 2027 Hora: 21:00 horas Lugar: Café Iguana Dirección del evento: C. Diego de Montemayor 927-Sur, Barrio Antiguo, Centro, 64000 Monterrey, N.L. Zonas y Precios: Preventa 1: $750 Preventa 2: $850 Preventa 3: $950 General: $1,000 (día del evento) (Precios más cargos por servicio) Puntos de venta oficiales: * Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. * Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L.",
+   "start": "2027-01-28T21:00",
+   "end": "2027-01-28T21:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/hellripper/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/20250-hellripper-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/hellripper/",
+   "url": "https://arema.mx/e/20250-hellripper-en-monterrey",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
@@ -2968,28 +2684,23 @@
      "start": "2027-08-14T19:00",
      "end": null,
      "url": "https://feverup.com/m/142669",
-     "price": "$175 – $1,299"
+     "price": "$180 – $1,299"
     }
    ],
    "firstSeen": "2000-01-01T00:00:00Z",
    "moreDatesAt": "2026-12-21T21:02:34.341Z"
   },
   {
-   "title": "Shima y el agua",
+   "title": "Puestas en Escena 2026 I Shima y el agua",
    "start": "2027-01-29T20:00",
-   "end": "2027-02-07T19:30",
-   "venue": "Sala experimental del Teatro de la Ciudad.",
+   "end": "2027-02-07T18:30",
+   "venue": "Teatro de la Ciudad I Sala Experimental",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$100 – $150",
-   "tickets": "https://arema.mx/e/21887-shima-y-el-agua",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/shima-y-el-agua.jpg",
-   "description": "Calificación promedio Aún no hay calificación Shima y el agua es una obra de teatro escrita por los dramaturgos argentinos Lucía Laragione y Juan Ruy Cosin. A través de una historia que combina fantasía, aventura y conciencia ambiental, la obra busca acercar al público infantil a una de las problemáticas más urgentes de nuestro tiempo: la crisis hídrica, una realidad que afecta a distintas regiones del mundo y que tiene una especial relevancia en nuestro país.",
+   "price": null,
+   "image": "https://conarte.org.mx/wp-content/uploads/2026/12/Slider_Shima-700x360.jpg",
+   "description": "Shima y el agua es una obra de teatro escrita por los dramaturgos argentinos Lucía Laragione y Juan Ruy Cosin. A través de una historia que combina fantasía, aventura y conciencia ambiental, la obra busca acercar al público infantil a una de las problemáticas más urgentes de nuestro tiempo: la crisis hídrica, una realidad que afecta a distintas regiones del mundo y que tiene una especial relevancia en nuestro país. De Lucía Laragione y Juan Ruy Cosin Dirección: Grisel Mojica Producción: Silvia de la Fuente De la Errancia",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-01-29/"
-    },
     {
      "id": "conarte_agenda",
      "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
@@ -2999,42 +2710,43 @@
      "url": "https://arema.mx/e/21887-shima-y-el-agua"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-01-29/",
-   "skey": "shima agua|sala experimental",
-   "id": "c0a294d344f1",
+   "tickets": "https://arema.mx/e/21887-shima-y-el-agua",
+   "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/",
+   "skey": "puestas escena shima agua|teatro ciudad",
+   "id": "a8a34e5444d0",
    "dates": [
     {
      "start": "2027-01-29T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-01-29/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     },
     {
      "start": "2027-01-30T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-01-30/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     },
     {
      "start": "2027-01-31T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-01-31/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     },
     {
      "start": "2027-02-05T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-02-05/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     },
     {
      "start": "2027-02-06T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-02-06/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     },
     {
      "start": "2027-02-07T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/shima-y-el-agua/2027-02-07/"
+     "url": "https://conarte.org.mx/agenda/puestas-en-escena-2026-i-shima-y-el-agua/"
     }
    ],
-   "firstSeen": "2026-12-30T23:42:15.602Z"
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "a0a3b631b9e6",
@@ -3198,36 +2910,6 @@
    "firstSeen": "2026-11-14T17:58:26.198Z"
   },
   {
-   "id": "f9463f15612d",
-   "skey": "binomio oro sus voces oro|arena",
-   "title": "Binomio de Oro y sus Voces de Oro",
-   "start": "2027-01-30T21:00",
-   "end": "2027-01-30T23:00",
-   "venue": "Arena Monterrey",
-   "city": "Monterrey Nuevo León",
-   "category": "Música",
-   "price": "$1004 – $3765",
-   "tickets": "https://www.superboletos.com/landing-evento/I6Y5Pv8IZA7htbLEO5N0Pw",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/binomio-de-oro-mty.jpg",
-   "description": "Calificación promedio Aún no hay calificación Binomio de Oro y sus Voces de Oro llegan a la Arena Monterrey, en Monterrey, con una noche llena de sentimiento, nostalgia y lo mejor del vallenato. Con las actuaciones de Jean Carlos Centeno, Junior Santiago, Alejandro Palacio, Duban Bayona y Gaby García, además de la presentación de Amín Martínez, el público disfrutará grandes interpretaciones, éxitos inolvidables y canciones que han conquistado generaciones.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/binomio-de-oro-y-sus-voces-de-oro/"
-    },
-    {
-     "id": "superboletos",
-     "url": "https://www.superboletos.com/landing-evento/I6Y5Pv8IZA7htbLEO5N0Pw"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/binomio-de-oro-y-sus-voces-de-oro-monterrey-tickets/100031372021626"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/binomio-de-oro-y-sus-voces-de-oro/",
-   "firstSeen": "2026-10-18T12:34:15.084Z"
-  },
-  {
    "id": "b178d87c3ca5",
    "skey": "carlos sadness|escenario gnp",
    "title": "Carlos Sadness",
@@ -3280,6 +2962,31 @@
    ],
    "url": "https://www.ticketmaster.com.mx/hoy-no-me-puedo-levantar-monterrey-30-01-2027/event/14006524BCB9F1FB",
    "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
+   "id": "f9463f15612d",
+   "skey": "binomio oro sus voces oro|arena",
+   "title": "BINOMIO DE ORO Y SUS VOCES DE ORO",
+   "start": "2027-01-30T21:30",
+   "end": null,
+   "venue": "Arena Monterrey",
+   "city": "Monterrey",
+   "category": "Música",
+   "price": null,
+   "tickets": "https://www.superboletos.com/landing-evento/I6Y5Pv8IZA7htbLEO5N0Pw",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT152224.webp?v=20261224085656",
+   "sources": [
+    {
+     "id": "superboletos",
+     "url": "https://www.superboletos.com/landing-evento/I6Y5Pv8IZA7htbLEO5N0Pw"
+    },
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/binomio-de-oro-y-sus-voces-de-oro-monterrey-tickets/100031372021626"
+    }
+   ],
+   "url": "https://www.superboletos.com/landing-evento/I6Y5Pv8IZA7htbLEO5N0Pw",
+   "firstSeen": "2026-10-18T12:34:15.084Z"
   },
   {
    "id": "654ffa0f348c",
@@ -3349,27 +3056,23 @@
    "skey": "kim seonho fanmeeting|showcenter complex",
    "title": "2027 KIM SEONHO FANMEETING IN MONTERREY",
    "start": "2027-02-01T19:00",
-   "end": "2027-02-01T21:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$1400 – $5000",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/rpDpVedJcE7Lq7EuuBtlMw",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/kpop.png",
-   "description": "Calificación promedio Aún no hay calificación Fanmeeting «Love Factory» del actor surcoreano Kim Seon-ho, con encuentro con sus seguidores en Monterrey. Fecha: lunes 1 de febrero de 2027 Hora: 19:00 hrs. Lugar: Showcenter Complex, San Pedro Garza García.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT154146.webp?v=20261204122306",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/2027-kim-seonho-fanmeeting-in-monterrey/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/rpDpVedJcE7Lq7EuuBtlMw"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/2027-kim-seonho-fanmeeting-in-monterrey/",
+   "url": "https://www.superboletos.com/landing-evento/rpDpVedJcE7Lq7EuuBtlMw",
    "firstSeen": "2026-12-22T19:11:12.111Z"
   },
   {
@@ -3391,40 +3094,6 @@
    ],
    "url": "https://cartelera.primetickets.mx/un-magico-musical",
    "firstSeen": "2026-12-28T22:20:09.952Z"
-  },
-  {
-   "title": "Las Intocables: ¿Inocentes o Culpables?",
-   "start": "2027-02-03T18:30",
-   "end": "2027-02-03T22:30",
-   "venue": "Auditorio Río 70",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": null,
-   "tickets": null,
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/las-intocables-rio-70.png",
-   "description": "Calificación promedio Aún no hay calificación Obra de teatro con Laura Zapata, Chantal Andere, Leticia Perdigón, Aylín Mujica y Raquel Garza. Boletos en UrTicket. Fecha: Miércoles 3 de febrero de 2027 Funciones: 18:30 hrs. y 21:00 hrs., Lugar: Auditorio Río 70, Monterrey. BOLETOS SOLO EN TAQUILLA",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/las-intocables-inocentes-o-culpables/2027-02-03/1/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/las-intocables-inocentes-o-culpables/2027-02-03/1/",
-   "skey": "intocables inocentes culpables|auditorio rio",
-   "id": "6e88327fa063",
-   "dates": [
-    {
-     "start": "2027-02-03T18:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/las-intocables-inocentes-o-culpables/2027-02-03/1/"
-    },
-    {
-     "start": "2027-02-03T21:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/las-intocables-inocentes-o-culpables/2027-02-03/2/"
-    }
-   ],
-   "firstSeen": "2026-12-30T23:42:15.602Z"
   },
   {
    "id": "621f93fef008",
@@ -3621,7 +3290,7 @@
      "end": null,
      "url": "https://feverup.com/m/577933",
      "avail": "ultimos",
-     "left": 20
+     "left": 18
     }
    ],
    "firstSeen": "2000-01-01T00:00:00Z",
@@ -3714,27 +3383,23 @@
    "skey": "compadr3s show|showcenter complex",
    "title": "COMPADR3S SHOW",
    "start": "2027-02-06T21:00",
-   "end": "2027-02-06T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
-   "category": "Teatro",
-   "price": "$550 – $1450",
+   "category": "Música",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/InhOxSjOpwMowf6_cShffQ",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/compadres.webp",
-   "description": "Calificación promedio Aún no hay calificación Jo Jo Jorge Falcón, Teo González y Rogelio Ramos, tres grandes del humor mexicano, se reúnen en un mismo escenario con chistes, imitaciones, anécdotas y ocurrencias. Con tres estilos inconfundibles de comediantes que llevan décadas conquistando al público. Fecha: sábado 6 de febrero de 2027 Hora: 21:00 hrs. Lugar: Showcenter Complex. Boletos en Superboletos.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT152823.webp?v=20261030172558",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/compadr3s-show/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/InhOxSjOpwMowf6_cShffQ"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/compadr3s-show/",
+   "url": "https://www.superboletos.com/landing-evento/InhOxSjOpwMowf6_cShffQ",
    "firstSeen": "2026-11-03T12:59:41.645Z"
   },
   {
@@ -3771,21 +3436,17 @@
   {
    "id": "9fa69b3fecde",
    "skey": "espinoza paz|auditorio banamex",
-   "title": "Espinoza Paz en Monterrey",
+   "title": "Espinoza Paz",
    "start": "2027-02-06T21:00",
-   "end": "2027-02-06T23:00",
+   "end": "2027-02-07T00:00",
    "venue": "Auditorio Banamex",
    "city": "Monterrey",
-   "category": "Música",
    "price": null,
-   "tickets": "https://www.ticketmaster.com.mx/espinoza-paz-monterrey-06-02-2027/event/14006523D7ED70D2",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/espinoza-paz-mty.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Espinoza Paz se presenta como parte de su gira ¿Me Trató Como Me Dejé Tour 2027? El cantautor, conocido como La Joya de Angostura, ofrecerá un concierto de música mexicana que recorrerá distintas etapas de su carrera, con canciones que han marcado su trayectoria. Fecha: sábado 6 de febrero de 2027 Hora: 21:00 horas, Lugar: Auditorio Banamex, en Monterrey. No hay límite de edad y pagan boleto a partir de los 3 años.",
+   "image": "https://conciertosenmonterrey.com/media/2026/09/espinoza-paz-auditorio-banamex-monterrey-2027.jpg",
+   "genre": null,
+   "description": "Espinoza Paz en Auditorio Banamex, 6 de febrero, 2027. Consulta toda la información y compra boletos.",
+   "category": "Música",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/espinoza-paz-en-monterrey/"
-    },
     {
      "id": "conciertos_mty",
      "url": "https://conciertosenmonterrey.com/cartelera/espinoza-paz-auditorio-banamex-monterrey-2027"
@@ -3799,7 +3460,7 @@
      "url": "https://allevents.in/monterrey/espinoza-paz/210007040379322"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/espinoza-paz-en-monterrey/",
+   "url": "https://conciertosenmonterrey.com/cartelera/espinoza-paz-auditorio-banamex-monterrey-2027",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
@@ -3980,55 +3641,47 @@
   {
    "id": "6e66b6a4762c",
    "skey": "lucho miranda|auditorio rio",
-   "title": "Lucho Miranda",
-   "start": "2027-02-11T21:00",
-   "end": "2027-02-11T23:00",
-   "venue": "Auditorio Río 70",
+   "title": "Lucho Miranda en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$800 – $1200",
+   "price": null,
    "tickets": "https://arema.mx/e/21724-lucho-miranda-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/lucho-miranda.jpg",
-   "description": "Calificación promedio Aún no hay calificación Lucho Miranda vuelve al escenario. Después de dejar huella en su primer paso por el país, Lucho Miranda está listo para conquistar nuevamente al público mexicano con su segunda gira. En este nuevo show, el comediante transforma lo cotidiano en carcajadas con su humor directo, empático y brutalmente divertido. Ven a disfrutar de una rutina totalmente fresca y descubre por qué todos están hablando de él. ¡Consigue tus entradas ya!” Fecha: jueves 11 de febrero de 2027 Hora: 21:00 hrs. Lugar: Auditorio Río 70, Monterrey. Evento para mayores de 18 años.",
+   "image": null,
+   "description": "Fecha: 11 de Febrero 2027 Hora: 21:00 horas Lugar: Auditorio Rio 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas de precio: • Vip: $1,200 • Preferente A: $1,000 • Preferente B: $800 (Precio más cargos por servicio) Sinopsis: ¡Segunda llamada para México! Lucho Miranda vuelve al escenario. Después de dejar huella en su primer paso por el país, Lucho Miranda está listo para conquistar nuevamente al público mexicano con su segunda gira. En este nuevo show, el comediante transforma lo cotidiano en carcajadas con su humor directo, empático y brutalmente divertido.",
+   "start": "2027-02-11T21:00",
+   "end": "2027-02-11T21:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/lucho-miranda/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21724-lucho-miranda-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/lucho-miranda/",
+   "url": "https://arema.mx/e/21724-lucho-miranda-en-monterrey",
    "firstSeen": "2026-12-03T15:01:03.962Z"
   },
   {
    "id": "4f1bf55b7457",
    "skey": "thundercat|showcenter complex",
-   "title": "Thundercat en Mty",
+   "title": "THUNDERCAT",
    "start": "2027-02-11T21:00",
-   "end": "2027-02-11T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$650 – $1250",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/-4Cppe2ZnpgOuwzlKu2euQ",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/thundercat.webp",
-   "description": "Calificación promedio Aún no hay calificación Thundercat, bajista originario de Los Ángeles, se presenta en Showcenter Complex con su mezcla de jazz, funk, soul y hip-hop. Su álbum más reciente es «Distracted», su quinto disco de estudio. Fecha: 11 de febrero de 2027 Hora: 21:00 hrs. Lugar: Showcenter Complex, en San Pedro Garza García.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT154663.webp?v=20261211140214",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/thundercat-en-mty/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/-4Cppe2ZnpgOuwzlKu2euQ"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/thundercat-en-mty/",
+   "url": "https://www.superboletos.com/landing-evento/-4Cppe2ZnpgOuwzlKu2euQ",
    "firstSeen": "2026-12-15T10:00:45.793Z"
   },
   {
@@ -4114,30 +3767,26 @@
    "firstSeen": "2026-11-24T22:20:12.596Z"
   },
   {
-   "id": "bd9746051c06",
-   "skey": "manuel jose voz tributo jose jose|auditorio rio",
-   "title": "Manuel José la voz tributo a José José",
-   "start": "2027-02-12T21:00",
-   "end": "2027-02-12T23:00",
-   "venue": "Auditorio Río 70",
+   "id": "9e2dda08787c",
+   "skey": "manuel jose|auditorio rio",
+   "title": "Manuel José en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$590 – $900",
-   "tickets": "https://arema.mx/evento/17091",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/manuel-jose.jpg",
-   "description": "Calificación promedio Aún no hay calificación Manuel José, la voz tributo a José José, en un concierto romántico para la temporada de San Valentín. Fecha: Viernes 12 de febrero de 2027 Hora: 21:00 hrs. Lugar: Auditorio Río 70, Monterrey. Precios: VIP $900, Preferente $750 y Platea $590, más cargos por servicio. Boletos en AREMA.",
+   "price": null,
+   "tickets": "https://arema.mx/e/17091-manuel-jose-en-monterrey",
+   "image": null,
+   "description": "Fecha: 12 de febrero 2027 Hora: 21:00 hrs Lugar: Auditorio Rio 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas y precios: • Vip: $900 • Preferente: $750 • Platea: $590 Precios + Cargos por servicio Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. - Jardin 85: Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-02-12T21:00",
+   "end": "2027-02-12T21:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/manuel-jose-la-voz-tributo-a-jose-jose/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/17091-manuel-jose-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/manuel-jose-la-voz-tributo-a-jose-jose/",
-   "firstSeen": "2026-12-13T04:19:38.579Z"
+   "url": "https://arema.mx/e/17091-manuel-jose-en-monterrey",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "title": "Candlelight: Coldplay & Imagine Dragons",
@@ -4200,7 +3849,7 @@
    "price": null,
    "tickets": "https://arema.mx/e/21861-nicho-hinojosa-alla-nos-vemos!-gira-2027-en-san-nicolas",
    "image": null,
-   "description": "Fecha: Sábado 13 de Febrero 2027 Hora: 20:00 horas Lugar: Teatro de la Ciudad San Nicolás de los Garza Dirección del evento: Calle Rep. Mexicana 1104, Jardines de San Nicolás, 66414 San Nicolás de los Garza, N.L. Zonas de precio: PREVENTA: (hasta el 31 de Diciembre) • Diamante: $700 • Platino: $600 • Oro: $450 PRECIO REGULAR: (a partir del 1 Enero) • Diamante: $900 • Platino: $800 • Oro: $600 (Precio ya incluye cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L.",
+   "description": "Fecha: Sábado 13 de Febrero 2027 Hora: 20:00 horas Lugar: Teatro de la Ciudad San Nicolás de los Garza Dirección del evento: Calle Rep. Mexicana 1104, Jardines de San Nicolás, 66414 San Nicolás de los Garza, N.L. Zonas de precio: PREVENTA: (hasta el 06 Enero) • Diamante: $700 • Platino: $600 • Oro: $450 PRECIO REGULAR: (a partir del 07 Enero) • Diamante: $900 • Platino: $800 • Oro: $600 (Precio ya incluye cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L.",
    "start": "2027-02-13T20:00",
    "end": "2027-02-13T20:30",
    "sources": [
@@ -4255,30 +3904,26 @@
    "firstSeen": "2026-12-01T01:50:03.551Z"
   },
   {
-   "id": "5a56c8b0948a",
-   "skey": "multitudinaria cesar eaa|auditorio rio",
-   "title": "Multitudinaria — César EAA",
-   "start": "2027-02-14T20:00",
-   "end": "2027-02-14T22:00",
-   "venue": "Auditorio Río 70",
+   "id": "bb0f974781b5",
+   "skey": "multitudinaria|auditorio rio",
+   "title": "Multitudinaria en Monterrey",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$450 – $650",
-   "tickets": "https://checkout.arema.mx/83410",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/cesar-eaa.jpg",
-   "description": "Calificación promedio Aún no hay calificación El comediante e influencer César EAA llega con su espectáculo Multitudinaria, con sus personajes La Wera Maquiloca, El Pepe, Doña Mary y La Nancy. Fecha: domingo 14 de febrero de 2027 Hora: 20:00 horas. Lugar: Auditorio Río 70, Monterrey. Precios: VIP $650, Preferente $500, Platea $450 + cargos por servicio.",
+   "price": null,
+   "tickets": "https://arema.mx/e/21790-multitudinaria-en-monterrey",
+   "image": null,
+   "description": "César EAA el influencer comediante y creador de contenido llega con su nuevo espectáculo titulado MULTITUDINARIA todos sus personajes únicos salen de tú celular para hacarte reír y hacerte pasar un tiempo extra de diversión,la Wera maquiloca , “el Pepe” Doña Mary y “la Nancy” te esperan !! Fecha: 14 de febrero de 2027 Hora: 20:00 hrs Lugar: Auditorio Río 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas y Precios: • Vip: $650 • Preferente: $500 • Platea: $450 (Precios más cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma.",
+   "start": "2027-02-14T20:00",
+   "end": "2027-02-14T20:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/multitudinaria-cesar-eaa/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21790-multitudinaria-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/multitudinaria-cesar-eaa/",
-   "firstSeen": "2026-12-13T04:19:38.579Z"
+   "url": "https://arema.mx/e/21790-multitudinaria-en-monterrey",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "84376f696cab",
@@ -4305,92 +3950,27 @@
    "firstSeen": "2026-11-19T20:29:59.668Z"
   },
   {
-   "title": "El Lago de los Cisnes — Ballet de Monterrey",
-   "start": "2027-02-19T20:00",
-   "end": "2027-02-21T18:30",
-   "venue": "Teatro de La Ciudad Monterrey",
-   "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$300 – $900",
-   "tickets": "https://balletdemonterrey.com/repertorio/el-lago-de-los-cisnes-2027-150-aniversario/#lista_funciones",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/27-LAGODELOSCISNES.png",
-   "description": "Calificación promedio Aún no hay calificación El Lago de los Cisnes, ballet clásico del Ballet de Monterrey con música de Piotr Ilich Tchaikovsky y dirección artística de Yosvani Ramos, en el 150 aniversario de la obra. Fechas: Viernes 19 de febrero de 2027 a las 20:00 hrs. Sábado 20 de febrero de 2027 a las 19:00 hrs. Domingo 21 de febrero de 2027 a las 17:00 hrs. Lugar: Gran Sala del Teatro de la Ciudad de Monterrey Duración: 1 hora 20 minutos. Para todo público; pagan boleto a partir de 3 años. Preventa con 30% de descuento en balletdemonterrey.com.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/el-lago-de-los-cisnes-ballet-de-monterrey/2027-02-19/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/el-lago-de-los-cisnes-ballet-de-monterrey/2027-02-19/",
-   "skey": "lago cisnes ballet|teatro ciudad",
-   "id": "ea80bee81fe5",
-   "dates": [
-    {
-     "start": "2027-02-19T20:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-lago-de-los-cisnes-ballet-de-monterrey/2027-02-19/"
-    },
-    {
-     "start": "2027-02-20T19:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-lago-de-los-cisnes-ballet-de-monterrey/2027-02-20/"
-    },
-    {
-     "start": "2027-02-21T17:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-lago-de-los-cisnes-ballet-de-monterrey/2027-02-21/"
-    }
-   ],
-   "firstSeen": "2026-11-20T20:01:55.636Z"
-  },
-  {
-   "id": "01b40a616195",
-   "skey": "harry potter prisionero azkaban|auditorio san",
-   "title": "Harry Potter: concierto (El prisionero de Azkaban)",
-   "start": "2027-02-19T20:00",
-   "end": "2027-02-19T22:00",
-   "venue": "Auditorio San Pedro",
-   "city": "san pedro garza garcía",
-   "category": "Experiencias",
-   "price": "$499 – $1199",
-   "tickets": "https://boletos.redaccess.com/artes-escenicas/harry-potter-and-the-prisoner-of-azkaban-with-live-orchestra-monterrey-1957",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/harry-potter.png",
-   "description": "Calificación promedio Aún no hay calificación Prepárate para vivir una de las entregas más emocionantes y oscuras del mundo mágico como nunca antes. En Harry Potter and the Prisoner of Azkaban with Live Orchestra, disfrutarás de la película completa proyectada en pantalla gigante mientras cada nota de su extraordinaria banda sonora es interpretada totalmente en vivo por una orquesta sinfónica, sincronizada con la proyección. Fecha: viernes 19 de febrero de 2027 Hora: 20:00 hrs., Lugar: Auditorio San Pedro, San Pedro Garza García.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/harry-potter-concierto-el-prisionero-de-azkaban/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/harry-potter-concierto-el-prisionero-de-azkaban/",
-   "firstSeen": "2026-12-30T23:42:15.602Z"
-  },
-  {
    "id": "6d9e8cbaf34c",
    "skey": "kinky|showcenter complex",
-   "title": "Kinky en Monterrey",
+   "title": "KINKY",
    "start": "2027-02-19T21:00",
-   "end": "2027-02-19T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$600 – $1250",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/4gltVX6Ve0vHNhZWM8cbpA",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/kinky-mty.png",
-   "description": "Calificación promedio Aún no hay calificación Kinky, banda regiomontana pionera de la Avanzada Regia y una de las agrupaciones más influyentes de la escena alternativa latinoamericana, celebra su 25 aniversario tocando su primer disco completo en vivo. Su sonido fusiona rock, funk, música electrónica, techno y tintes de regional mexicano, con canciones como «¿A Dónde Van Los Muertos?», «Soun Tha Mi Primer Amor» y «Hasta Quemarnos». Fecha: Viernes 19 de febrero de 2027 Hora: 21:00. Lugar: Showcenter Complex. Boletos en Superboletos.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT151583.webp?v=20261103090500",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/kinky-en-monterrey/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/4gltVX6Ve0vHNhZWM8cbpA"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/kinky-en-monterrey/",
+   "url": "https://www.superboletos.com/landing-evento/4gltVX6Ve0vHNhZWM8cbpA",
    "firstSeen": "2026-11-06T19:18:21.683Z"
   },
   {
@@ -4438,28 +4018,6 @@
    ],
    "url": "https://www.ticketmaster.com.mx/mc-aese-col-centro-monterrey-19-02-2027/event/3D006590E54F8ACD",
    "firstSeen": "2026-12-19T16:57:34.101Z"
-  },
-  {
-   "id": "3c97cb193559",
-   "skey": "broadway baby gala bianca marroquin|auditorio san",
-   "title": "Broadway Baby, gala de Bianca Marroquín",
-   "start": "2027-02-20T20:00",
-   "end": "2027-02-20T22:00",
-   "venue": "Auditorio San Pedro",
-   "city": "san pedro garza garcía",
-   "category": "Música",
-   "price": "$600 – $1300",
-   "tickets": "https://broadway-baby-gala-bianca-marroquin.boletia.com/",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/bianca-marroquin-scaled.jpg",
-   "description": "Calificación promedio Aún no hay calificación BROADWAY BABY es un concierto concebido, creado y escrito por Bianca Marroquín , donde deja claro por qué es la máxima estrella mexicana en la meca del teatro musical: Broadway. Función: sábado 20 de febrero de 2027 Hora: 20:00 hrs., Lugar: Auditorio San Pedro.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/broadway-baby-gala-de-bianca-marroquin/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/broadway-baby-gala-de-bianca-marroquin/",
-   "firstSeen": "2026-12-30T23:42:15.602Z"
   },
   {
    "id": "e0b2001dba54",
@@ -4656,31 +4214,25 @@
    "firstSeen": "2026-12-16T05:54:08.672Z"
   },
   {
-   "id": "70152e22ceef",
-   "skey": "pitbull back world|auditorio banamex",
-   "title": "Pitbull, I’m Back World Tour",
+   "id": "ae1ce42ee006",
+   "skey": "pitbull back|auditorio banamex",
+   "title": "Pitbull: I'm Back",
    "start": "2027-02-21T20:00",
-   "end": "2027-02-21T22:00",
+   "end": null,
    "venue": "Auditorio Banamex",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$1559 – $6455",
-   "tickets": "https://www.ticketmaster.com.mx/pitbull-im-back-monterrey-21-02-2027/event/14006556BC8D9C36",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/pitbull.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Pitbull, I’m Back World Tour se ha consolidado en 2026 como una celebración nostálgica y de fiesta colectiva que combina sus grandes éxitos bailables con una fuerte conexión con el público Fecha: Domingo 21 de febrero de 2027 Hora: 20:00 hrs. Lugar: Auditorio Banamex, Monterrey. Monterrey. Boletos en Ticketmaster.",
+   "price": null,
+   "image": "https://s1.ticketm.net/dam/a/2a4/95feff9e-97dc-4fc1-84e6-0ee21e56c2a4_RETINA_LANDSCAPE_16_9.jpg",
+   "onsale": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/pitbull-im-back-world-tour/"
-    },
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/pitbull-im-back-monterrey-21-02-2027/event/14006556BC8D9C36"
     }
    ],
-   "onsale": null,
-   "url": "https://carteleraescenica.com/eventos/pitbull-im-back-world-tour/",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
+   "url": "https://www.ticketmaster.com.mx/pitbull-im-back-monterrey-21-02-2027/event/14006556BC8D9C36",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "365681d37a8d",
@@ -4708,6 +4260,26 @@
    "onsale": null,
    "url": "https://conciertosenmonterrey.com/cartelera/undertale-the-determination-symphony-escenario-gnp-seguros-monterrey-2027",
    "firstSeen": "2000-01-01T00:00:00Z"
+  },
+  {
+   "id": "565a8e388dc1",
+   "skey": "expo manufactura|cintermex nuevo",
+   "title": "Expo Manufactura",
+   "start": "2027-02-22T18:30",
+   "end": null,
+   "venue": "Cintermex Monterrey Nuevo Leon",
+   "city": "Monterrey",
+   "category": "Ferias y expos",
+   "price": null,
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xNzk4YmM5MC1mNjIzLTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13OTA4LWg5MDgtZGMzODI4NDgtZ21pci5qcGc_dj0xNzk3MDc2NjAw.avif",
+   "sources": [
+    {
+     "id": "allevents",
+     "url": "https://allevents.in/monterrey/expo-manufactura/3700030934621510"
+    }
+   ],
+   "url": "https://allevents.in/monterrey/expo-manufactura/3700030934621510",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "title": "Mi adorable mentiroso en Allende",
@@ -4836,88 +4408,80 @@
   {
    "id": "97b2b1e40f1e",
    "skey": "lila downs|showcenter complex",
-   "title": "Lila Downs en Monterrey",
+   "title": "LILA DOWNS",
    "start": "2027-02-25T21:00",
-   "end": "2027-02-25T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$680 – $2180",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/rmOM99UkJLxvHjgBuLPw8Q",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/lila-downs-27.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Lila Downs regresa a Monterrey con sones, rancheras y boleros de raíz mexicana, en una noche en la que cada canción cuenta una historia. La cantante oaxaqueña, de raíces mixtecas, canta en lenguas originarias como mixteco, zapoteco, náhuatl y maya, y fusiona tradición y modernidad con sones, rancheras, jazz, blues, cumbia y folk. Su repertorio incluye temas como «La Cigarra», «Paloma Negra», «Mezcalito» y «La Cumbia del Mole». Fecha: Jueves 25 de febrero de 2027 Hora: 21:00 hrs. Lugar: Showcenter Complex.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT145563.webp?v=20260629123214",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/lila-downs-en-monterrey/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/rmOM99UkJLxvHjgBuLPw8Q"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/lila-downs-en-monterrey/",
+   "url": "https://www.superboletos.com/landing-evento/rmOM99UkJLxvHjgBuLPw8Q",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
    "title": "El último vaquero",
-   "start": "2027-02-26T20:00",
-   "end": "2027-03-07T19:30",
-   "venue": "Sala experimental del Teatro de la Ciudad.",
+   "venue": "Sala Exp. Teatro de la Ciudad",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$100 – $150",
+   "price": null,
    "tickets": "https://arema.mx/e/21888-el-ultimo-vaquero",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/el-ultimo-vaquero.jpeg",
-   "description": "Calificación promedio Aún no hay calificación EL ÚLTIMO VAQUERO nos acerca a la historia de Ramón, un velador que, entre recuerdos, humor norteño y relatos de una vida marcada por la pérdida, mantiene viva la memoria de aquello que parece destinado a desaparecer. Lugar: Sala Experimental del Teatro de la Ciudad, dentro de Puestas en Escena CONARTE con Coloquio de Teatro Nuevo León. Fechas: 26 de febrero de 2027, 20:00 hrs.; sábado 27 de febrero, 20:00 hrs.; domingo 28 de febrero, 18:00 hrs.; viernes 5 de marzo, 20:00 hrs.; sábado 6 de marzo, 20:00 hrs.; y domingo 7 de marzo, 18:00 hrs.",
+   "image": null,
+   "description": "“El último vaquero” nos presenta a Ramón, velador de un teatro en una ciudad que le resulta distante, extraña, ajena. Ramón cuenta. Y al contar, se cuenta a sí mismo. Comedia costumbrista del norte sobre un hombre que lo perdió todo en nombre del progreso. De Sergio Galindo Unipersonal con Carlos Gueta Dirección: Guido Gueta y Gail Gueta Coloquio de Teatro Nuevo León Horarios: • 26 de febrero | 20:00 hrs • 27 de febrero | 20:00 hrs • 28 de febrero | 18:00 hrs • 05 de marzo | 20:00 hrs • 06 de marzo | 20:00 hrs • 07 de marzo | 18:00 hrs Lugar: Sala Experimental del Teatro de la Ciudad…",
+   "start": "2027-02-26T20:00",
+   "end": "2027-03-07T18:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-02-26/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-02-26/",
-   "skey": "ultimo vaquero|sala experimental",
-   "id": "aaea2d46240e",
+   "url": "https://arema.mx/e/21888-el-ultimo-vaquero",
+   "skey": "ultimo vaquero|sala exp",
+   "id": "c09cd31cc5ab",
    "dates": [
     {
      "start": "2027-02-26T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-02-26/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     },
     {
      "start": "2027-02-27T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-02-27/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     },
     {
      "start": "2027-02-28T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-02-28/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     },
     {
      "start": "2027-03-05T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-03-05/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     },
     {
      "start": "2027-03-06T20:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-03-06/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     },
     {
      "start": "2027-03-07T18:00",
      "end": null,
-     "url": "https://carteleraescenica.com/eventos/el-ultimo-vaquero/2027-03-07/"
+     "url": "https://arema.mx/e/21888-el-ultimo-vaquero"
     }
    ],
-   "firstSeen": "2026-12-16T05:54:08.672Z"
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "44c06dbc43b5",
@@ -4987,45 +4551,6 @@
    ],
    "url": "https://www.ticketmaster.com.mx/wilfran-castillo-monterrey-26-02-2027/event/1400655DA46E6841",
    "firstSeen": "2026-11-17T20:49:04.743Z"
-  },
-  {
-   "title": "Edgar Allan Poe Speakeasy Monterrey",
-   "venue": "Teatro Versalles",
-   "city": "Monterrey",
-   "category": "Experiencias",
-   "image": "https://applications-media.feverup.com/image/upload/fever2/plan/photo/7ea8369b-1af1-455c-8221-70c4cb49b369.jpg",
-   "start": "2027-02-27T16:30",
-   "end": "2027-02-27T23:30",
-   "price": "$800 – $1,440",
-   "demand": "alta",
-   "demandWhy": "últimos boletos",
-   "sources": [
-    {
-     "id": "fever",
-     "url": "https://feverup.com/m/739221"
-    }
-   ],
-   "url": "https://feverup.com/m/739221",
-   "skey": "edgar allan poe speakeasy|teatro versalles",
-   "id": "7cdb9270ac30",
-   "dates": [
-    {
-     "start": "2027-02-27T16:30",
-     "end": null,
-     "url": "https://feverup.com/m/739221"
-    },
-    {
-     "start": "2027-02-27T19:30",
-     "end": null,
-     "url": "https://feverup.com/m/739221"
-    },
-    {
-     "start": "2027-02-27T22:00",
-     "end": null,
-     "url": "https://feverup.com/m/739221"
-    }
-   ],
-   "firstSeen": "2026-12-23T18:57:44.905Z"
   },
   {
    "id": "1eb267d5b578",
@@ -5139,12 +4664,9 @@
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/emmanuel-sinfonico-monterrey-27-02-2027/event/1400651107C5147F"
-    },
-    {
-     "id": "allevents",
-     "url": "https://allevents.in/monterrey/emmanuel-sinfonico/210003295254968"
     }
    ],
+   "onsale": null,
    "url": "https://conciertosenmonterrey.com/cartelera/concierto-emmanuel-sinfonico-auditorio-banamex-2027",
    "firstSeen": "2026-11-21T19:07:15.922Z"
   },
@@ -5252,26 +4774,22 @@
    "id": "bfc010ef1428",
    "skey": "chuponcito|auditorio rio",
    "title": "Chuponcito en Monterrey",
-   "start": "2027-03-05T21:00",
-   "end": "2027-03-05T23:00",
-   "venue": "Auditorio Río 70",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
-   "category": "Teatro",
-   "price": "$450 – $750",
+   "category": "Música",
+   "price": null,
    "tickets": "https://arema.mx/e/21458-chuponcito-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/chuponcito-mty.jpg",
-   "description": "Calificación promedio Aún no hay calificación Chuponcito, el payaso consentido, llega con su show de comedia para toda la familia. Fecha: viernes 5 de marzo de 2027 Hora: 21:00 horas. Lugar: Auditorio Río 70, Monterrey. Precios: VIP $750, Preferente $600, Platea $450 + cargos por servicio.",
+   "image": null,
+   "description": "Fecha: 05 de Marzo 2027 Hora: 21:00 horas Lugar: Auditorio Rio 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas de precio: Vip: $750 Preferente: $600 Platea: $450 (Precio más cargos por servicio) Puntos de venta oficiales: * Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. * Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. * Jardin 85 Tostitos Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-03-05T21:00",
+   "end": "2027-03-05T21:30",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/chuponcito-en-monterrey/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/21458-chuponcito-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/chuponcito-en-monterrey/",
+   "url": "https://arema.mx/e/21458-chuponcito-en-monterrey",
    "firstSeen": "2026-10-10T12:27:23.161Z"
   },
   {
@@ -5328,23 +4846,19 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "4531498a5a7b",
-   "skey": "madero querido jose|estadio borregos",
-   "title": "Madero — Querido José Tour",
+   "id": "8406f250ef73",
+   "skey": "jose madero|estadio borregos",
+   "title": "José Madero",
    "start": "2027-03-06T21:00",
-   "end": "2027-03-06T23:00",
+   "end": "2027-03-07T00:00",
    "venue": "Estadio Borregos",
    "city": "Monterrey",
+   "price": null,
+   "image": "https://conciertosenmonterrey.com/media/2026/10/jose-madero-querido-jose-tour-monterrey-2027.jpg",
+   "genre": null,
+   "description": "José Madero en Estadio Borregos, 6 de marzo, 2027. Consulta toda la información y compra boletos.",
    "category": "Música",
-   "price": "$1364 – $3720",
-   "tickets": "https://www.ticketmaster.com.mx/madero-querido-jose-tour-monterrey-06-03-2027/event/3D0065531C64E8E4",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/madero-mty-27.png",
-   "description": "Calificación promedio Aún no hay calificación José Madero presenta Querido José Tour en Monterrey, un concierto homenaje a José José. El cantante interpretará los grandes clásicos de José José en una noche de nostalgia y romanticismo para disfrutar los temas más emblemáticos del cantante mexicano. Fecha: Sábado 6 de marzo de 2027 Hora: 21:00 horas Lugar: Estadio Borregos, Monterrey, NL La duración aproximada es de 2 horas y no hay límite de edad; todos pagan boleto.",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/madero-querido-jose-tour/"
-    },
     {
      "id": "conciertos_mty",
      "url": "https://conciertosenmonterrey.com/cartelera/jose-madero-monterrey-2027"
@@ -5358,57 +4872,29 @@
      "url": "https://allevents.in/monterrey/josé-madero-querido-jose-tour-estadio-borregos-monterrey-nuevo-león/200031220143517"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/madero-querido-jose-tour/",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
+   "url": "https://conciertosenmonterrey.com/cartelera/jose-madero-monterrey-2027",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "ed5256e69de6",
    "skey": "yuri lucero|auditorio banamex",
-   "title": "Yuri y Lucero en Monterrey",
+   "title": "Yuri & Lucero",
    "start": "2027-03-06T21:00",
-   "end": "2027-03-06T23:00",
+   "end": null,
    "venue": "Auditorio Banamex",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$1364 – $4278",
-   "tickets": "https://www.ticketmaster.com.mx/yuri-lucero-monterrey-06-03-2027/event/14006581E5B127A4",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/yuri-y-lucero.jpeg",
-   "description": "Calificación promedio Aún no hay calificación ¡Yuri & Lucero llegan a Monterrey! Dos leyendas de la música mexicana celebran su amistad en Entre Amigas Tour, un espectáculo que nació de la complicidad que mostraron en Juego de Voces y que recorre lo mejor de ambas trayectorias, entre pop, balada romántica y música mexicana. Función: sábado 6 de marzo de 2027 Hora: 21:00 hrs. Lugar: Auditorio Banamex, Monterrey.",
+   "price": null,
+   "image": "https://s1.ticketm.net/dam/a/85f/d1c58743-c11a-4fdd-bd09-942a1241585f_RETINA_LANDSCAPE_16_9.jpg",
+   "onsale": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/yuri-y-lucero-en-monterrey/"
-    },
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/yuri-lucero-monterrey-06-03-2027/event/14006581E5B127A4"
     }
    ],
-   "onsale": null,
-   "url": "https://carteleraescenica.com/eventos/yuri-y-lucero-en-monterrey/",
+   "url": "https://www.ticketmaster.com.mx/yuri-lucero-monterrey-06-03-2027/event/14006581E5B127A4",
    "firstSeen": "2026-12-16T05:54:08.672Z"
-  },
-  {
-   "id": "d6c2ffa9063e",
-   "skey": "piedra papel tijera|auditorio rio",
-   "title": "El Concierto Piedra Papel o Tijera",
-   "start": "2027-03-07T17:00",
-   "end": "2027-03-07T19:00",
-   "venue": "Auditorio Río 70",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": "$350 – $650",
-   "tickets": "https://el-concierto-piedra-papel-o-tijera-mty.boletia.com/",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/Instagram-El-Concierto-MTY.jpg.jpg",
-   "description": "Calificación promedio Aún no hay calificación Los personajes de YouTube Miko, Mindy y Moly llegan con El Concierto Piedra, Papel o Tijera, un show infantil para cantar y bailar en familia. Fecha: domingo 7 de marzo de 2027 Hora: 17:00 horas. Lugar: Auditorio Río 70, Monterrey.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/el-concierto-piedra-papel-o-tijera/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/el-concierto-piedra-papel-o-tijera/",
-   "firstSeen": "2026-12-13T04:19:38.579Z"
   },
   {
    "id": "4d51bbcfd780",
@@ -5547,32 +5033,28 @@
    "moreDatesAt": "2026-10-27T12:45:08.776Z"
   },
   {
-   "id": "9b1a3b314bb9",
-   "skey": "bryndis siempre|showcenter complex",
-   "title": "Bryndis X Siempre en Monterrey",
+   "id": "fc1c10194d68",
+   "skey": "bxs bryndis siempre|showcenter complex",
+   "title": "BXS BRYNDIS X SIEMPRE EN MONTERREY",
    "start": "2027-03-12T21:00",
-   "end": "2027-03-12T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$350 – $1900",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/jBXRE320qEMWdr5wdF8HWQ",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/brindis-por-siempre.webp",
-   "description": "Calificación promedio Aún no hay calificación Una noche llena de romanticismo, nostalgia y grandes éxitos. BXS Bryndis x Siempre llega a Monterrey para revivir las canciones que han marcado generaciones y hacer vibrar al público regiomontano en un espectáculo inolvidable. Fecha: 12 de marzo de 2027 Hora: 21:00 hrs. Lugar: Showcenter Complex.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT153463.webp?v=20261117135331",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/bryndis-x-siempre-en-monterrey/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/jBXRE320qEMWdr5wdF8HWQ"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/bryndis-x-siempre-en-monterrey/",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
+   "url": "https://www.superboletos.com/landing-evento/jBXRE320qEMWdr5wdF8HWQ",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "54dc985f2825",
@@ -5632,32 +5114,28 @@
    "firstSeen": "2026-12-23T18:57:44.905Z"
   },
   {
-   "id": "9ceb23a7c8f7",
-   "skey": "daniel boaventura|showcenter complex",
-   "title": "Daniel Boaventura en Monterrey",
+   "id": "03aeef71348e",
+   "skey": "daniel boaventura nightlife|showcenter complex",
+   "title": "DANIEL BOAVENTURA MONTERREY NIGHTLIFE TOUR 2027",
    "start": "2027-03-13T21:00",
-   "end": "2027-03-13T23:00",
+   "end": null,
    "venue": "Showcenter Complex",
    "city": "San Pedro Garza García",
    "category": "Música",
-   "price": "$700 – $3000",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/Tz0Xz2nzPfFdpo_BJeTnIw",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/DANIEL-BOAVENTURA.webp",
-   "description": "Calificación promedio Aún no hay calificación Daniel Boaventura regresa a Monterrey con su nueva gira NIGHTLIFE TOUR 2027, un espectáculo que reúne los grandes clásicos del jazz, pop, música disco y baladas románticas en inglés y español. Disfruta de una noche extraordinaria de música en vivo, con la elegancia y el romanticismo que lo distinguen. Fecha: 13 de marzo de 2027 Hora: 21:00 hrs. Lugar: Showcenter Complex",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT154283.webp?v=20261204165706",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/daniel-boaventura-en-monterrey/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/Tz0Xz2nzPfFdpo_BJeTnIw"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/daniel-boaventura-en-monterrey/",
-   "firstSeen": "2026-12-16T05:54:08.672Z"
+   "url": "https://www.superboletos.com/landing-evento/Tz0Xz2nzPfFdpo_BJeTnIw",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "159047c647ee",
@@ -5705,32 +5183,28 @@
    "firstSeen": "2026-12-22T19:11:12.111Z"
   },
   {
-   "id": "72fa6aa05d08",
-   "skey": "ring royale ii|arena",
-   "title": "Ring Royale II",
+   "id": "77975ce3418a",
+   "skey": "ring royale|arena",
+   "title": "RING ROYALE 2027",
    "start": "2027-03-14T16:00",
-   "end": "2027-03-14T18:00",
+   "end": null,
    "venue": "Arena Monterrey",
-   "city": "Monterrey Nuevo León",
+   "city": "Monterrey",
    "category": "Deportes",
-   "price": "$691 – $8162",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/MnAJo5aKpEzD80dFgNT1ig",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/Ring-Royale-II-27.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Ring Royale II, espectáculo de boxeo amateur entre celebridades e influencers organizado por Poncho de Nigris, con temática inspirada en la antigua Roma. Fecha: Domingo 14 de marzo de 2027 Hora: 16:00 hrs. (puertas 14:00) Lugar: Arena Monterrey. Boletos en Superboletos.",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT152623.webp?v=20261106104948",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/ring-royale-ii/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/MnAJo5aKpEzD80dFgNT1ig"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/ring-royale-ii/",
-   "firstSeen": "2026-12-11T05:47:58.428Z"
+   "url": "https://www.superboletos.com/landing-evento/MnAJo5aKpEzD80dFgNT1ig",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "3b59cba1d519",
@@ -5755,23 +5229,19 @@
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
-   "id": "e39df0ad8af6",
-   "skey": "placebo 30th anniversary|auditorio banamex",
-   "title": "Placebo — 30th Anniversary Tour",
-   "start": "2027-03-18T21:00",
+   "id": "605de91eb9cf",
+   "skey": "placebo|auditorio banamex",
+   "title": "Placebo",
+   "start": "2027-03-18T20:00",
    "end": "2027-03-18T23:00",
    "venue": "Auditorio Banamex",
    "city": "Monterrey",
+   "price": null,
+   "image": "https://conciertosenmonterrey.com/media/2026/09/placebo-auditorio-banamex-monterrey-2027.jpg",
+   "genre": null,
+   "description": "Placebo en Auditorio Banamex, 18 de marzo, 2027. Consulta toda la información y compra boletos.",
    "category": "Música",
-   "price": "$1339 – $2951",
-   "tickets": "https://www.ticketmaster.com.mx/placebo-30th-anniversary-tour-monterrey-18-03-2027/event/1400652BC210C718",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/12/placebo.jpg",
-   "description": "Calificación promedio Aún no hay calificación La banda británica Placebo trae su «30th Anniversary Tour» al Auditorio Banamex en Monterrey, gira con la que celebra 30 años de carrera. Rock / rock alternativo. Pagan boleto a partir de los 3 años. Fecha: Jueves 18 de marzo de 2027 Hora: 21:00 hrs. Lugar: Auditorio Banamex. Boletos en Ticketmaster.",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/placebo-30th-anniversary-tour/"
-    },
     {
      "id": "conciertos_mty",
      "url": "https://conciertosenmonterrey.com/cartelera/concierto-placebo-auditorio-banamex-2027"
@@ -5782,8 +5252,8 @@
     }
    ],
    "onsale": null,
-   "url": "https://carteleraescenica.com/eventos/placebo-30th-anniversary-tour/",
-   "firstSeen": "2026-12-05T20:21:59.755Z"
+   "url": "https://conciertosenmonterrey.com/cartelera/concierto-placebo-auditorio-banamex-2027",
+   "firstSeen": "2027-01-02T18:14:14.126Z"
   },
   {
    "id": "8a657397c849",
@@ -6039,45 +5509,6 @@
    ],
    "url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-viernes-monterrey-26-03-2027/event/14006566A9F3B195",
    "firstSeen": "2026-12-08T01:52:15.053Z"
-  },
-  {
-   "title": "Tecate Pa’l Norte 2027, 15ª edición",
-   "start": "2027-03-26T12:30",
-   "end": "2027-03-28T23:30",
-   "venue": "Parque Fundidora",
-   "city": "Monterrey",
-   "category": "Música",
-   "price": "$4995 – $24805",
-   "tickets": "https://www.tecatepalnorte.com/boletos#ticket-general",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/palnorte15.jpg",
-   "description": "Calificación promedio Aún no hay calificación Tecate Pa’l Norte celebra su 15ª edición en Monterrey durante tres jornadas en Parque Fundidora . El festival reúne cada año propuestas musicales de distintos géneros, escenarios múltiples y actividades en vivo en uno de los encuentros más representativos del norte de México; para esta edición, el Abono Tempranero sale a la venta el viernes 13 de noviembre , mientras que el cartel completo, los horarios y los precios oficiales aún están por anunciarse.",
-   "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/tecate-pal-norte-2027-15a-edicion/2027-03-26/"
-    }
-   ],
-   "url": "https://carteleraescenica.com/eventos/tecate-pal-norte-2027-15a-edicion/2027-03-26/",
-   "skey": "tecate pa norte 15 edicion|parque fundidora",
-   "id": "299e07839cea",
-   "dates": [
-    {
-     "start": "2027-03-26T12:30",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/tecate-pal-norte-2027-15a-edicion/2027-03-26/"
-    },
-    {
-     "start": "2027-03-27T12:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/tecate-pal-norte-2027-15a-edicion/2027-03-27/"
-    },
-    {
-     "start": "2027-03-28T12:00",
-     "end": null,
-     "url": "https://carteleraescenica.com/eventos/tecate-pal-norte-2027-15a-edicion/2027-03-28/"
-    }
-   ],
-   "firstSeen": "2026-11-27T21:06:31.670Z"
   },
   {
    "id": "d3960926ba80",
@@ -6548,28 +5979,22 @@
   {
    "id": "df3a8ce4fca7",
    "skey": "anuel aa|estadio borregos",
-   "title": "Anuel AA en Monterrey",
+   "title": "Anuel AA",
    "start": "2027-04-08T21:00",
-   "end": "2027-04-08T23:00",
+   "end": null,
    "venue": "Estadio Borregos",
    "city": "Monterrey",
    "category": "Música",
-   "price": "$1066 – $2914",
-   "tickets": "https://www.ticketmaster.com.mx/anuel-aa-monterrey-08-04-2027/event/3D0064778E0D356F",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/anuel-mty-27.jpeg",
-   "description": "Calificación promedio Aún no hay calificación Anuel AA se presenta en Monterrey con una noche de reguetón y sus éxitos más conocidos. El concierto fue reprogramado del 17 de septiembre de 2026 al 8 de abril de 2027 y los boletos ya comprados siguen siendo válidos. Todas las edades y todos pagan boleto. Fecha: Jueves 8 de abril de 2027 Hora: 21:00 horas, Lugar: Estadio Borregos",
+   "price": null,
+   "image": "https://s1.ticketm.net/dam/a/f59/bc8cd2cb-97e8-49cb-b7ed-26c5842e6f59_RETINA_LANDSCAPE_16_9.jpg",
+   "onsale": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/anuel-aa-en-monterrey/"
-    },
     {
      "id": "ticketmaster",
      "url": "https://www.ticketmaster.com.mx/anuel-aa-monterrey-08-04-2027/event/3D0064778E0D356F"
     }
    ],
-   "onsale": null,
-   "url": "https://carteleraescenica.com/eventos/anuel-aa-en-monterrey/",
+   "url": "https://www.ticketmaster.com.mx/anuel-aa-monterrey-08-04-2027/event/3D0064778E0D356F",
    "firstSeen": "2000-01-01T00:00:00Z"
   },
   {
@@ -7273,27 +6698,23 @@
    "skey": "carlos rivera|arena",
    "title": "CARLOS RIVERA",
    "start": "2027-05-22T21:00",
-   "end": "2027-05-22T22:30",
+   "end": null,
    "venue": "Arena Monterrey",
-   "city": "Monterrey Nuevo León",
+   "city": "Monterrey",
    "category": "Música",
-   "price": "$753 – $6027",
+   "price": null,
    "tickets": "https://www.superboletos.com/landing-evento/ppChiH_-2g9VHeCA9eRq9Q",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/03/carlos-rivera.webp",
-   "description": "Calificación promedio Aún no hay calificación Fecha: 22 de mayo del 2027 Hora: 21:00 Hrs. OBSERVACIONES No se permiten cámaras fotográficas ni vídeo profesionales. Pagan a partir de 2 años. Apertura de puertas 2 horas antes de iniciar el evento",
+   "image": "https://d1y4lmvozupq5z.cloudfront.net/SuperBoletosRepositorio/apps/27768/app/main_m_x1_EVT132003.webp?v=20260908125047",
+   "description": null,
+   "onsale": null,
+   "promo": null,
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/carlos-rivera/"
-    },
     {
      "id": "superboletos",
      "url": "https://www.superboletos.com/landing-evento/ppChiH_-2g9VHeCA9eRq9Q"
     }
    ],
-   "onsale": null,
-   "promo": null,
-   "url": "https://carteleraescenica.com/eventos/carlos-rivera/",
+   "url": "https://www.superboletos.com/landing-evento/ppChiH_-2g9VHeCA9eRq9Q",
    "firstSeen": "2000-01-01T00:00:00Z",
    "moreDatesAt": "2026-10-30T12:54:13.354Z"
   },
@@ -7420,26 +6841,22 @@
    "id": "5054df41d2a1",
    "skey": "resolvedores ivan mendoza alex quiroz|auditorio rio",
    "title": "Los Resolvedores (Iván Mendoza y Alex Quiroz) en Monterrey",
-   "start": "2027-06-26T20:00",
-   "end": "2027-06-26T22:00",
-   "venue": "Auditorio Río 70",
+   "venue": "Auditorio Rio 70",
    "city": "Monterrey",
    "category": "Teatro",
-   "price": "$700 – $800",
-   "tickets": "https://arema.mx/e/20827-los-resolvedores-(ivan-mendoza-y-alex-quiroz)-en-monterrey",
-   "image": "https://carteleraescenica.com/wp-content/uploads/2026/11/Resolvedores.jpg",
-   "description": "Calificación promedio Aún no hay calificación Los comediantes Iván Mendoza y Alex Quiroz llegan a Monterrey con Los Resolvedores , su espectáculo de comedia en vivo cargado de humor directo, observaciones cotidianas y ocurrencias sobre el escenario. La cita será en el Auditorio Río 70 , en una función nocturna pensada para disfrutar del stand up en directo con el público regiomontano. Fecha, horario y detalles en Monterrey Fecha completa: Sábado 26 de junio de 2027 Horario: 20:00 hrs.",
+   "price": null,
+   "tickets": "https://arema.mx/e/20827-los-resolvedores-ivan-mendoza-y-alex-quiroz-en-monterrey",
+   "image": null,
+   "description": "Fecha: 26 de junio del 2027 Hora: 20:00 horas Lugar: Auditorio Rio 70 Dirección del evento: Serafín Peña 1051, Centro, 64000 Monterrey, N.L. Zonas y Precios: • Planta Baja: $800 • Planta Alta: $700 (Precios más cargos por servicio) Puntos de venta oficiales: - Museo del Noreste (MUNE): Dr. José Ma. Coss 445, Centro, 64000 Monterrey, N.L. - Cocoan Chocolatería: Río Manzanares 425, Del Valle, 66220 Monterrey, N.L. - Jardin 85: Av Lázaro Cárdenas 2610, Del Paseo Residencial, 64920 Monterrey, N.L.",
+   "start": "2027-06-26T20:00",
+   "end": "2027-06-26T21:00",
    "sources": [
-    {
-     "id": "cartelera_escenica",
-     "url": "https://carteleraescenica.com/eventos/los-resolvedores-ivan-mendoza-y-alex-quiroz-en-monterrey/"
-    },
     {
      "id": "arema",
      "url": "https://arema.mx/e/20827-los-resolvedores-ivan-mendoza-y-alex-quiroz-en-monterrey"
     }
    ],
-   "url": "https://carteleraescenica.com/eventos/los-resolvedores-ivan-mendoza-y-alex-quiroz-en-monterrey/",
+   "url": "https://arema.mx/e/20827-los-resolvedores-ivan-mendoza-y-alex-quiroz-en-monterrey",
    "firstSeen": "2026-10-29T12:53:41.351Z"
   },
   {
